@@ -841,3 +841,30 @@ an EU/UK representative (GDPR Art. 27); consent before analytics in the EEA/UK (
 Children's Code; Play trader status. **Philippines, to watch:** age is "sensitive personal information" (RA 10173
 s.3(l)); registration with the NPC applies once sensitive data of 1,000+ people is processed (Circular 2022-04, read
 from secondary summaries only), so count the Philippine players with an age answer before that.
+
+---
+
+## 14. The iPhone (2026-11-26, read against Meowtropolis main f2e62e8ad)
+
+What an iPhone build sends that section 1's Android list does not show, each from the code:
+
+- **Apple Push Notification service** for friend alerts: the APNs device token (IosPush.cs, FriendsPush.cs iOS arms)
+  goes to the push function's /push/register with platform "ios", time zone; the server sends through Apple
+  (server-push/apns.js) with only the sender's Unity id. Permission asked at the first friendship or ALERTS switched
+  on, never at launch. The alert text is English.
+- **Google AdMob on the iPhone** (AdsGoogle.cs, MEOW_IOS_ADS): reward videos only, as Android; **never personalised for
+  any age** (AdsGoogle.IosNeverPersonalised: PublisherPrivacyPersonalizationState Disabled for every audience); no
+  App Tracking Transparency prompt, so no IDFA is available to the SDK. Same child / teen tags and ratings.
+- **Google Analytics for Firebase on the iPhone** (Assets/Plugins/iOS/MeowFirebase.mm, pod FirebaseAnalytics/Core,
+  i.e. without the advertising identifier): automatic first_open / sessions, plus tutorial_complete and first_play
+  once each (Analytics.GoogleEventOnce). Info.plist GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS false and
+  GOOGLE_ANALYTICS_IDFV_COLLECTION_ENABLED false (IosAppleAccountPostProcess).
+- **Game Center** sign-in (MeowGameCenter.mm, Accounts): Game Center's identity-verification signature for this game's
+  player, passed to Unity Authentication; the game stores no Apple ID, name or email.
+- **App Store purchases** (AppleStoreBilling.cs, MeowStoreKit.mm): the transaction id goes to the push function, which
+  asks Apple's App Store Server API about it (server-push/apple-verify.js); the purchase carries appAccountToken = a
+  UUID form of the scrambled player number (wallet.js appleAccount); App Store refunds are read daily from Apple's
+  notification history (apple-refunds.js).
+- **Unchanged from Android:** the game's own analytics (platform "ios", build class store / testflight / sideload),
+  the boot ping (since 2026-11-26 timed from the kernel's process start, MeowLaunch.mm), region from the iPhone's
+  Region setting (MeowRegion.mm), no location, contacts, photos, camera, microphone.
