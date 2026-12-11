@@ -868,3 +868,26 @@ What an iPhone build sends that section 1's Android list does not show, each fro
 - **Unchanged from Android:** the game's own analytics (platform "ios", build class store / testflight / sideload),
   the boot ping (since 2026-11-26 timed from the kernel's process start, MeowLaunch.mm), region from the iPhone's
   Region setting (MeowRegion.mm), no location, contacts, photos, camera, microphone.
+
+## 16. Europe: usage stats only with a yes, and an anonymous count (2026-12-11, read against Meowtropolis main 2124623c9, ships in 0.4.2)
+
+- `Assets/Meowtropolis/Runtime/Meta/StatsConsent.cs`: a phone whose country (SIM, network, region setting, as the
+  stats' `cc`) is in the EEA, the UK, Switzerland or the EU's outermost regions sends no usage records before a yes:
+  they wait in the analytics outbox; YES sends them, NO (or an age under 18) deletes them. The launch ping is not sent
+  without a yes. Google Analytics for Firebase is off from the first launch (`Assets/Plugins/Android/MeowConsent.java`,
+  `Assets/Plugins/iOS/MeowFirebase.mm`) and on only after a yes.
+- Only a player who answered 18+ is asked, once, right after the age answer: "SHARE GAME STATS?" with YES / NO THANKS,
+  nothing pre-ticked, the privacy policy one tap away. Under 18 in Europe: never asked, nothing sent. Settings has a
+  GAME STATS switch (Europe adults only) - seen in Meowtropolis `Build/Preview/ui-stats-settings-on.png`.
+- `Assets/Meowtropolis/Runtime/Meta/EuropeCount.cs` + Server `POST /count` (docs/ANALYTICS.md "Europe's anonymous
+  count"): every copy in Europe, whatever the answer or age, sends `open` items (first launch of the day 0/1, first
+  launch ever 0/1, whole days since the first launch) and `match` items (game, map, seconds, place, field, live 0/1),
+  with an envelope of version, platform, store/test and country only. No player id, account, device model or time
+  zone; the server keeps no IP, never logs the body, and only increments one Firestore document per UTC day
+  (`meowtropolis_counts/{day}`), by country. Grounds: the anonymous audience-measurement exemption (CNIL); not consent.
+- The server's `europeStats` block can turn the question (`ask`) or the count (`count`) off, or send full stats with no
+  question (`full`); `full` is off and would make this section untrue - if it is ever turned on, the policy must change
+  first.
+- Policy changes: new section `#europe` ("In Europe: only with a yes, and an anonymous count"), one sentence each in the
+  launch note, the Google count (`#first-open`), "Why each thing is used" and the children's section; dateline
+  11 December 2026.
