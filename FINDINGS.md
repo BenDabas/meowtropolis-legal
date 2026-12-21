@@ -910,7 +910,7 @@ the server keeps nothing.
 | Field | What | For |
 |---|---|---|
 | `fcm`, `platform` | the notification address (the same one friend alerts use), and whether it is an Android or an iPhone address | to reach the phone, by the right delivery service |
-| `now` | the phone's clock at that moment | compared with the server's and **not kept**: a phone whose clock is more than 10 minutes off is given no server reminders (its "10:00" would arrive at another hour) and its record is deleted |
+| `now` | the phone's clock at that moment | compared with the server's and **not kept**: a phone whose clock is more than 10 minutes off is given no NEW server reminders (its "10:00" would arrive at another hour); the ones it had already handed over are still sent, and the phone is taken out of the record only when it has none |
 | `ab` | the test-group label the server itself gave this phone with its settings (for example `remind1:b`) | to send by the same group the phone set its alarms by |
 | `ack` | which of the planned reminders the phone already treats as the server's (slot and time) | so that switching the server off loses nobody's reminder |
 | `tz` | the phone's time-zone setting | the right hour, never at night |
