@@ -942,7 +942,16 @@ a reminder a phone had already handed over (the phone's own alarm for it is off)
 build's own limits and hours and in the phone's own words; the record goes when the phone next opens the game, or when
 that reminder has been sent after a leaving upload, or after 60 days.
 
-**When it is deleted:** a phone whose clock is wrong (above); notifications switched off on the phone (the next launch sends `/remind/forget`); the file no
+**One phone leaves, not the account** (second review): `/remind/forget` carries the phone's own address, and it,
+"notifications off" and a dead address each take that one phone and its plan out of the record; the record goes when
+no phone is left. A phone whose clock is wrong gives nothing new, but a reminder it had already handed over is still
+sent (as when the switch is off).
+
+**How the phone sends it** (no data change): the upload is an Android job (`MeowRemindWorker`, androidx.work, already in
+the build with Google's ads library), so it can leave after the game is closed. The request (address, sign-in token,
+body) waits in the game's own private storage on the phone until it has been answered, then is removed.
+
+**When it is deleted:** notifications switched off on the phone (the next launch sends `/remind/forget`); the file no
 longer wanting a record for that player; every address reported dead by Google; 60 days without a launch (daily
 sweep); DELETE ACCOUNT (`account-store.js erasePush` now deletes `remind_players`; test-account.js). `remind_sent`
 rows go after 7 days, the day sums after 120 days.
@@ -955,14 +964,17 @@ hold the cat's name. No player name, no id.
 and shown yes/no. It names no player and is counted once.
 
 **New in the usage records** (`/events`, so only under the same rules as every usage record, Europe's yes included):
-`notif_recv` {which reminder, phone or server, shown / held / due} sent at the next launch, and `notification_open`
+`notif_recv` {which reminder, phone or server, shown / held / due} sent at the next launch (for the phone's own alarm
+the value is `due`: its time passed. The game cannot know whether the phone showed it, and the policy's table says so), and `notification_open`
 now also says phone or server.
 
 **Hours and limits (for the policy's promise):** never from 21:00 to 08:00 on the player's own clock (fixed in code,
 `QUIET_FROM` / `QUIET_UNTIL`; the file can only narrow it); at most `caps.perDay` a day (1-3, default 1), the phone's
 own counted too. An admin's "send now" to one named player is refused in those hours; forcing it by hand is possible
 **only for the ids on the file's testers list** (our own phones), never for a player, and its hand-typed text is
-checked for rank words like the file's.
+checked for rank words like the file's. **A send by hand is also held to three a day for anyone who is not a tester**
+(second review, 2026-12-21: the first build let it pass the limits for any player, which made the policy's "never more
+than three" untrue), counted with the phone's own and the server's reminders of that day.
 
 **Children.** A child's record holds what the table says (in Europe never the `pid` row), the texts are about the
 game only, nothing is used for ads, and nothing goes to anyone but Google's delivery service. A campaign can be
