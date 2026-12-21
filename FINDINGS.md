@@ -891,3 +891,80 @@ What an iPhone build sends that section 1's Android list does not show, each fro
 - Policy changes: new section `#europe` ("In Europe: only with a yes, and an anonymous count"), one sentence each in the
   launch note, the Google count (`#first-open`), "Why each thing is used" and the children's section; dateline
   11 December 2026.
+
+## 17. Reminders sent by the server (2026-12-21, read against Meowtropolis branch claude/wizardly-curie-d1e5dd; ships in the version after 0.4.8, switched OFF)
+
+Until now every come-back reminder was an alarm the phone set for itself and the policy said "nothing is sent to us or
+to anyone else in order to send them". That sentence stops being true the day the server's switch is turned on, so the
+policy changes FIRST. Code: `server-push/reminders.js` (the rules), `remind.js` (routes and the 15-minute job),
+`remind-store.js`; phone `Runtime/Meta/ReminderPush.cs`, `Plugins/Android/MeowPush.java`, `MeowPushService.java`.
+
+**When anything is sent at all.** Only on Android, only when the phone allows the game's notifications, and only when
+the server's file says it could send that player something (`reminders.on` true and a kind given to the server for
+their group, a campaign that is on, or the player on the testers list). Otherwise the phone sends nothing and deletes
+a record that exists (`POST /remind/forget`). As shipped (`"reminders": { "on": false }`) no phone sends anything and
+the server keeps nothing.
+
+**What the phone sends** (`POST /push/remind/register`, with the Unity sign-in token, `ReminderPush.BuildBody`):
+
+| Field | What | For |
+|---|---|---|
+| `fcm` | the notification address (the same one friend alerts use) | to reach the phone |
+| `tz` | the phone's time-zone setting | the right hour, never at night |
+| `lang` | the game's language (one of ten) | the text's language |
+| `app` | the game's version | campaigns by version |
+| `age` | **only** `u13` or `13+` (never the age or the year) | campaigns may leave children out |
+| `plan` | up to 16 rows of {slot, time, kind, game?}: which reminder the phone planned and when. **No text**: the two lines stay on the phone | when to send |
+| `pid`, `cc`, `lv`, `m`, `cat` | the save's player id, the region setting, the player's level, matches played, the current cat's name (the character's, "Whiskers": never the player's cat name) | campaign targeting, the `{cat}` placeholder. **Left out entirely for a phone in Europe without the statistics yes** (`StatsConsent.Allowed` false: under 18 there, or an adult who said no) |
+
+Not sent: the player's name, the device model, the advertising id (the game never reads it), location, coins, what is
+owned, friends.
+
+**What the server keeps** (named database meowtropolis): `remind_players/{ugsId}` = the fields above, up to 3
+addresses, `lastSeen`, the last reminders sent (at most 30, none older than 14 days: time, kind, which text, a random
+message id), which text each kind used last, per-campaign counts, and how many went unanswered.
+`remind_sent/{random message id}` = {time, day, kind, platform, arrived}: no player in it.
+`meowtropolis_stats/reminders` in the (default) database = sums by day and kind (sent, failed, arrived, shown), no
+player. Nothing is written to a log but the sign-in id and the kind of a message sent.
+
+**When it is deleted:** notifications switched off on the phone (the next launch sends `/remind/forget`); the file no
+longer wanting a record for that player; every address reported dead by Google; 60 days without a launch (daily
+sweep); DELETE ACCOUNT (`account-store.js erasePush` now deletes `remind_players`; test-account.js). `remind_sent`
+rows go after 7 days, the day sums after 120 days.
+
+**What goes through Google (FCM) and, when the iPhone side is built, Apple:** a data message holding the reminder's
+slot and time, a random message id and the screen to open; for a text from the server's file, that text. A text may
+hold the cat's name. No player name, no id.
+
+**What the phone tells the server when a reminder lands** (`POST /push/remind/recv`, no token): the random message id
+and shown yes/no. It names no player and is counted once.
+
+**New in the usage records** (`/events`, so only under the same rules as every usage record, Europe's yes included):
+`notif_recv` {which reminder, phone or server, shown / held / due} sent at the next launch, and `notification_open`
+now also says phone or server.
+
+**Hours and limits (for the policy's promise):** never from 21:00 to 08:00 on the player's own clock (fixed in code,
+`QUIET_FROM` / `QUIET_UNTIL`; the file can only narrow it); at most `caps.perDay` a day (1-3, default 1), the phone's
+own counted too. An admin's "send now" to one named player is refused in those hours unless forced by hand: it exists
+for testing on our own phones.
+
+**Children.** A child's record holds what the table says (in Europe never the `pid` row), the texts are about the
+game only, nothing is used for ads, and nothing goes to anyone but Google's delivery service. A campaign can be
+limited to 13+ (`who.age`). The record exists only if a parent or the child allowed notifications on the phone.
+
+**Admin routes** (`/push/remind/admin/send`, `/admin/player`): off (`REMIND_ADMIN = false`), behind a random secret
+when on; `player` returns one record with each address shown only as its last 6 characters. Ben only.
+
+**Data Safety (Play Console):** no new data TYPE: the device id (FCM token), app interactions and the pseudonymous
+player id are already declared, collected, not shared, for app functionality. Reminders are "app functionality", not
+advertising or marketing of third parties. *Uncertain:* whether Play counts come-back reminders under "Developer
+communications"; if that purpose is offered for these types, tick it too.
+
+**Policy changes:** new section `#reminders` ("Reminders") after Friend alerts; the "kept only on your phone"
+reminder line rewritten; two rows in the usage-records table; the retention list; one line in "Why each thing is used"
+and in the children's section; the reminder record named in the deletion lists (index.html and delete.html); dateline 21 December 2026.
+
+**Must NOT be said:** that reminders are always sent by the server (they are the phone's own unless switched), that
+iPhone gets them (not built), or that a reminder is never sent at night by the PHONE's own alarm at exactly the hours
+above (the phone's own evening reminder is 20:00 and the server can set it 17-21 via `notify.evening`; 21 is outside
+the server's sending hours, so only the phone could ring at 21:00).

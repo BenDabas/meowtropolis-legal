@@ -204,7 +204,7 @@
 <header>
   <p class="kicker">Meowtropolis</p>
   <h1>Privacy Policy</h1>
-  <p class="dateline">Last updated 11 December 2026 (Europe, from version 0.4.2: the usage records, the loading note and Google's count only after an adult's yes, never from a child there, and an anonymous count from every copy). Before that, 30 November 2026 (the game is now on the App Store: Apple named beside Google Play for parental controls and the purchase record; nothing new is collected). Before that, 26 November 2026 (the iPhone: alerts, ads, Google's count of who opens the game, Game Center, buying through Apple). See also the <a href="terms.html">Terms of Use</a>.</p>
+  <p class="dateline">Last updated 21 December 2026 (reminders: on Android, from the version after 0.4.8, some reminders may be sent by our server instead of set by your phone; what that needs is in <a href="#reminders">Reminders</a>). Before that, 11 December 2026 (Europe, from version 0.4.2: the usage records, the loading note and Google's count only after an adult's yes, never from a child there, and an anonymous count from every copy). Before that, 30 November 2026 (the game is now on the App Store: Apple named beside Google Play for parental controls and the purchase record; nothing new is collected). Before that, 26 November 2026 (the iPhone: alerts, ads, Google's count of who opens the game, Game Center, buying through Apple). See also the <a href="terms.html">Terms of Use</a>.</p>
 </header>
 
 <div class="summary">
@@ -389,7 +389,8 @@
     <tr><td>You spend coins</td><td>what you bought (a cat, a skill, a skill level) and how many coins you had afterwards</td></tr>
     <tr><td>You collect a reward</td><td>which daily gift, mission or achievement, and the coins it paid</td></tr>
     <tr><td>Tutorial</td><td>which tutorial step you finished</td></tr>
-    <tr><td>You tap a reminder</td><td>which reminder it was</td></tr>
+    <tr><td>You tap a reminder</td><td>which reminder it was, and whether your phone or our server sent it</td></tr>
+    <tr><td>A reminder reached your phone</td><td>which reminder it was, whether your phone or our server sent it, and whether it was shown (recorded the next time you open the game)</td></tr>
     <tr><td>The game asks whether it may send reminders</td><td>whether you said yes or not now, and what you answered when your phone asked</td></tr>
     <tr><td>You use an item in a match</td><td>which item, and on which match of a solo run you used it</td></tr>
     <tr><td>You change what your cat wears</td><td>which skin, effect or accessory, on which cat, and whether you put it on or took it off</td></tr>
@@ -595,6 +596,57 @@
   for now.
 </p>
 
+<h2 id="reminders">Reminders</h2>
+<p>
+  If you allow notifications, the game reminds you about things that are waiting for you: your daily
+  gift, today's quests, the weekly cup. There are two ways a reminder can reach you.
+</p>
+<ul>
+  <li><strong>Set by your phone itself.</strong> When you leave the game, your phone sets the reminder
+      for later, like an alarm. Nothing is sent to us or to anyone else for it. This is how every
+      reminder works unless we switch on the second way.</li>
+  <li><strong>Sent by our server</strong> (Android, from the version after 0.4.8, and only for the
+      reminders we switch over). Some phones cancel a game's own alarms once the game is closed, so the
+      reminder never appears. To get round that, your phone can ask our server to send the reminder at
+      the time your phone chose. It arrives through <strong>Google's Firebase Cloud Messaging</strong>,
+      the same delivery service friend alerts use.</li>
+</ul>
+<p>For a reminder from our server, your phone sends us, and our server keeps:</p>
+<ul>
+  <li>the <strong>notification address</strong> of this copy of the game (up to three are kept), with your
+      Unity account number;</li>
+  <li>your phone's <strong>time-zone setting</strong> (so it comes at the right hour), the game's
+      <strong>language</strong> and <strong>version</strong>;</li>
+  <li>whether the player is <strong>under 13, or 13 and over</strong> &mdash; only that, never the age;</li>
+  <li><strong>which reminders are planned and for when</strong> (for example &ldquo;the morning
+      reminder, tomorrow at 10:00&rdquo;). The words of the reminder stay on your phone;</li>
+  <li>your player number, your country setting, your level, how many matches you have played and the
+      name of the cat you are playing with (the cat's own name, such as Whiskers &mdash; not your cat
+      name). These let us choose who gets a message, and let a message say &ldquo;Whiskers is waiting for
+      you&rdquo;. <strong>In Europe these five are sent only if you agreed to share game stats</strong>;
+      under 18 there, they are never sent;</li>
+  <li>which reminders it sent you lately, so that you do not get the same words twice in a row or too
+      many reminders.</li>
+</ul>
+<p>
+  Nothing else: no name, no location, no advertising ID, nothing about your phone's model. The message
+  that travels through Google holds only which reminder it is, a random number, and sometimes the
+  reminder's words (which may include your cat's name). When it arrives, your phone tells our server
+  &ldquo;that message arrived&rdquo; using only the random number, which does not say who you are.
+</p>
+<ul>
+  <li>Our server <strong>never sends a reminder between 9 at night and 8 in the morning</strong> on your
+      own clock, and normally <strong>no more than one a day</strong> (never more than three).</li>
+  <li>If you ignore several in a row, it stops until you next open the game.</li>
+  <li>Reminders are about the game only. They are never ads, and nothing here is used for advertising.</li>
+  <li>To stop them, turn off notifications for Meowtropolis in your phone's settings. The next time the
+      game opens, the record on our server is deleted. It is also deleted if the game has not been open
+      for 60 days, and when you delete your account.</li>
+</ul>
+<p>
+  On iPhone the game has no reminders of its own yet; an iPhone gets only friend alerts.
+</p>
+
 <h2 id="first-open">Counting who opens the game</h2>
 <p>
   From version 0.3.47 the Android game, and the iPhone game from its first version, contain <strong>Google Analytics for Firebase</strong>, for one
@@ -760,8 +812,10 @@
       copy of the player cards (cat name, cat, level) of your friends and of the players who sent you a
       request.</li>
   <li>Reminders. If you allow notifications, the daily reminders are scheduled by your phone itself
-      &mdash; nothing is sent to us or to anyone else in order to send them. (Friend alerts are
-      different; they are explained <a href="#alerts">above</a>.)</li>
+      &mdash; nothing is sent to us or to anyone else in order to send them &mdash; unless a reminder is
+      one we have switched over to our server, which is explained in <a href="#reminders">Reminders</a>.
+      The words of your reminders are kept on your phone either way. (Friend alerts are explained
+      <a href="#alerts">above</a>.)</li>
 </ul>
 <p>All of it is deleted when you uninstall the game.</p>
 
@@ -769,7 +823,7 @@
 <p>
   Match results, leaderboard rows, names and usage records are stored in a small Google Firebase
   database in <strong>Europe (Belgium)</strong>, reached through a program written for this game
-  alone. The friend-alert records, the friend-code records and player cards, your coins and what you
+  alone. The friend-alert records, the reminder records, the friend-code records and player cards, your coins and what you
   own, the purchase checks, the invite gifts, the video confirmations and deletion requests are kept
   apart from those, in a second database of their own, also in <strong>Europe</strong>, reached through
   a second program written for this game.
@@ -824,6 +878,10 @@
       of when each pair of friends was last alerted, and of when a player last opened the game, are
       deleted automatically after one day. Your friend-code record stays until you delete your
       account.</li>
+  <li>The reminder record (see <a href="#reminders">Reminders</a>) is <strong>deleted the next time the game opens after you turn
+      notifications off</strong> or after we stop sending reminders from the server, and <strong>automatically when the game has not been open for 60 days</strong>. It
+      keeps at most three notification addresses, and at most the last 30 reminders sent, none older
+      than 14 days. The note that a message arrived, which names no player, is deleted after 7 days.</li>
   <li>Your player card (cat name, cat, level) is refreshed each time you open the game and
       <strong>deleted automatically when the game has not been open for 30 days</strong>, or when you
       delete your account.</li>
@@ -854,8 +912,8 @@
 </p>
 <ul>
   <li><strong>To give you the game you asked for:</strong> your save, coins and what you own, the
-      leaderboards and recordings, live matches, friends, friend alerts you switched on, gift codes,
-      purchases and refunds.</li>
+      leaderboards and recordings, live matches, friends, friend alerts you switched on, the reminders
+      you allowed, gift codes, purchases and refunds.</li>
   <li><strong>Because it is needed to keep the game working and fair</strong> (what the law calls a
       legitimate interest): the usage records, the loading notes, the &ldquo;playing now&rdquo; list,
       the checks against cheating, and trying two versions of a feature, and in Europe the anonymous
@@ -940,6 +998,9 @@
   <li>Friend links and shared friend codes never contain the child's cat name.</li>
   <li>Friend alerts are never sent between 10 at night and 8 in the morning, and they can be switched
       off in the game.</li>
+  <li>Reminders are shown only if notifications were allowed on the phone. Ones sent by our server never
+      come between 9 at night and 8 in the morning, are only about the game, are never ads, and can be
+      stopped in the phone's notification settings.</li>
 </ul>
 <p>
   Parents should also know that the game <strong>sells packs for real money</strong>,
@@ -981,7 +1042,7 @@
 <p>
   Deleting your account removes: your progress, coins and fish (including bought fish) on the phone and in
   the cloud copy of your save; your leaderboard rows, your duel row, your stored match recordings and
-  your claimed name; your usage records; your friend-alert record, your friend code and your player
+  your claimed name; your usage records; your friend-alert record, your reminder record, your friend code and your player
   card; the server's count of your coins and what you own, with its refund notes; your invite records;
   the gift codes you used; the under-13 mark; your reward-video confirmations; the summary of your usage,
   your loading notes and your &ldquo;playing now&rdquo; row; your friends list, friend requests and
