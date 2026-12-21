@@ -909,25 +909,40 @@ the server keeps nothing.
 
 | Field | What | For |
 |---|---|---|
-| `fcm` | the notification address (the same one friend alerts use) | to reach the phone |
+| `fcm`, `platform` | the notification address (the same one friend alerts use), and whether it is an Android or an iPhone address | to reach the phone, by the right delivery service |
+| `now` | the phone's clock at that moment | compared with the server's and **not kept**: a phone whose clock is more than 10 minutes off is given no server reminders (its "10:00" would arrive at another hour) and its record is deleted |
+| `ab` | the test-group label the server itself gave this phone with its settings (for example `remind1:b`) | to send by the same group the phone set its alarms by |
+| `ack` | which of the planned reminders the phone already treats as the server's (slot and time) | so that switching the server off loses nobody's reminder |
 | `tz` | the phone's time-zone setting | the right hour, never at night |
 | `lang` | the game's language (one of ten) | the text's language |
 | `app` | the game's version | campaigns by version |
 | `age` | **only** `u13` or `13+` (never the age or the year) | campaigns may leave children out |
 | `plan` | up to 16 rows of {slot, time, kind, game?}: which reminder the phone planned and when. **No text**: the two lines stay on the phone | when to send |
-| `pid`, `cc`, `lv`, `m`, `cat` | the save's player id, the region setting, the player's level, matches played, the current cat's name (the character's, "Whiskers": never the player's cat name) | campaign targeting, the `{cat}` placeholder. **Left out entirely for a phone in Europe without the statistics yes** (`StatsConsent.Allowed` false: under 18 there, or an adult who said no) |
+| `pid`, `cc`, `lv`, `m`, `cat` | the save's player id, the region setting, the player's level, matches played, the current cat's name (the character's, "Whiskers": never the player's cat name) | campaign targeting, the `{cat}` placeholder. **Left out entirely for a phone in Europe unless an ADULT said yes to sharing game stats** (`ReminderPush.FullAllowed`: in Europe a player under 18 never sends them, whatever the server's `europeStats` says; an adult only after the yes). Corrected 2026-12-21 after review: the first build used `StatsConsent.Allowed`, which is true for a minor when `europeStats.full` is on, and the policy already said "under 18 there, they are never sent" |
 
 Not sent: the player's name, the device model, the advertising id (the game never reads it), location, coins, what is
 owned, friends.
 
-**What the server keeps** (named database meowtropolis): `remind_players/{ugsId}` = the fields above, up to 3
-addresses, `lastSeen`, the last reminders sent (at most 30, none older than 14 days: time, kind, which text, a random
+**What the server keeps** (named database meowtropolis): `remind_players/{ugsId}` = the fields above (but `now`), up to 3
+addresses each with its platform and the time it was last used, a short hash of each address (`tokenIds`, to find an
+address that signs in as another player: it is then taken out of the first player's record, so one phone never gets two
+players' reminders), each phone's own plan, `lastSeen` = when the game was last open (**why:** a campaign is aimed at
+"away N to M days", and the record is deleted 60 days after it), the time a send last failed per kind (a day at most),
+the last reminders sent (at most 30, none older than 14 days: time, kind, which text, a random
 message id), which text each kind used last, per-campaign counts, and how many went unanswered.
 `remind_sent/{random message id}` = {time, day, kind, platform, arrived}: no player in it.
 `meowtropolis_stats/reminders` in the (default) database = sums by day and kind (sent, failed, arrived, shown), no
 player. Nothing is written to a log but the sign-in id and the kind of a message sent.
 
-**When it is deleted:** notifications switched off on the phone (the next launch sends `/remind/forget`); the file no
+**No words are taken from a phone.** A plan row that carries text is refused (`plan text is not accepted`): an Android
+phone shows the text it kept itself, and there is no iPhone side yet.
+
+**When the server's switch is turned off** (or its file is refused): no new record is made and nothing new is taken, but
+a reminder a phone had already handed over (the phone's own alarm for it is off) is still sent at its time, by the
+build's own limits and hours and in the phone's own words; the record goes when the phone next opens the game, or when
+that reminder has been sent after a leaving upload, or after 60 days.
+
+**When it is deleted:** a phone whose clock is wrong (above); notifications switched off on the phone (the next launch sends `/remind/forget`); the file no
 longer wanting a record for that player; every address reported dead by Google; 60 days without a launch (daily
 sweep); DELETE ACCOUNT (`account-store.js erasePush` now deletes `remind_players`; test-account.js). `remind_sent`
 rows go after 7 days, the day sums after 120 days.
@@ -945,8 +960,9 @@ now also says phone or server.
 
 **Hours and limits (for the policy's promise):** never from 21:00 to 08:00 on the player's own clock (fixed in code,
 `QUIET_FROM` / `QUIET_UNTIL`; the file can only narrow it); at most `caps.perDay` a day (1-3, default 1), the phone's
-own counted too. An admin's "send now" to one named player is refused in those hours unless forced by hand: it exists
-for testing on our own phones.
+own counted too. An admin's "send now" to one named player is refused in those hours; forcing it by hand is possible
+**only for the ids on the file's testers list** (our own phones), never for a player, and its hand-typed text is
+checked for rank words like the file's.
 
 **Children.** A child's record holds what the table says (in Europe never the `pid` row), the texts are about the
 game only, nothing is used for ads, and nothing goes to anyone but Google's delivery service. A campaign can be

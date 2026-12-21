@@ -614,7 +614,15 @@
 <p>For a reminder from our server, your phone sends us, and our server keeps:</p>
 <ul>
   <li>the <strong>notification address</strong> of this copy of the game (up to three are kept), with your
-      Unity account number;</li>
+      Unity account number, and whether it is an Android or an iPhone address;</li>
+  <li><strong>when the game was last open</strong> on your phone. We use it to count how many days you
+      have been away (a message can be meant for players away three days, for example) and to delete
+      the record after 60 days;</li>
+  <li>your phone's <strong>clock</strong> at that moment, only to check it against ours: if the two differ
+      by more than ten minutes our server sends that phone nothing, because the reminder would come at
+      the wrong hour. The clock time itself is not kept;</li>
+  <li>if we are comparing two ways of sending reminders, <strong>which of the two groups</strong> your
+      phone was put in (a label such as &ldquo;group b&rdquo;, chosen at random);</li>
   <li>your phone's <strong>time-zone setting</strong> (so it comes at the right hour), the game's
       <strong>language</strong> and <strong>version</strong>;</li>
   <li>whether the player is <strong>under 13, or 13 and over</strong> &mdash; only that, never the age;</li>
@@ -639,6 +647,8 @@
       own clock, and normally <strong>no more than one a day</strong> (never more than three).</li>
   <li>If you ignore several in a row, it stops until you next open the game.</li>
   <li>Reminders are about the game only. They are never ads, and nothing here is used for advertising.</li>
+  <li>If we switch the server's reminders off, a reminder your phone had already handed to the server
+      still comes at its time, so that none is lost; after that your phone sets its own again.</li>
   <li>To stop them, turn off notifications for Meowtropolis in your phone's settings. The next time the
       game opens, the record on our server is deleted. It is also deleted if the game has not been open
       for 60 days, and when you delete your account.</li>
