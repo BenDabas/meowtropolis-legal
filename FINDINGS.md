@@ -10,6 +10,11 @@ the deletion answers in 12 were added on 2026-09-25 for a flow that is BUILT BUT
 text that describes it must not go live before the server deploy and an APK with the button. This is the evidence the privacy policy in
 index.html is built on; if the code changes, change this file first and the policy second.
 
+**Updated 2026-12-21 (the worldwide review, section 18):** the project is now `gen-lang-client-0729728709` (sections 1,
+2 and 9.2 name the earlier host project); the evidence for the retention table, the security summary and the law of
+each region is in section 18, which supersedes section 2.8 and the "no named regulation / no retention period" rules of
+section 11.
+
 Sources read (2026-09-02): Runtime/Meta/Analytics.cs, OnlineRuns.cs, OnlineBoards.cs, OnlineNames.cs,
 PlayerIdentity.cs, PlayerProfile.cs, ProfileStore.cs, Accounts.cs, PlayGamesLink.cs,
 GameNotifications.cs, Runtime/Net/DuelNet.cs, DuelSession.cs, DuelLink.cs, QuickMatch.cs,
@@ -685,6 +690,15 @@ purchase receipts (on the phone only), and "recently played" (on the phone only)
 **Also for Ben before release:** FRIENDS-PUSH.md flags that Play's policy on notifications in apps for
 children needs checking. That is a Families-policy question, not a Data Safety one.
 
+**Update 2026-12-21 (checked against the code):**
+- **Personal info -> Other info:** the server's under-13 mark (`meowtropolis_children`, POST /age, section 9) and the
+  reminders' age band, "u13" or "13+" (server-push/remind.js:222, kept in remind_players). Collected Yes; shared No;
+  required for an under-13 player (the mark), optional (reminders); App functionality.
+- **"Developer communications"** beside "App functionality", for the types server reminders use (the FCM token, user
+  ids, app interactions, Other info), once `reminders.on` reaches players beyond the testers.
+- "The daily reminders (scheduled on the phone, nothing sent)" above holds only while `reminders.on` is off for a
+  player; section 17 describes what the server keeps when it is on.
+
 ## 13. Account deletion (built 2026-09-25, NOT deployed)
 
 Meowtropolis docs/ACCOUNT-DELETION.md is the design; the code is server-push/account*.js, ugs-account.js
@@ -892,6 +906,25 @@ What an iPhone build sends that section 1's Android list does not show, each fro
   launch note, the Google count (`#first-open`), "Why each thing is used" and the children's section; dateline
   11 December 2026.
 
+**Update 2026-12-21: a way to stop the count (built, NOT shipped).** Read against Meowtropolis branch
+claude/fair-play-fixes-888905, commit f13fb39fd (not yet in main or in a build). Why: the CNIL exemption and the UK's
+statistics exception (PECR Sch. A1 para 5) expect a simple, free way to object, and the policy promises one before the
+game is offered in Europe or the UK.
+- Settings' GAME STATS switch is shown to **every** player in Europe (the EEA, the UK, Switzerland), not only adults
+  (`StatsConsent.SettingShown => InEurope`).
+- Under 18, or age not asked yet: the switch is the count alone, ON until turned off. OFF writes `meow.ecount.off`,
+  stops the count (`EuropeCount.Active` checks `!StatsConsent.CountObjected`) and deletes the count items still
+  waiting on the phone (`EuropeCount.DropHeld`); a batch already on its way that fails is dropped, not kept.
+- 18 and over: OFF means no stats and no count; ON brings both back (the same as YES on the stats card).
+- The stats card's NO THANKS stops the stats but not the count (Ben, 2026-12-11); only the Settings switch stops it.
+- Outside Europe nothing changes.
+**Policy text once it ships** (in `#europe`, replacing "The game does not have one yet. We are adding one..."): "To
+stop the count, turn GAME STATS off in Settings: the switch is there for every player in Europe, whatever their age.
+For a player under 18 it stops only the count; for an adult it stops the count and the game stats together. NO THANKS
+on the stats card stops the game stats, but not the count." Plus the same in Hebrew, and the `#why` row for the count
+gains "you can stop it with GAME STATS in Settings". **On the pages from 2026-12-21, as "from version 0.4.9"** (the
+orchestrator: every fix of that day ships in 0.4.9), to be published only after 0.4.9 is released.
+
 ## 17. Reminders sent by the server (2026-12-21, read against Meowtropolis branch claude/wizardly-curie-d1e5dd; ships in the version after 0.4.8, switched OFF)
 
 Until now every come-back reminder was an alarm the phone set for itself and the policy said "nothing is sent to us or
@@ -996,3 +1029,291 @@ and in the children's section; the reminder record named in the deletion lists (
 iPhone gets them (not built), or that a reminder is never sent at night by the PHONE's own alarm at exactly the hours
 above (the phone's own evening reminder is 20:00 and the server can set it 17-21 via `notify.evening`; 21 is outside
 the server's sending hours, so only the phone could ring at 21:00).
+
+---
+
+## 18. The worldwide review (2026-12-21): how long each thing is kept, and the evidence for the pages' new sections
+
+Read against Meowtropolis `main` at **7f952138e** (2026-12-21): every Firestore collection both functions write (42),
+every scheduled job (6) and both Firestore TTL policies. Control: the search found the collections the policy already
+names (`meowtropolis_runs` written at Server/firestore-store.js:109, `push_players` at server-push/store.js:43) before
+it was trusted to find the ones it does not. Paths: S/ = `Server/`, P/ = `server-push/`. This section holds only the
+evidence behind what the public pages say. The review's working notes are kept privately.
+
+### 18.1 The project, now
+
+**Both functions run in the game's own Google Cloud / Firebase project, `gen-lang-client-0729728709`**, since
+2026-09-25 (S/README.md "Where it actually runs"; every base URL in `Assets/Meowtropolis/Runtime`; delete.html's form).
+So sections 1, 2 and 9.2, which name `memora-bf520`, describe the state before that day. Every function runs in
+europe-west1 (Belgium). The named database `meowtropolis` is **eur3** (Europe multi-region), recorded at its creation
+(docs/FRIENDS-PUSH.md). The `(default)` database is **eur3** too, read 2026-12-21 18:22 (`gcloud firestore databases
+describe`, read-only; the named database read eur3 as the control), so "our own databases are in Europe" is true.
+Both TTL policies were read active at the same time (`meowtropolis_live` in `(default)`, `meowtropolis_video_proofs`
+in `meowtropolis`).
+
+### 18.2 How long each kind of data is kept (the evidence for the policy's table `#keep`)
+
+**Deleted by time, by the servers themselves (verified in code):**
+
+| Data | Key | Deleted by | When |
+|---|---|---|---|
+| "Playing now" row (`meowtropolis_live`) | save id | Firestore TTL on `expireAt` (S/live.js:28; policy made 2026-10-27, docs/ANALYTICS.md) | 3 days after the game last sent anything |
+| Reward-video proof (`meowtropolis_video_proofs`) | AdMob nonce, holds the UGS id | Firestore TTL on `expireAt` (P/ads-ssv.js:68; enabled 2026-10-14, section 14) | 30 days |
+| Friend-alert record (`push_players`) | UGS id | `pushExpiry`, daily (P/index.js:293; P/store.js:88) | 60 days since the game was last open; at once on FRIEND ALERTS off |
+| Reminder record (`remind_players`) | UGS id | `pushExpiry` (P/remind.js:44, :845) | 60 days since last open; at once on notifications off |
+| Player card (`friend_cards`) | UGS id | `pushExpiry` (P/handler.js:112; P/store.js:95) | 30 days without a refresh |
+| Invited-friend note (`friend_invited`, new 2026-12-16) | two UGS ids | `pushExpiry` (P/handler.js:140; P/store.js:99) | 7 days |
+| Alert pair and rate rows, friend-code lookup counter, gift-code guess counter (`push_pairs`, `push_rate`, `friend_lookups`, `gift_tries`) | UGS id | `pushExpiry` (P/store.js:89-97) | 1 day. **Section 9.2's "lookup counters are not covered" is stale: they are swept.** |
+| Reminder-arrived note (`remind_sent`) | random message id, no player | `pushExpiry` | 7 days |
+| Reminder day sums (`meowtropolis_stats/reminders`) | none | `pushExpiry` | 120 days |
+| Deletion request (`account_deletions`) | UGS id | `accountSweep`, daily (P/account.js:39, :242) | carried out and removed after the 7-day grace |
+| Unmatched web deletion request, with its optional email | random ref | `accountSweep` (P/account.js:42, :251) | 30 days |
+| Per-player rows in the stats site's totals (`cp|` keys in `meowtropolis_stats/agg_*` and the summaries) | 6 hex of sha1(save id) | `pruneAgg` (S/stats.js:148, :2149-2166) | 180 days after the player's first day; not removed by account deletion |
+| Per-day detail inside a usage summary (`meowtropolis_stats_players`) | save id | trim (S/stats.js:180) | days older than 400 are dropped; the summary itself stays |
+| Match recordings (`meowtropolis_runs`) | save id | overwrite | only the newest 5 per save id |
+| Request logs (Cloud Functions / Cloud Run) | each request, with `remoteIp` and the URL | Google Cloud Logging, `_Default` bucket | about 30 days (Google's documented default) |
+
+**Kept while the account exists (deleted by DELETE ACCOUNT):** raw usage records (`meowtropolis_events`), the usage
+summary per player (`meowtropolis_stats_players`, `_stats_accts`), loading notes (`meowtropolis_boots`), board rows
+(`meowtropolis_best_<arena>`, `_duel`, `_mice`), the name registry (`meowtropolis_names`), the under-13 mark
+(`meowtropolis_children`), the wallet (`meowtropolis_wallet`), the friend code (`friend_codes`), invite records
+(`invite_redeemed`, `invite_pending`) and used gift codes (`gift_redeemed`). No inactivity sweep runs today; the policy
+says so and promises no time until one runs.
+
+**Kept after DELETE ACCOUNT (each named on the pages):**
+
+- `meowtropolis_purchases`: anonymised (P/account-store.js:132-141). `uid` and `playerId` go; the token hash, product,
+  order id, op id, sandbox flag and time stay. The order id lets Google or Apple match their own record, so the pages
+  say the order number stays.
+- `account_manual/{ugsId}` (P/account.js:238): written when the Unity step is left for Ben by hand. The pages name it,
+  and say its automatic deletion is being added.
+- The `cp|` rows above, up to 180 days.
+- Data under another save id of the same person (an earlier install): DELETE ACCOUNT erases by the save id the phone or
+  the web lookup gives (P/account-erase.js:17-18; P/account-store.js:166-179). The pages say to write in, and the
+  earlier copy is then found through the Unity id.
+- Loading notes of an install that never reached the game (no account to find them by). Named on the pages.
+- Request logs, about 30 days. The functions' own log lines carry UGS ids, install ids, order ids and AdMob user ids
+  (P/handler.js:328, :424, :489; P/account.js:129, :156, :244; P/wallet-sync.js:209; P/refunds.js:179, :189;
+  P/ads-ssv.js:294; P/remind.js:484), and the request log records each caller's internet address. So the policy says
+  "the servers' logs" and names the address.
+
+### 18.3 What the policy's "How the data is protected" (`#security`) rests on
+
+- Firestore rules deny every client (`meowtropolis`: deny-all; `(default)`: deny-all except read of the stats
+  collections and one config document by the owner's verified account, S/firestore.rules:25-61). Only that account can
+  sign in to the project's web sign-in (S/owner-only.js, S/index.js:140-150).
+- The server keys sit in Google Secret Manager (P/index.js:30, :45, :53). Nothing secret is in the app or here.
+- HTTPS to both functions; Unity and Google over TLS.
+- The requests the game sends to the push function (account, friends, wallet and purchases, alerts, reminders) are
+  accepted only with Unity's signed player token, and the player is taken only from it (P/ugs.js:26-62).
+- Closed schemas, unknown fields dropped, no free text; rate limits (S/handler.js:111, :288, :296; P/handler.js:88;
+  P/gift-codes.js:37; P/account.js:45).
+- A written security plan exists (kept privately, reviewed yearly), as the policy says.
+
+### 18.4 Things the policy said that were not true (fixed 2026-12-21)
+
+- **"Nobody becomes your friend unless you accept."** Since 2026-12-16 a player **13 or over** who shares their link
+  or code accepts, by sharing it, whoever arrives through it (P/handler.js:136-140, `friend_invited`;
+  Runtime/Net/FriendsUgs.cs:1181-1215). The pages now say so. They say a child under 13 is never added without ACCEPT;
+  that sentence rests on the push server deploy of 2026-12-21 21:14:38 UTC (Meowtropolis main d03db3e92: an under-13
+  player is never recorded or listed as an inviter, the invited list is empty for a child's card, and the guest list
+  shows only fresh cards of older players) and on the game side in 0.4.9.
+- **"The site's totals (counts with no player in them)."** The totals hold one row per player with 10+ matches under a
+  6-hex hash of the save id, with the country, phone model, favourite mode, map and cat, matches, seconds, days, level
+  and last time (S/stats.js:1783-1836), kept up to 180 days and not removed by deletion. Now said.
+- **The mice table row** (`meowtropolis_mice`: name, mice, games) was never named; now in the boards and the deletion
+  list.
+- **The friend-code lookup counter and the gift-code guess counter** are deleted after a day; now in the retention
+  list.
+- **"Our server keeps no internet address"** (the European count): the count's document keeps none, but the request
+  log does, for about 30 days. Now said, in the count paragraph and the logs row.
+- **ALERTS "on the friends screen":** the switch is FRIEND ALERTS in Settings (GameUi.SettingsWide.cs:540-545). Fixed in
+  every place, in both languages.
+- **What friends see** lacked the kitten album: a friend may read it (P/handler.js:430-452 `/friend/album`,
+  kitten-album.js:417 `friendAlbum`: kittens, pieces, chosen kitten, name frame, title, last change). Anyone in a
+  match sees only the name frame and title (`/album/looks`, kitten-album.js:440). Presence also carries the game
+  version and feature bits (FriendsUgs.cs:48-72 `v`, `ft`). Both added.
+- **Firestore rules:** sections 2 and 2.8 say "allow read, write: if false for every client"; since the stats site,
+  `(default)` lets the owner's account read the stats collections. The policy already said "read only by Ben on a private
+  page" (section 15); only this file was stale.
+
+### 18.5 The United States: where the COPPA notice items are on the page
+
+Sources: the final rule, 90 FR 16918 (22 Apr 2025; compliance 22 Apr 2026), with the codified text, the FTC's COPPA FAQ,
+and CalOPPA. The game is not offered in the US today (Google Play: the Philippines and Australia; App Store: the
+Philippines).
+
+- (d)(2) what is collected from children, whether they can make it public, the uses, third parties by identity and
+  category, and the retention policy: the children's section, "Where the data is stored" and "How long it is kept, and
+  why", the table being "part of the operator's online notice" as 312.10 asks (90 FR 16945).
+- (d)(3), new: the specific internal operations and the safeguards that keep the identifiers to them: `#us-parents`.
+  Google's count of who opens the game is listed apart from them, since it also serves ad optimisation.
+- (d)(5) parents' rights: "What parents can do".
+- 312.8 security program: written and kept privately (it need not be published, 90 FR 16962); summary in `#security`.
+- CalOPPA: categories, third parties, review and correction, how changes are announced, the effective date, Do Not
+  Track, and cross-app tracking by third parties: `#us-parents`, "Other United States laws". California's eraser law
+  (B&P 22581) covers what a minor posted themselves; the page says it does not reach copies on others' phones.
+
+### 18.6 Europe and the United Kingdom: what changed on the pages, and why
+
+Sources read on 2026-12-21 (primary texts unless marked): GDPR Art. 5, 6, 8, 12-13, 21, 32-34, 45-46, 77; EDPB
+Guidelines 05/2021, 2/2019, 1/2024 v2.0; WP260 rev.01; ePrivacy Directive Art. 5(3) and the CNIL's
+audience-measurement exemption; the UK Data (Use and Access) Act 2025 ss.81, 103, 112 and Schs 10 and 12; PECR Sch. A1;
+CMA37; the Consumer Rights Act 2015; the CPC Network's Key Principles on in-game virtual currencies (March 2025);
+Directives 93/13, 2011/83 as amended by 2019/2161 and 2023/2673, 2019/770; the DSA Art. 3, 11-17, 19; Google Play's and
+Apple's terms.
+
+1. **The legal basis per purpose** (Art. 13(1)(c)-(d); WP260; EDPB 1/2024): a table. For a player who cannot contract
+   under national law (EDPB 2/2019 para 13), running the game rests on legitimate interest. Friend alerts and reminders
+   rest on the agreement to send what the player switched on (legitimate interest for a player who cannot contract),
+   with the phone's notification permission as the control; consent under ePrivacy is what the phone's permission gives.
+2. **Whether data is required** (Art. 13(2)(e)): nothing by law; what the game needs to work; what is optional.
+3. **Automated decisions** (Art. 13(2)(f), 22): none with legal or similar effect; the name filter is reviewed by a
+   person on complaint.
+4. **Recipients and their roles** (Art. 13(1)(e)): Google Cloud and Unity as processors; AdMob, Google Play and Apple as
+   independent controllers.
+5. **Transfers** (Art. 13(1)(f)): stored in Europe; read by Ben from a country with EU and UK adequacy (EDPB 05/2021,
+   Example 6), unnamed by Ben's ruling of 2026-11-13; the US under the Data Privacy Framework and its UK extension
+   (upheld in Latombe, T-553/23, under appeal C-703/25 P), with the standard contractual clauses as the fallback.
+6. **Retention per category** (Art. 13(2)(a), 5(1)(e)): 18.2.
+7. **The right to object, on its own** (Art. 21(4)); one month to answer (Art. 12(3)).
+8. **Complaints in the EU** (Art. 77) and Switzerland.
+9. **The UK** (DUAA s.103, Sch. 10; DPA 2018 s.164A): a player may complain to the controller, then to the ICO; the page
+   offers both and says the ICO usually expects the first.
+10. **The anonymous count** (section 16): the CNIL exemption needs players to be told; the UK's statistics exception
+    (PECR Sch. A1 para 5) and some member states also expect a simple way to object. The page states the narrower basis
+    and promises the way to say no for all of Europe before the game is offered in Europe or the UK.
+11. **Security in brief** (Art. 32): 18.3.
+12. **Changes** (Art. 13(3)): a new use is announced before it starts.
+13. **Contact:** one address, in English or Hebrew, for players everywhere, also the DSA single point of contact
+    (Art. 11-12). No representative is named or claimed.
+
+**Consumer law (terms.html):** the stores as sellers (Google Commerce Ltd, Apple Distribution International), so
+cancelling and the Art. 11a withdrawal function go through their checkout; changes to the terms only for listed reasons
+with 30 days' notice and never to what was bought (93/13 Annex 1(j); CMA37); changes to the game for listed reasons,
+with the EU/UK right to end and be refunded (2019/770 Art. 19; CRA s.40); updates (Art. 8 DCD); closure with fish no
+longer sold once announced (CPC principle 6); paid items retired for everyone give back their fish everywhere, and more
+where the law gives it; liability carve-outs including device damage (CRA s.46); proportionate sanctions with reasons;
+the Australian Consumer Law named.
+
+**DSA:** the typed name very probably makes the game a hosting service (Art. 3(g)(iii)). Art. 11-12 (contact), Art. 14
+(name rules, how they are enforced, in words a child understands), Art. 16 (reporting by email) and Art. 17 (reasons when
+the player writes in) are in the terms. Micro exempt: Section 3's platform duties and Art. 15 reports.
+
+### 18.7 Israel: the Hebrew versions
+
+Sources: the Privacy Protection Law 5741-1981 as amended by Amendment 13 (in force 14 Aug 2025); the Contracts (General
+Part) Law s.25 as amended in force 7 Jan 2026; the Standard Contracts Law s.4; the Consumer Protection Law s.14C.
+
+- **Section 11 (the duty to inform), as amended:** whether there is a legal duty to give the data and what happens if
+  one refuses; the purposes; the controller's name and contact; to whom it is given and why; the rights of access and
+  correction. All five are on both pages.
+- **No database registration and no DPO** at this size (s.8א, s.17ב1); the pages claim neither.
+- **Answer time:** 30 days; the English "one month" and the Hebrew "30 days" agree.
+- **The Hebrew terms** need no new clause: the English terms have no blanket exclusion, waiver of suit, exclusive
+  foreign court or one-sided price change.
+- **"English is the master":** s.25 reads a standard contract against its drafter even if it says otherwise, so both
+  versions say the English applies unless the law where the player lives says otherwise (in Israel, the version better
+  for the player).
+- **Pages:** `he/index.html`, `he/terms.html`, `he/delete.html`, right to left, with the game's own Hebrew labels
+  (Resources/Loc/he.txt: הגדרות, מחק חשבון, החזק: מחק עכשיו, שמור את החשבון, התראות חברים, יכולות, קוד חבר, שיחקו
+  איתך). The server's answer page after the web form (P/account.js `page()`) is in English, and the Hebrew page says so.
+
+### 18.8 Australia: the Children's Online Privacy Code (registered 10 Dec 2026, in force 10 Dec 2027)
+
+The code binds APP entities; a sole developer under A$3m turnover is probably outside the Privacy Act. Read the
+registered text before 2027. The pages already name the OAIC and the Australian Consumer Law, and list the countries
+the data goes to (APP 1).
+
+### 18.9 What changed on the pages (2026-12-21)
+
+- **index.html:** a Hebrew link and hreflang; the dateline; the contact; the master-text note; the mouse table;
+  Europe's count (the request log's internet address; the narrower legal basis; the way to say no, for all of Europe);
+  invited friends; "Where the data is stored"; "Which countries it goes to"; "How long it is kept, and why" as a table;
+  "How the data is protected"; "Why each thing is used" as a table, with alerts and reminders on the agreement;
+  "Do you have to give any of this?"; "Decisions made by a computer"; "Your rights, and where to complain";
+  "For parents in the United States"; what friends see (the kitten album, version and feature bits); FRIEND ALERTS in
+  Settings; HOLD: DELETE NOW; removing the game during the 7 days; the deletion lists (mouse table, order number, stats
+  rows, earlier copy, the note for Ben, a copy that never started); the store age range from 0.4.9 (section 19).
+- **terms.html:** a Hebrew link and hreflang; the single point of contact; Game Center; the store as seller; ads on
+  iPhone; sanctions; name rules and reporting; invited friends; changes to the game and the terms; retired paid items;
+  closure; device damage; the Australian Consumer Law; the master-text clause; HOLD: DELETE NOW.
+- **delete.html:** a Hebrew link and hreflang; the mouse table; removing the game during the 7 days; what stays (logs with
+  the internet address, the purchase record, an earlier copy, the note for Ben, a copy that never started).
+- **he/index.html, he/terms.html, he/delete.html (new):** the same, in Hebrew, written for a child, with the Israeli
+  section 11 points and the Hebrew date note.
+
+## 19. The app store's age range (2026-12-21; ships in version 0.4.9, not live yet)
+
+Source: the `us-age-signals` session and the game code in its worktree (`StoreAge.cs`, `StoreAgeRunner.cs`,
+`GameSwitches.AgeSignals.cs`, `docs/AGE-SIGNALS.md`), read 2026-12-21. Why: the US states' App Store Accountability
+Acts make the store pass a player's age range to the developer and make the developer use it. Texas applies now;
+Alabama, California, Utah and Louisiana from 2027. California makes it "actual knowledge" of the age.
+
+**What the game does (checked in the code):**
+- **Where:** only where the store says the law applies. On Android, Google Play Age Signals
+  (`getApplicableAgeFeatures`, mandatory-sharing regions); on iPhone, Apple's Declared Age Range
+  (`isEligibleForAgeFeatures`). Anywhere else nothing more is asked or shown. Play's "share your age?" prompt and
+  Apple's sheet are never raised.
+- **Used only to restrict:** the store's band (under 13 / 13-17 / 18+) is compared with the age screen's answer, and
+  the younger one wins. A store "under 13" turns on everything a child already gets: child-directed ads, a generated
+  name for strangers, the server's "under 13" mark. A store "13-17" stops personalised ads. A store "18+" never
+  loosens anything. The age question is still asked.
+- **Kept on the phone only** (PlayerPrefs `meow.store.age`): the band, which store, the day of the read, the parent's
+  significant-change answer, and on Android the store's install id. The exact age bounds and how the age was checked
+  are never kept.
+- **Nothing new is sent to us or to analytics.** The only things that leave the phone are what already leaves for a
+  child who said so on the age screen: the scoreboard's under-13 mark and the ads' child-directed tags.
+- **A parent's revocation:** Apple blocks a revoked app itself. Google lists revoked install ids in Play Console; our
+  server sends only their SHA-256 hashes (Remote Config `ageSignals.revoked`), and each phone compares its own install
+  id on the phone. A match is treated as under 13. The hash list goes to every phone. A hash of a pseudonymous store
+  id is personal data in Europe, but the list only exists for regions where the law applies, says nothing on its own,
+  and has no other use. Acceptable; keep the list to the revoked ids only and remove ids once they are no longer
+  needed.
+- **Re-checks:** a year after a read (Utah allows at most once a year), sooner after "not shared yet" or an error, and
+  when the server asks. **Off switch:** `ageSignals.android` / `ios` false goes back to the age screen alone.
+
+**Law check.** This meets the stores' terms (age-appropriate experiences and legal compliance only) and the state
+laws' limits (use only for age restrictions, compliance and safety defaults; never share; the lower age wins).
+COPPA: a store "under 13" is actual knowledge of a child, and the game then treats the player as a child, which
+COPPA requires. GDPR: data minimisation holds (a band, kept on the device). The legal ground is the legal duty where
+the store's law applies, and the protection of a child (legitimate interest) for the restriction itself.
+
+**Policy text:** one paragraph in `#age` (English and Hebrew), saying from version 0.4.9, where the law makes the
+store give the range, that it only ever makes the game stricter, stays on the phone and is not sent to us.
+Not live until 0.4.9 is out; publishing waits for Ben's yes either way.
+
+**Google Analytics for Firebase, from version 0.4.9 (COPPA, 2026-12-21).** Read against Meowtropolis branch
+claude/coppa-ga4f-cutoff (4e57cc5d0, reviewed and approved, landing in main for 0.4.9; docs/AGE-SIGNALS.md 3.8). Why: this
+count also helps Google choose who sees our ads, so for a child it is kept out entirely, and Google Play's Families
+policy puts an SDK not approved for children behind a neutral age screen. From 0.4.9:
+- Collection starts OFF on every launch (manifest and Info.plist defaults), and turns on only after an age answer of 13+,
+  and in the EEA, UK and Switzerland only after the adult's stats yes.
+- Under 13 (age screen or store signal): collection off, the app instance id and unsent events wiped
+  (`resetAnalyticsData`), consent mode denied for all four types; the game's two events are not sent. Nothing is ever
+  sent to Google for that phone.
+- In Europe only `analytics_storage` is granted; `ad_storage`, `ad_user_data` and `ad_personalization` stay denied.
+  `ad_personalization` is denied everywhere.
+- From a 13+ answer Google receives `first_open`, `session_start`, `screen_view`, `ga_campaign`, AdMob's `ad_query` and
+  the game's two events, with the random app instance id, device model, OS and IP-derived country; no advertising id,
+  SSAID or vendor id.
+- Server reminders only for a player known to be 13+: the phone registers only then, the server refuses any other body
+  and deletes an older record without a send. The phone's own alarms are untouched.
+The pages say all of this as "from version 0.4.9" (`#first-open`, its `#why` row, `#reminders`, the summary, the
+children's section and the US parents' list), and keep the earlier behaviour as "earlier versions". The COPPA contact
+lines (postal address, phone) stay off the pages until the game opens in the United States.
+
+**Open, not a policy matter:** Texas requires a "significant change" (new kind of purchase, ads, data collected, age
+rating) to be declared to the stores **before** it ships. That is a release-process rule for the game (AGE-SIGNALS.md
+section 6).
+
+**The cat pass's gold row (2026-12-21):** from the push server deploy of **2026-12-21 16:48 UTC** (Meowtropolis main
+38c44485d, finished 16:48:06; a second run of the same code finished 16:51:08), for every phone from 0.4.0, and in the 0.4.9 build, the paid row holds no random prize
+(older phones that would have shown a can are paid coins). Before that deploy the live gold row carried random cans.
+The free row's MEOW CANs are earned by play. **From version 0.4.9, random content cannot be bought with fish at all:** a
+free-row can on a step bought with fish stays shut until play really reaches it ("PLAY TO OPEN", enforced by the
+server), and a step is bought with a two-tap BUY that shows the price (Ben approved, 2026-12-21). On 0.4.8 and older
+phones the server does not enforce it, so there a step bought with fish can still bring a
+player to a free-row can sooner; what is bought there is the step, not the can. Nothing bought with real money is a
+random item, and the store questionnaires' "in-game purchases with random items" stays No. The change removes a paid prize kind rather than adding one, so it is not a new kind of purchase for the Texas rule. The terms
+need no change: section 5 lists "boxes" and the other items as a licence, with no promise about what they contain.
