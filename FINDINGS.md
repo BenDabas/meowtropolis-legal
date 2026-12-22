@@ -1317,3 +1317,13 @@ phones the server does not enforce it, so there a step bought with fish can stil
 player to a free-row can sooner; what is bought there is the step, not the can. Nothing bought with real money is a
 random item, and the store questionnaires' "in-game purchases with random items" stays No. The change removes a paid prize kind rather than adding one, so it is not a new kind of purchase for the Texas rule. The terms
 need no change: section 5 lists "boxes" and the other items as a licence, with no promise about what they contain.
+
+## 20. Two exact statements (2026-12-22; no change in what the game does)
+
+- **Google's count is kept for two months.** On 2026-12-22 the Analytics property 563579931 was set to 2 months for user
+  data as well as event data, and "reset on new activity" was switched off (read back after a reload). The page said up
+  to 14 months for the per-copy record. Changed: `#first-open` and the `#keep` table, both languages.
+- **"No free text" was too wide.** A player can type a cat name (3 to 14 letters or digits: "Your cat name", and terms section 9), so
+  "no free text anywhere" contradicted the same page. It now says that a cat name is the only thing a player can type
+  for others to see: `#security` and the US parents' section, both languages. The usage-records sentence is about those
+  records only and stays.
