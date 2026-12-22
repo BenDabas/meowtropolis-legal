@@ -1327,3 +1327,12 @@ need no change: section 5 lists "boxes" and the other items as a licence, with n
   "no free text anywhere" contradicted the same page. It now says that a cat name is the only thing a player can type
   for others to see: `#security` and the US parents' section, both languages. The usage-records sentence is about those
   records only and stays.
+
+## 20b. Interim pages for the day the 0.4.9 server goes up (2026-12-22, branch `interim-server-0.4.9`)
+
+Cut from the live pages (a6bec40), English and Hebrew, for players on 0.4.8 and older. **Publish only after the push server of fe6c10400 (or later) is live, within the hour.** The full set for 0.4.9 is `publish-0.4.9` and replaces this one.
+
+- **The web form** (from 9a179ef, 50f15bd, ca43321): `server-push/account.js` `webRequest`, `answerWeb`, `sweep`. Nothing is deleted by the form itself; an e-mail address is now required by the server too (a form without one is refused), so the old page's "optional" would send people into an error. Row kept until answered, 60 days at most (`WEB_WAITING_TTL_MS`, the nightly job, no TTL needed).
+- **No friend alerts under 13** (from 247db5a), with other words about addresses kept from before: the owner has not decided on deleting them, so the page says "no longer uses it" and how it goes, not "deletes one it already had". The line about the phone's own reminders loses "from version 0.4.9": it is true of every version.
+- **Date rule:** the policy carries a date and a short list of changes, with the earlier ones after it; the deletion page has no date; the terms did not change.
+- Left out of 9a179ef: the paragraph about videos in Europe (0.4.9 only).
