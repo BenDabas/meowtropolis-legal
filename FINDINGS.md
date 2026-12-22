@@ -1336,3 +1336,9 @@ Cut from the live pages (a6bec40), English and Hebrew, for players on 0.4.8 and 
 - **No friend alerts under 13** (from 247db5a), with other words about addresses kept from before: the owner has not decided on deleting them, so the page says "no longer uses it" and how it goes, not "deletes one it already had". The line about the phone's own reminders loses "from version 0.4.9": it is true of every version.
 - **Date rule:** the policy carries a date and a short list of changes, with the earlier ones after it; the deletion page has no date; the terms did not change.
 - Left out of 9a179ef: the paragraph about videos in Europe (0.4.9 only).
+
+**Second commit: the live sentences about deletion that the new server makes untrue.** Read in `server-push/account-erase.js`, `account-store.js` (`linkedSaves`, `anonymousPurchase`, `noteErased`), `account.js` (`carryOut`, `settleSaves`) and `Server/stats.js` at fe6c10400:
+the order number is taken off the purchase record too (older deleted accounts keep it while the retention setting is off, hence "before January 2027 ... may have stayed"); earlier copies used with the same account go too; the statistics page's row goes (the stats function of the same day is needed);
+a save that another account's wallet also names keeps its rows until Ben answers. "DELETE ACCOUNT removes it all" was already too wide and now points to the list.
+**Still true and left alone:** the note for the Unity part and the loading note are "kept for now" (Firestore's TTL is not switched on); no time is promised for accounts nobody uses (`retention.json` is off); 7 days, KEEP and HOLD: DELETE NOW inside the game.
+**Left, and less good than the truth:** "only friends see the name a child chose". The new server gives friends the game-made name; whether a phone on 0.4.8 still shows the typed one some other way was not checked.
