@@ -1345,3 +1345,6 @@ a save that another account's wallet also names keeps its rows until Ben answers
 
 **Fourth commit (23 December 2026): Unity is not in the EU-US Data Privacy Framework.** The live page said that Google and Unity both are. The official list (dataprivacyframework.gov/list, read 22 December 2026) has Google
 and not Unity. The paragraph is now word for word the one in `publish-0.4.9` (`#transfers`), in both languages, with the date line. Nothing else changed.
+
+**Prepared, NOT published (23 December 2026): the ad library's own lasting number.** The live page tells parents that the only lasting numbers from a child are the player number and the Unity account number. Its own ads part already names an app set ID, and
+the ad library also sends a random number of its own (seen in the iPhone simulator with the 0.4.9 build; for 0.4.8 not recorded, so "can"). Two sentences in each language, the same words as `publish-0.4.9` (FINDINGS 21.33 there).
