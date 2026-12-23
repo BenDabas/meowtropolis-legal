@@ -1342,3 +1342,6 @@ the order number is taken off the purchase record too (older deleted accounts ke
 a save that another account's wallet also names keeps its rows until Ben answers. "DELETE ACCOUNT removes it all" was already too wide and now points to the list.
 **Still true and left alone:** the note for the Unity part and the loading note are "kept for now" (Firestore's TTL is not switched on); no time is promised for accounts nobody uses (`retention.json` is off); 7 days, KEEP and HOLD: DELETE NOW inside the game.
 **Left, and less good than the truth:** "only friends see the name a child chose". The new server gives friends the game-made name; whether a phone on 0.4.8 still shows the typed one some other way was not checked.
+
+**Fourth commit (23 December 2026): Unity is not in the EU-US Data Privacy Framework.** The live page said that Google and Unity both are. The official list (dataprivacyframework.gov/list, read 22 December 2026) has Google
+and not Unity. The paragraph is now word for word the one in `publish-0.4.9` (`#transfers`), in both languages, with the date line. Nothing else changed.
