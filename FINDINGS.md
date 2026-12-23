@@ -1348,3 +1348,4 @@ and not Unity. The paragraph is now word for word the one in `publish-0.4.9` (`#
 
 **Prepared, NOT published (23 December 2026): the ad library's own lasting number.** The live page tells parents that the only lasting numbers from a child are the player number and the Unity account number. Its own ads part already names an app set ID, and
 the ad library also sends a random number of its own (seen in the iPhone simulator with the 0.4.9 build; for 0.4.8 not recorded, so "can"). Two sentences in each language, the same words as `publish-0.4.9` (FINDINGS 21.33 there).
+**HOLD (23 December 2026, later): do not publish ac3fe3f.** One request from the build before 0.4.9's iPhone fix carried no such number, so 0.4.8 may not send it. It waits for a repeated recording. The app set ID is missing from the parents' sentence either way.
