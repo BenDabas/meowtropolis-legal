@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditions d’utilisation de Meowtropolis</title>
+<meta name="description" content="Les règles pour jouer à Meowtropolis : achats, pièces et poissons, jeu loyal, et vos droits.">
+<link rel="alternate" hreflang="en" href="https://bendabas.github.io/meowtropolis-legal/terms.html">
+<link rel="alternate" hreflang="he" href="https://bendabas.github.io/meowtropolis-legal/he/terms.html">
+<link rel="alternate" hreflang="fr" href="https://bendabas.github.io/meowtropolis-legal/fr/terms.html">
+<link rel="alternate" hreflang="x-default" href="https://bendabas.github.io/meowtropolis-legal/terms.html">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f5f2;
+    --panel: #ffffff;
+    --ink: #1c1b19;
+    --ink-soft: #55524d;
+    --line: #e2ded6;
+    --accent: #b4531c;
+    --accent-soft: #fdf1e7;
+    --good-bg: #eef6ee;
+    --good-line: #cfe3cf;
+    --good-ink: #24541f;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14130f;
+      --panel: #1c1b17;
+      --ink: #efece4;
+      --ink-soft: #b3ada1;
+      --line: #302d27;
+      --accent: #f0954f;
+      --accent-soft: #2a1f15;
+      --good-bg: #17231a;
+      --good-line: #2c4630;
+      --good-ink: #a8d5a5;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    padding: 0 20px 96px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 36px;
+  }
+
+  .kicker {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 6vw, 42px);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+
+  .dateline {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .placeholder {
+    display: inline-block;
+    background: var(--accent-soft);
+    border: 1px dashed var(--accent);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 1px 8px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 23px;
+    letter-spacing: -0.01em;
+    margin: 44px 0 12px;
+    padding-top: 6px;
+  }
+
+  h3 {
+    font-size: 18px;
+    margin: 26px 0 8px;
+  }
+
+  p { margin: 0 0 14px; }
+
+  ul { margin: 0 0 16px; padding-left: 22px; }
+
+  li { margin-bottom: 7px; }
+
+  strong { font-weight: 700; }
+
+  a { color: var(--accent); }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 22px 24px 8px;
+    margin: 0 0 8px;
+  }
+
+  .summary h2 { margin-top: 0; font-size: 20px; }
+
+  .never {
+    background: var(--good-bg);
+    border: 1px solid var(--good-line);
+    border-radius: 10px;
+    padding: 20px 24px 6px;
+  }
+
+  .never h2 { margin-top: 0; color: var(--good-ink); }
+
+  .never ul { list-style: none; padding-left: 0; }
+
+  .never li { padding-left: 26px; position: relative; }
+
+  .never li::before {
+    content: "\2715";
+    position: absolute;
+    left: 4px;
+    top: 0;
+    color: var(--good-ink);
+    font-weight: 700;
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px 6px;
+    margin: 0 0 18px;
+  }
+
+  .card h3 { margin-top: 0; }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 18px; }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 460px;
+    font-size: 15.5px;
+  }
+
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  th {
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .note {
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .contact {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 20px 24px 8px;
+    margin-top: 8px;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Meowtropolis &middot; <a href="../terms.html" lang="en" hreflang="en">English</a> &middot; <a href="../he/terms.html" lang="he" dir="rtl" hreflang="he">בעברית</a></p>
+  <h1>Conditions d’utilisation</h1>
+  <p class="dateline">Première version française, 25 décembre 2026, pour la version 0.4.9 du jeu. Voir aussi la <a href="./">politique de confidentialité</a>.</p>
+  <p class="note" style="margin-top:12px">
+    Ceci est la version française des conditions d’utilisation, qui ont été rédigées en anglais. <strong>Le texte anglais est
+    l’original et c’est lui qui fait foi</strong> en cas de différence, sauf si la loi de l’endroit où vous habitez en dispose
+    autrement. Si vous habitez au Québec, vous pouvez toujours vous appuyer sur la version française.
+  </p>
+</header>
+
+<div class="summary">
+  <h2>En bref</h2>
+  <ul>
+    <li>Meowtropolis est gratuit. En y jouant, vous acceptez ces conditions. <strong>Si vous avez moins de 18&nbsp;ans, un parent ou tuteur doit les accepter pour vous</strong>, ainsi que tout achat.</li>
+    <li>Les pièces, les poissons, les chats, les pouvoirs et tout le reste du jeu servent <strong>uniquement à jouer au jeu</strong>. Ils n’ont aucune valeur en argent réel et ne peuvent être ni vendus, ni échangés, ni convertis en argent.</li>
+    <li>Les achats passent par <strong>Google Play</strong> ou l’<strong>App Store</strong>, qui encaissent le paiement et s’occupent de la plupart des remboursements (nous pouvons aussi rembourser nous-mêmes un achat Google Play). Si un achat est remboursé, ce qu’il a donné est repris.</li>
+    <li><strong>Jouez loyalement.</strong> Pas de triche, de copies piratées, de bots ni de bogues exploités exprès, et pas de noms grossiers. Ne pas respecter les règles peut vous faire perdre ce que vous avez gagné de cette façon, ou le compte. Si vous pensez que nous nous sommes trompés, une personne réexamine la décision.</li>
+    <li>Le jeu changera avec le temps, et un jour il fermera peut-être. S’il ferme, vous en serez informé dans le jeu au moins 30&nbsp;jours avant, et à partir du jour de cette annonce, plus rien ne sera vendu contre de l’argent réel.</li>
+    <li>Rien ici ne vous enlève les droits que la loi de votre pays vous donne en tant que consommateur.</li>
+    <li><strong>Si vous êtes un enfant&nbsp;:</strong> jouez gentiment, ne mettez jamais votre vrai nom dans votre nom de chat, et demandez à un adulte avant d’acheter quoi que ce soit.</li>
+  </ul>
+</div>
+
+<h2>1. Qui fait le jeu</h2>
+<p>
+  Meowtropolis est fait par une seule personne, <strong>Ben Dabas</strong>, développeur individuel
+  («&nbsp;nous&nbsp;» sur cette page). Vous pouvez le joindre à l’adresse
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>, en anglais ou en hébreu (depuis le Canada, en français aussi)&nbsp;; il répond lui-même.
+  «&nbsp;Le jeu&nbsp;» désigne l’application Meowtropolis ainsi que les serveurs et les pages web qui la font fonctionner.
+</p>
+<p>
+  Cette adresse est aussi notre <strong>point de contact unique</strong> pour les joueurs et pour les autorités,
+  y compris au titre du règlement de l’Union européenne sur les services numériques (Digital Services Act).
+</p>
+
+<h2>2. Accepter ces conditions</h2>
+<p>
+  En installant le jeu ou en y jouant, vous acceptez ces conditions et la
+  <a href="./">politique de confidentialité</a>, qui explique ce que le jeu recueille. Si vous n’êtes pas d’accord,
+  merci de ne pas jouer et de supprimer le jeu.
+</p>
+<p>
+  <strong>Enfants et adolescents.</strong> Meowtropolis est fait pour tout le monde, enfants compris. Si vous
+  avez moins de 18&nbsp;ans (ou si vous n’avez pas l’âge de la majorité là où vous habitez), un parent ou tuteur doit lire ces
+  conditions et les accepter pour vous, et doit donner son accord avant tout achat. Parents&nbsp;: le jeu vend des packs
+  contre de l’argent réel&nbsp;; merci d’utiliser le contrôle parental de votre téléphone ou de la boutique si un enfant joue sur votre
+  appareil. La <a href="./#children">note aux parents</a> de la politique de confidentialité explique ce que le jeu
+  recueille auprès d’un enfant et ce que vous pouvez faire à ce sujet.
+</p>
+
+<p>
+  <strong>Brésil.</strong> Le classement officiel du jeu y est de 14&nbsp;ans sur Google Play&nbsp;: <span lang="pt-BR">«&nbsp;Classificação indicativa: 14 anos (não recomendado para menores de 14 anos)&nbsp;»</span>. Pour les joueurs au Brésil, <a href="../pt/" lang="pt-BR" hreflang="pt-BR">la page en portugais</a> fait partie de ces conditions. À partir de la version 0.4.9, un joueur de moins de 14&nbsp;ans y compte comme un enfant partout où ces conditions disent moins de 13&nbsp;ans.
+</p>
+
+<h2>3. Votre licence pour jouer</h2>
+<p>
+  Nous vous accordons une licence personnelle et gratuite pour installer le jeu et y jouer sur vos propres appareils, pour le plaisir
+  et non à des fins commerciales. Vous ne pouvez pas copier, vendre, louer ni partager le jeu lui-même&nbsp;; ni le désassembler ou le modifier&nbsp;; ni utiliser
+  ses images, sa musique, ses personnages ou son nom pour autre chose que jouer (vous pouvez volontiers partager des vidéos et des images de
+  vos propres parties). Le jeu, son code, ses dessins, ses chats et son nom appartiennent à Ben Dabas, sauf les éléments
+  utilisés sous licence, qui appartiennent à leurs propriétaires.
+</p>
+
+<h2>4. Votre progression et votre compte</h2>
+<p>
+  Vous n’avez pas besoin de vous inscrire. Votre progression est conservée sur votre téléphone et sur nos serveurs, dans un compte que le
+  jeu crée pour vous (voir la politique de confidentialité). La connexion à Google Play Jeux sur Android ou à Game Center
+  sur iPhone (le jeu la fait tout seul quand il le peut) permet de retrouver votre progression sur un nouveau téléphone&nbsp;; sans
+  elle, un téléphone perdu ou réinitialisé peut signifier une progression perdue.
+</p>
+<p>
+  Vous pouvez <strong>supprimer votre compte</strong> à tout moment&nbsp;: PARAMÈTRES &rarr; SUPPRIMER LE
+  COMPTE (le bouton rouge de la rangée du bas), ou la <a href="delete.html">page de suppression</a>. La suppression efface votre progression et
+  tout ce qu’elle contient, y compris les pièces et les poissons que vous avez achetés, et elle est irréversible une fois écoulés les 7&nbsp;jours
+  décrits dans la politique de confidentialité, ou immédiatement si vous choisissez MAINTIENS&nbsp;: SUPPRIMER. Les pièces et les poissons ne sont pas remboursés quand vous supprimez votre compte, sauf si la loi
+  l’exige.
+</p>
+<p id="idle">
+  <strong>Comptes que personne n’utilise.</strong> À partir du 1<sup>er</sup>&nbsp;mars 2027, un compte qui n’a pas été utilisé pendant 24&nbsp;mois (12&nbsp;mois pour un joueur
+  marqué comme ayant moins de 13&nbsp;ans) est supprimé, avec tout ce qu’il contient. Un compte ayant un achat fait avec de l’argent réel et non remboursé
+  est conservé pendant 7&nbsp;ans après la dernière fois que vous avez joué. Il suffit d’ouvrir le jeu une fois, avec une connexion internet, pour le garder. Cela ne vous
+  enlève aucun droit que la loi vous donne.
+</p>
+
+<h2 id="items">5. Les pièces, les poissons et tout ce que vous collectionnez</h2>
+<p>
+  Les pièces, les poissons, les chats, les pouvoirs, les niveaux, les skins, les boîtes et tous les autres éléments du jeu sont une
+  <strong>licence pour les utiliser dans le jeu</strong>, et non des biens qui vous appartiennent. Ils&nbsp;:
+</p>
+<ul>
+  <li>n’ont <strong>aucune valeur en argent réel</strong>, et ne peuvent jamais être échangés contre de l’argent, des lots ou
+      quoi que ce soit en dehors du jeu&nbsp;;</li>
+  <li>ne peuvent être ni vendus, ni échangés, ni donnés à un autre joueur, et les comptes ne peuvent pas être vendus non plus&nbsp;;</li>
+  <li>peuvent être modifiés, par exemple quand nous rééquilibrons les prix, les récompenses ou les pouvoirs pour que le jeu reste équitable et
+      amusant. Nous ne vous retirerons pas quelque chose que vous avez payé sans une bonne raison (comme de la triche, un remboursement,
+      une erreur qui vous l’a donné, ou une carte, un mode ou un objet retiré pour tout le monde, voir la section 11), et une
+      modification ne touche jamais aux droits que la loi vous donne. Si nous retirons pour tout le monde quelque chose que vous avez acheté
+      avec de l’argent réel, ou avec des poissons que vous avez achetés, nous vous rendons les poissons que cela a coûté, dans tous les pays&nbsp;; là où
+      la loi vous donne davantage, comme la restitution de votre argent, vous l’obtenez aussi.</li>
+</ul>
+<p>
+  Si une erreur de notre part vous donne des pièces, des poissons ou des objets que vous ne devriez pas avoir (un bogue, un mauvais prix, une
+  panne de serveur), nous pouvons la corriger.
+</p>
+
+<h2 id="buying">6. Acheter avec de l’argent réel</h2>
+<p>
+  Vous pouvez acheter des packs de poissons et quelques autres packs avec de l’argent réel. Chaque achat se fait par
+  <strong>Google Play</strong> ou l’<strong>App Store</strong> d’Apple. La boutique encaisse le paiement, affiche le prix dans votre
+  monnaie et envoie le reçu. Nous ne voyons jamais votre carte. Le jeu ne vend rien en dehors des boutiques.
+</p>
+<p id="seller">
+  <strong>Qui vend.</strong> Dans l’Espace économique européen et au Royaume-Uni, le vendeur sur l’App Store est Apple
+  Distribution International Ltd. Sur Google Play, dans ces mêmes pays, le vendeur est Google Commerce Limited pour les achats faits avant le 1<sup>er</sup>&nbsp;mars
+  2027, et nous pour les achats faits à partir de ce jour. Dans tous les autres pays, sur Google Play, le vendeur, c’est nous, et sur l’App
+  Store, les conditions d’Apple indiquent qui est le vendeur.
+</p>
+<p id="withdraw">
+  <strong>Renoncer au contrat ici (annuler un achat).</strong> Si vous habitez dans l’Espace économique européen ou au
+  Royaume-Uni, vous pouvez annuler un achat de poissons dans les 14&nbsp;jours et récupérer votre argent pour les poissons que vous n’avez pas dépensés.
+  Vous n’avez pas à donner de raison.
+</p>
+<ul>
+  <li><strong>App Store&nbsp;:</strong> ouvrez votre compte Apple, puis Historique des achats, choisissez la commande et appuyez sur «&nbsp;Annuler
+      la transaction&nbsp;». C’est Apple qui décide et qui paie, selon ses propres conditions&nbsp;; nous ne pouvons pas rembourser nous-mêmes un achat fait sur l’App Store. Si
+      vous êtes bloqué, écrivez-nous et nous vous aiderons.</li>
+  <li><strong>Google Play&nbsp;:</strong> faites la demande sur la <a href="https://support.google.com/googleplay/answer/2479637">page des remboursements
+      de Google</a>, ou écrivez à <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>&nbsp;: «&nbsp;Je me rétracte de cet
+      achat&nbsp;», avec votre nom, votre ID joueur et le numéro de commande qui figure sur le reçu. Nous pouvons rembourser nous-mêmes un achat fait sur
+      Google Play. Nous confirmerons par courriel que nous avons reçu votre message, avec la date et l’heure, et nous vous rembourserons dans les 14
+      jours, par le moyen que vous avez utilisé pour payer.</li>
+</ul>
+<p>
+  Les poissons qui vous sont remboursés sont retirés du jeu. Pour les autres packs, votre droit d’annuler peut prendre fin au moment où le pack est
+  livré, si vous avez donné votre accord à cela au moment de payer dans la boutique. Si un pack n’est pas arrivé ou ne fonctionne pas, vous pouvez toujours
+  demander à récupérer votre argent.
+</p>
+<ul>
+  <li>Les achats arrivent généralement en quelques instants, une fois que la boutique a confirmé le paiement.</li>
+  <li><strong>Annulations et remboursements partout ailleurs.</strong> Là où la loi de l’endroit où vous habitez vous donne le droit d’annuler un
+      achat, vous l’exercez auprès de la boutique où vous avez acheté&nbsp;:
+      la <a href="https://support.google.com/googleplay/answer/2479637">page des remboursements de Google Play</a> ou
+      la <a href="https://support.apple.com/118223">page d’Apple pour demander un remboursement</a>. Le moment où ce droit prend fin
+      est fixé par la loi et indiqué au moment de payer dans la boutique. Quand cette loi le prévoit, vous n’avez pas à donner de raison. Si la boutique ne
+      vous aide pas, écrivez-nous à <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a> avec votre ID joueur et le
+      numéro de commande qui figure sur votre reçu, et nous réglerons cela avec vous.</li>
+  <li><strong>Si un achat est remboursé</strong> ou rétrofacturé par votre banque, le jeu reprend ce qu’il a donné&nbsp;: les
+      poissons (même si cela vous laisse en dessous de zéro) et tout ce qui venait avec. Si seuls les poissons que vous n’aviez pas
+      dépensés vous ont été remboursés, comme indiqué plus haut pour l’Europe, seuls ces poissons sont repris.</li>
+  <li>Un achat qui n’est pas arrivé&nbsp;: écrivez-nous avec votre ID joueur (PARAMÈTRES &rarr; ID JOUEUR &rarr;
+      COPIER), ou votre nom de chat et votre code ami, et nous examinerons la situation.</li>
+</ul>
+<p>
+  Rien dans cette section ne limite les remboursements ou les autres droits que la loi vous donne.
+</p>
+
+<h2>7. Publicités</h2>
+<p>
+  Sur Android et iPhone, le jeu montre de courtes <strong>vidéos avec récompense</strong>, uniquement quand vous choisissez d’appuyer sur un bouton
+  vidéo, fournies par Google AdMob. Les publicités sont faites par d’autres entreprises et choisies par Google&nbsp;; nous ne sommes pas
+  responsables de ce qu’elles proposent, et toucher une publicité peut vous faire sortir du jeu. Les publicités qui peuvent vous être
+  montrées dépendent de votre âge, comme l’explique la <a href="./#ads">politique de confidentialité</a>. Si vous voyez un jour une publicité
+  qui n’a pas sa place dans un jeu auquel jouent des enfants, merci de nous le dire.
+</p>
+
+<h2 id="fair-play">8. Jouer loyalement</h2>
+<p>Pour que le jeu reste équitable et agréable pour tous, vous vous engagez à ne pas&nbsp;:</p>
+<ul>
+  <li>utiliser de triche, de copies piratées ou modifiées du jeu, de bots, de scripts ou quoi que ce soit qui joue à votre place&nbsp;;</li>
+  <li>exploiter exprès un bogue pour gagner des pièces, des poissons, des objets ou un meilleur rang (merci de le signaler plutôt)&nbsp;;</li>
+  <li>attaquer ou surcharger les serveurs du jeu, essayer de vous y introduire, ou contourner leurs limites&nbsp;;</li>
+  <li>créer des comptes supplémentaires pour recevoir plus d’une fois des cadeaux, des invitations ou des récompenses&nbsp;;</li>
+  <li>vendre, acheter ou échanger des comptes, des pièces, des poissons ou des objets contre de l’argent réel ou quoi que ce soit d’autre&nbsp;;</li>
+  <li>choisir un nom grossier, haineux, sexuel ou qui se fait passer pour quelqu’un d’autre, ni harceler qui que ce soit.</li>
+</ul>
+<p>
+  Si quelqu’un enfreint ces règles, nous pouvons faire ce qui correspond à ce qui s’est passé, et seulement cela&nbsp;: reprendre ce qui a été
+  gagné de cette façon, changer un nom, remettre à zéro une place dans un classement ou, pour les cas graves ou répétés, suspendre ou
+  fermer le compte. Nous ne fermons jamais un compte simplement parce que nous en avons envie. Si vous nous écrivez, nous vous
+  disons ce que nous avons fait et pourquoi&nbsp;; et si vous pensez que nous nous sommes trompés, une personne réexaminera la décision.
+</p>
+<p id="banned">
+  <strong>Jamais permis ici, pour personne, à aucun âge&nbsp;:</strong> tout ce qui soutient le terrorisme&nbsp;; tout contenu sexuel concernant
+  des enfants, et le fait de contacter un enfant dans un but sexuel&nbsp;; la pornographie&nbsp;; tout ce qui encourage le suicide, l’automutilation ou un trouble
+  alimentaire&nbsp;; la haine, les menaces, le harcèlement ou la traque d’une personne&nbsp;; montrer ou encourager une violence grave envers des personnes
+  ou des animaux&nbsp;; les défis dangereux&nbsp;; la prise de substances nocives&nbsp;; se moquer du corps de quelqu’un&nbsp;; les images intimes d’autrui&nbsp;; la fraude&nbsp;; la vente de drogues ou d’armes&nbsp;;
+  et tout ce qui est par ailleurs contraire à la loi. Le jeu est conçu pour qu’il n’y ait presque aucun endroit où mettre de telles choses&nbsp;: pas de
+  discussion écrite, pas de voix, pas d’images, pas de fichiers et pas de liens venant d’autres joueurs. Si l’une de ces choses apparaît malgré tout, nous la
+  retirons rapidement une fois que nous en avons connaissance, et une image intime d’une personne dans les 48&nbsp;heures suivant son signalement. Toute personne qui
+  partage du contenu lié à l’abus sexuel d’enfants perd son compte, et nous le signalons aux autorités.
+</p>
+<p id="protect"><strong>Comment nous vous protégeons de chacune de ces choses&nbsp;:</strong></p>
+<ul>
+  <li><strong>Le soutien au terrorisme.</strong> Il n’y a aucun endroit dans le jeu où le mettre. Si nous en apprenons l’existence, ou celle d’un
+      compte appartenant à un groupe interdit, nous le retirons rapidement.</li>
+  <li><strong>L’abus sexuel d’enfants.</strong> Aucune image, aucun fichier, aucun lien ni message écrit ne passe entre les joueurs, et l’âge d’un joueur
+      n’est montré à personne. Si nous apprenons quelque chose, nous le retirons rapidement, nous fermons le compte et nous le signalons.</li>
+  <li><strong>Tout ce qui est par ailleurs contraire à la loi.</strong> De même&nbsp;: aucun endroit où le mettre, et une fois que
+      nous en avons connaissance, nous le retirons rapidement.</li>
+  <li><strong>La pornographie, le suicide, l’automutilation et les troubles alimentaires.</strong> Chacun est interdit pour tout le monde. Un autre joueur ne
+      peut rien envoyer de tel à un enfant, quel que soit son âge, car les joueurs ne peuvent pas envoyer leurs propres mots, images ou liens.</li>
+  <li><strong>La haine et les insultes, le harcèlement, la violence grave, les défis dangereux, les substances nocives, les moqueries sur le corps.</strong>
+      Les amis ne peuvent envoyer que les phrases toutes faites du jeu, et vous pouvez bloquer n’importe qui. Là où l’on peut écrire un nom, la section 9 explique
+      comment il est vérifié. En dessous de 13&nbsp;ans, chaque ami attend que vous appuyiez sur ACCEPTER, et à partir de la version 0.4.9
+      le jeu montre à tous les autres, amis compris, un nom qu’il a créé lui-même et ne propose aucun inconnu comme ami.</li>
+</ul>
+<p>
+  La seule vérification automatique de telles choses est celle des noms écrits par les joueurs (section 9). Là où l’on ne peut pas écrire de nom, comme au Royaume-Uni, nous n’en utilisons aucune.
+</p>
+<p id="complain">
+  <strong>Comment se plaindre.</strong> Tout le monde peut le faire&nbsp;: un joueur, un enfant, un parent, ou quelqu’un qui ne joue pas du tout. Utilisez
+  PARAMÈTRES &rarr; AIDE &amp; SUPPORT dans le jeu, ou écrivez à
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>. Vous pouvez vous plaindre de quelque chose qui ne devrait pas
+  se trouver dans le jeu, d’un autre joueur, d’une décision que nous avons prise à votre sujet, ou parce que vous pensez que nous ne faisons pas ce que la
+  loi exige de nous. Vous pouvez aussi vous plaindre si le jeu s’est trompé sur votre âge. Une personne lit votre plainte rapidement, vous répond et corrige ce
+  qui n’allait pas&nbsp;: ce qui ne devrait pas être ici est retiré, et ce que nous vous avons pris par erreur vous est rendu. Si vous n’êtes pas d’accord avec la
+  réponse, écrivez de nouveau et une personne regardera encore une fois.
+</p>
+<p id="court">
+  Si nous retirons quelque chose qui est à vous, ou si nous suspendons ou fermons votre compte, d’une façon que ces conditions ne permettent pas, vous pouvez aussi
+  agir en justice pour rupture de contrat.
+</p>
+
+<h2 id="names">9. Noms, amis et messages</h2>
+<p>
+  Votre nom de chat peut être vu par les autres joueurs (si vous avez moins de 13&nbsp;ans, à partir de la version 0.4.9 il vient toujours de la liste du jeu&nbsp;; dans les versions antérieures, seuls les amis que vous avez acceptés voient un nom que vous avez tapé). Merci de ne jamais y mettre votre vrai nom, votre école ou quoi que ce soit de privé.
+  Il n’y a pas de discussion écrite&nbsp;: les amis peuvent seulement envoyer des phrases toutes faites, et seuls les amis peuvent en envoyer. Vous pouvez
+  bloquer n’importe quel joueur. Si vous avez 13&nbsp;ans ou plus et que vous partagez votre lien ou votre code ami, la personne qui arrive
+  par ce lien ou ce code devient votre ami sans que vous appuyiez sur ACCEPTER&nbsp;; en dessous de 13&nbsp;ans, chaque demande attend votre réponse. Au Canada et en Corée du Sud, un joueur de moins de 14&nbsp;ans, et aux États-Unis un joueur de moins de 13&nbsp;ans, joue sans internet&nbsp;: il n’a donc ni amis ni achats avec de l’argent réel&nbsp;; au Brésil, un joueur de moins de 14&nbsp;ans n’a ni l’un ni l’autre (à partir de la version 0.4.9).
+</p>
+<p>
+  <strong>Les règles pour les noms.</strong> Dans l’Union européenne, en Norvège, en Islande, au Liechtenstein, au Royaume-Uni et en
+  Suisse, les noms viennent de la liste du jeu et ne peuvent pas être tapés (à partir de la version 0.4.9). Partout ailleurs, un nom que vous tapez doit compter de 3 à 14&nbsp;caractères&nbsp;: seulement des lettres sans accent (A à Z) et des chiffres.
+  Il ne doit pas être grossier, haineux ou sexuel, ni parler de drogue ou de violence, ni se faire passer pour quelqu’un d’autre, ni contenir
+  le vrai nom de qui que ce soit ou d’autres informations privées. <strong>Comment ils sont vérifiés&nbsp;:</strong> chaque nom tapé
+  est vérifié automatiquement, sur le téléphone puis de nouveau sur notre serveur, à l’aide d’une liste de mots grossiers et
+  haineux&nbsp;; un nom qui ne passe pas est refusé. Cette vérification ne peut pas tout repérer, c’est pourquoi chacun peut signaler un nom.
+  <strong>Pour signaler un nom</strong>, appuyez sur SIGNALER
+  à côté de lui dans le jeu (à partir de la version 0.4.9, hors d’Europe), ou écrivez à
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a> en indiquant le nom et l’endroit où vous l’avez vu&nbsp;; écrivez-nous aussi
+  pour tout autre contenu qui ne devrait pas se trouver dans le jeu. <strong>Dans les versions antérieures, il faut nous écrire,</strong> et nous répondons par e-mail. Si le nom enfreint les règles, nous le remplaçons définitivement par un nom inventé, et
+  pour les cas graves ou répétés, nous pouvons prendre les mesures de la section 8.
+</p>
+<p>
+  <strong>À partir de la version 0.4.9&nbsp;:</strong> quand trois joueurs différents signalent un nom en l’espace d’une semaine, les joueurs qui ont cette version ou une version plus récente voient
+  un nom inventé à sa place jusqu’à ce qu’une personne l’ait examiné, et le jeu dit à son propriétaire que le nom est masqué, et aussi si nous le remplaçons définitivement. Quand une personne a pris une décision sur un nom que vous avez signalé, le jeu vous dit une fois, la prochaine fois que vous jouez en ligne dans les 30&nbsp;jours, si le nom a été changé ou s’il reste. Si le nom a été inventé par le jeu, le jeu vous dit lui-même qu’il reste. Il se peut que vous ne receviez pas de réponse si votre signalement n’a pas pu nous parvenir en 7&nbsp;jours, si vous en aviez déjà envoyé dix ce jour-là, si le joueur n’utilisait plus ce nom ou si nous n’avons pas pu savoir à qui il était, ou si personne n’a décidé en 180&nbsp;jours. Si votre nom a été remplacé, vous pouvez contester dans les 30&nbsp;jours à la même adresse&nbsp;: une personne
+  réexamine le nom et vous dit dans les 30&nbsp;jours ce qui a été décidé et pourquoi.
+  Merci de ne signaler que les noms dont vous pensez vraiment qu’ils enfreignent les règles.
+</p>
+<p>
+  Le jeu montre votre nom de chat et des enregistrements de vos matchs à d’autres joueurs (par exemple,
+  l’enregistrement d’un de vos matchs peut jouer le rôle d’un adversaire). En jouant, vous nous autorisez à le faire, dans le jeu,
+  aussi longtemps que votre compte existe.
+</p>
+
+<h2>10. Le jeu en ligne</h2>
+<p>
+  Les matchs en ligne, les classements, les amis et la sauvegarde de votre progression ont besoin d’internet et de services exploités par
+  Google et Unity. Nous travaillons pour qu’ils continuent de fonctionner, mais nous ne pouvons pas promettre que le jeu sera toujours
+  disponible, sans interruption ou sans bogue. Certains joueurs et adversaires en ligne peuvent être des chats joués
+  par l’ordinateur ou des rediffusions de matchs d’autres joueurs.
+</p>
+
+<h2>11. Changements du jeu</h2>
+<p>
+  Meowtropolis est souvent mis à jour. Nous pouvons ajouter, modifier ou retirer des cartes, des modes, des chats, des pouvoirs, des prix, des récompenses
+  et d’autres fonctions, mais uniquement pour ces raisons&nbsp;: corriger des problèmes, garder le jeu équilibré et équitable, garder
+  le jeu sûr, respecter la loi ou les règles des boutiques, faire en sorte qu’il fonctionne sur les nouveaux téléphones, ou l’enrichir. Vous ne payez jamais pour
+  un changement en lui-même. Certaines mises à jour sont nécessaires pour continuer à jouer en ligne. Nous fournissons les mises à jour nécessaires pour que
+  le jeu continue de fonctionner comme décrit aussi longtemps que nous le proposons.
+</p>
+<p>
+  Si un changement dégrade clairement quelque chose que vous avez payé, nous vous le dirons dans le jeu à l’avance, et vous
+  gardez les droits que la loi vous donne&nbsp;: dans l’Union européenne et au Royaume-Uni, par exemple, le droit
+  de mettre fin à notre contrat sans frais dans les 30&nbsp;jours après en avoir été informé ou après le changement, la date la plus tardive étant retenue, et de récupérer la part de ce que vous avez
+  payé que vous ne pouvez plus utiliser.
+</p>
+
+<h2>12. Si le jeu ferme</h2>
+<p>
+  Nous espérons que Meowtropolis durera longtemps, mais nous pourrions un jour l’arrêter, ou l’arrêter dans certains pays.
+  Dans ce cas, nous le dirons dans le jeu <strong>au moins 30&nbsp;jours avant</strong>, et à partir du jour de cette annonce, le jeu
+  ne vendra plus rien contre de l’argent réel. Quand le jeu ferme, les pièces, les poissons et les objets ne sont plus utilisables. Là où la loi vous donne
+  droit à un remboursement dans ce cas, vous l’obtiendrez.
+</p>
+
+<h2>13. Le jeu est fourni «&nbsp;tel quel&nbsp;»</h2>
+<p>
+  <strong>Si vous habitez au Québec, la phrase suivante ne s’applique pas à vous.</strong> Nous faisons le jeu avec soin, mais dans la mesure où la loi le permet, il est fourni tel quel et selon sa disponibilité,
+  sans promesse qu’il conviendra à un usage particulier ou qu’il n’aura jamais de problème. Cela ne touche pas aux
+  droits que la loi vous donne et qui ne peuvent pas vous être retirés, comme votre droit, en tant que consommateur, à un contenu numérique
+  conforme à sa description et qui fonctionne comme il le doit.
+</p>
+
+<h2>14. Notre responsabilité</h2>
+<p>
+  <strong>Si vous habitez au Québec, les deux phrases suivantes ne s’appliquent pas à vous.</strong> Dans la mesure où la loi le permet, nous ne sommes pas responsables des pertes que nous ne pouvions pas raisonnablement prévoir, ni
+  des problèmes causés par des choses hors de notre contrôle (comme votre téléphone, votre connexion internet, une
+  boutique d’applications ou une panne d’un service dont dépend le jeu).
+</p>
+<p>
+  Dans la mesure où la loi le permet, notre
+  responsabilité totale envers vous est limitée au <strong>plus élevé de ces deux montants&nbsp;: ce que vous avez payé pour des achats dans le jeu au cours
+  des 12&nbsp;mois précédant le problème, ou 50&nbsp;$&nbsp;US</strong>.
+</p>
+<p>
+  Rien de tout cela ne limite notre responsabilité en cas de décès ou de blessure causés par notre négligence, en cas de
+  fraude, pour les dommages que nous causons volontairement ou par faute lourde, ou pour tout autre cas où la loi ne nous
+  permet pas de la limiter. Si quelque chose que nous fournissons endommage votre téléphone ou un autre contenu numérique parce que nous n’avons pas
+  pris un soin raisonnable, nous réparerons le dommage ou le paierons, comme la loi l’exige.
+</p>
+
+<h2>15. Les services d’autres entreprises</h2>
+<p>
+  Le jeu utilise des services de Google (Google Play, Play Jeux, Firebase, AdMob), d’Unity et d’Apple. Leurs
+  propres conditions et politiques de confidentialité s’appliquent à ce que font ces entreprises. Si vous jouez sur iPhone ou iPad, la
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">licence standard d’Apple pour les
+  apps</a> s’applique aussi à l’application&nbsp;; Apple n’est pas responsable du jeu ni de son assistance.
+  Le jeu contient aussi des polices de caractères et du code open source faits par d’autres personnes&nbsp;; leurs noms et leurs licences se trouvent dans le jeu, dans
+  PARAMÈTRES &rarr; LICENCES (à partir de la version 0.4.9).
+</p>
+
+<h2>16. Changements de ces conditions</h2>
+<p>
+  Nous ne pouvons mettre à jour ces conditions que lorsque le jeu, la loi ou les règles des boutiques changent, ou pour les rendre
+  plus claires. La date en haut de la page changera. Pour un changement important, nous vous préviendrons dans le jeu
+  <strong>au moins 30&nbsp;jours avant</strong> qu’il s’applique. Un changement ne modifie jamais le prix ou le contenu de
+  quelque chose que vous avez déjà acheté. Si vous continuez à jouer après cela, les nouvelles conditions s’appliquent&nbsp;; si vous n’êtes pas d’accord
+  avec elles, vous pouvez arrêter de jouer et supprimer votre compte. Refuser ne vous coûte rien, et vous gardez les droits que la loi vous donne sur ce que vous avez acheté.
+</p>
+
+<p>
+  <strong>Si vous habitez au Québec&nbsp;:</strong> au moins 30&nbsp;jours avant qu’un changement s’applique, le jeu vous montre le nouveau texte, l’ancien texte
+  et la date. Vous pouvez refuser le changement et mettre fin à ces conditions, sans frais, jusqu’à 30&nbsp;jours après son entrée en vigueur, en supprimant votre compte ou en nous écrivant.
+</p>
+
+<h2>17. La loi, et en cas de problème</h2>
+<p>
+  Si vous avez un problème, merci de nous écrire d’abord à
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>&nbsp;; la plupart des choses peuvent être réglées rapidement.
+</p>
+<p>
+  Vous gardez toutes les protections que les lois sur la consommation du pays où vous habitez vous donnent et qui ne peuvent pas
+  être retirées par un contrat (en Australie, par exemple, les garanties accordées aux consommateurs par l’Australian Consumer
+  Law), et vous pouvez porter une réclamation devant les tribunaux de l’endroit où vous habitez.
+</p>
+
+<h2>18. Le reste</h2>
+<ul>
+  <li>Si une partie de ces conditions ne peut pas être appliquée, le reste s’applique toujours.</li>
+  <li>Si nous ne faisons pas respecter une règle tout de suite, nous pouvons toujours la faire respecter plus tard.</li>
+  <li>Vous ne pouvez pas transférer à quelqu’un d’autre vos droits au titre de ces conditions. Nous pouvons transférer le jeu, et
+      ces conditions avec lui, à un autre propriétaire, par exemple une société que Ben Dabas crée pour l’exploiter&nbsp;; vos
+      droits restent les mêmes.</li>
+  <li>Ces conditions ont été rédigées <a href="../terms.html" lang="en" hreflang="en">en anglais</a>, et ceci en est la version
+      française. Le texte anglais est l’original et la version de référence&nbsp;; en cas de différence, c’est la version
+      anglaise qui s’applique, sauf si la loi de l’endroit où vous habitez en dispose autrement (en Israël, par exemple, c’est la version
+      la plus favorable pour vous qui s’applique). Si vous habitez au Québec, vous pouvez toujours vous appuyer sur la version
+      française. Il existe aussi une <a href="../he/terms.html" lang="he" hreflang="he">version en hébreu</a>.</li>
+</ul>
+
+<div class="contact">
+  <h2 style="margin-top:0">Contact</h2>
+  <p>
+    Des questions sur ces conditions, un achat, un nom ou autre chose&nbsp;:<br>
+    <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>
+  </p>
+</div>
+
+<footer>
+  Meowtropolis &mdash; conditions d’utilisation. &middot; <a href="./">Politique de confidentialité</a> &middot; <a href="../terms.html" lang="en" hreflang="en">English</a> &middot; <a href="../he/terms.html" lang="he" dir="rtl" hreflang="he">בעברית</a>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité de Meowtropolis</title>
+<meta name="description" content="Ce que Meowtropolis recueille, ce qu’il ne recueille pas, et comment le faire supprimer.">
+<link rel="alternate" hreflang="en" href="https://bendabas.github.io/meowtropolis-legal/">
+<link rel="alternate" hreflang="he" href="https://bendabas.github.io/meowtropolis-legal/he/">
+<link rel="alternate" hreflang="fr" href="https://bendabas.github.io/meowtropolis-legal/fr/">
+<link rel="alternate" hreflang="x-default" href="https://bendabas.github.io/meowtropolis-legal/">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f5f2;
+    --panel: #ffffff;
+    --ink: #1c1b19;
+    --ink-soft: #55524d;
+    --line: #e2ded6;
+    --accent: #b4531c;
+    --accent-soft: #fdf1e7;
+    --good-bg: #eef6ee;
+    --good-line: #cfe3cf;
+    --good-ink: #24541f;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14130f;
+      --panel: #1c1b17;
+      --ink: #efece4;
+      --ink-soft: #b3ada1;
+      --line: #302d27;
+      --accent: #f0954f;
+      --accent-soft: #2a1f15;
+      --good-bg: #17231a;
+      --good-line: #2c4630;
+      --good-ink: #a8d5a5;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    padding: 0 20px 96px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 36px;
+  }
+
+  .kicker {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 6vw, 42px);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+
+  .dateline {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .placeholder {
+    display: inline-block;
+    background: var(--accent-soft);
+    border: 1px dashed var(--accent);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 1px 8px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 23px;
+    letter-spacing: -0.01em;
+    margin: 44px 0 12px;
+    padding-top: 6px;
+  }
+
+  h3 {
+    font-size: 18px;
+    margin: 26px 0 8px;
+  }
+
+  p { margin: 0 0 14px; }
+
+  ul { margin: 0 0 16px; padding-left: 22px; }
+
+  li { margin-bottom: 7px; }
+
+  strong { font-weight: 700; }
+
+  a { color: var(--accent); }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 22px 24px 8px;
+    margin: 0 0 8px;
+  }
+
+  .summary h2 { margin-top: 0; font-size: 20px; }
+
+  .never {
+    background: var(--good-bg);
+    border: 1px solid var(--good-line);
+    border-radius: 10px;
+    padding: 20px 24px 6px;
+  }
+
+  .never h2 { margin-top: 0; color: var(--good-ink); }
+
+  .never ul { list-style: none; padding-left: 0; }
+
+  .never li { padding-left: 26px; position: relative; }
+
+  .never li::before {
+    content: "\2715";
+    position: absolute;
+    left: 4px;
+    top: 0;
+    color: var(--good-ink);
+    font-weight: 700;
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px 6px;
+    margin: 0 0 18px;
+  }
+
+  .card h3 { margin-top: 0; }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 18px; }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 460px;
+    font-size: 15.5px;
+  }
+
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  th {
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .note {
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .contact {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 20px 24px 8px;
+    margin-top: 8px;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Meowtropolis &middot; <a href="../" lang="en" hreflang="en">English</a> &middot; <a href="../he/" lang="he" dir="rtl" hreflang="he">בעברית</a></p>
+  <h1>Politique de confidentialité</h1>
+  <p class="dateline">Première version française, 25 décembre 2026, pour la version 0.4.9 du jeu. Voir aussi les <a href="terms.html">conditions d’utilisation</a>.</p>
+  <p class="dateline" id="versions"><strong>«&nbsp;À partir de la version 0.4.9&nbsp;»</strong> signifie&nbsp;: dès que votre copie du jeu est cette version ou une version plus récente. Cette page parle aussi des versions antérieures. Les PARAMÈTRES du jeu indiquent la version que vous avez.</p>
+</header>
+
+<div class="summary">
+  <h2>En bref</h2>
+  <ul>
+    <li>Il n’y a pas d’inscription. Le jeu crée lui-même un compte pour vous, et il ne vous demande jamais votre <strong>vrai</strong> nom, votre adresse courriel ni votre numéro de téléphone. Le seul nom dans le jeu est le nom de chat sous lequel vous jouez (voir plus bas).</li>
+    <li>La première fois que vous ouvrez le jeu, il vous demande <strong>quel âge vous avez</strong>. Cette réponse décide de la façon dont votre nom est montré aux autres joueurs&nbsp;: <strong>si vous avez moins de 13&nbsp;ans, tous les autres, amis compris, voient un nom tiré de la liste du jeu</strong>, jamais un nom que vous avez tapé (à partir de la version 0.4.9&nbsp;; dans les versions antérieures, les amis que vous avez acceptés voient le nom que vous avez tapé).</li>
+    <li>Le jeu attribue à votre fichier de sauvegarde un <strong>numéro aléatoire</strong> à la première ouverture. C’est ce numéro qui permet au classement de distinguer un joueur d’un autre. Ce n’est pas votre téléphone, et ce n’est pas vous.</li>
+    <li>Vous recevez un <strong>nom de chat</strong>, comme SleepyBiscuit. Vous pouvez le changer. Les autres joueurs peuvent le voir, alors n’y mettez pas votre vrai nom, s’il vous plaît.</li>
+    <li>Quand vous terminez un match, le jeu envoie le <strong>résultat</strong> de ce match pour qu’il puisse apparaître au classement et pour que d’autres personnes puissent jouer contre un enregistrement de votre partie.</li>
+    <li>Vous pouvez ajouter des <strong>amis</strong>. Un ami voit quand vous êtes en ligne et peut vous inviter à jouer. Il n’y a <strong>pas de messagerie où l’on tape du texte</strong>&nbsp;: les amis peuvent seulement s’envoyer quelques phrases toutes faites, comme BIEN JOUÉ&nbsp;!. Sur Android et sur iPhone, le jeu peut vous prévenir quand un ami se connecte.</li>
+    <li>Il y a des <strong>publicités, mais seulement des vidéos que vous choisissez de regarder</strong> pour obtenir une récompense, fournies par <strong>Google AdMob</strong>. <strong>Avant 18&nbsp;ans, elles ne sont jamais personnalisées</strong>, et avant 13&nbsp;ans ce sont uniquement des publicités pour enfants. Sur Android, seul un joueur qui dit avoir 18&nbsp;ans ou plus peut recevoir des publicités personnalisées, et en Europe seulement s’il accepte. <strong>Sur iPhone, aucune publicité n’est jamais personnalisée</strong>, pour personne. <a href="#ads">Comment fonctionnent les publicités</a>.</li>
+    <li>Rien de ce que vous faites ici n’est vendu, et nous ne vous suivons pas dans d’autres applications (sur Android, la bibliothèque publicitaire de Google peut le faire pour les publicités personnalisées d’un adulte&nbsp;; <a href="#ads">voici comment le désactiver</a>). La seule chose partagée à des fins de marketing est un comptage (sur Android et iPhone) de quelques moments, comme l’ouverture du jeu et la fin du tutoriel, pour que nos propres publicités pour Meowtropolis touchent des personnes qui jouent (<a href="#first-open">expliqué ici</a>)&nbsp;; il ne contient aucun identifiant publicitaire et n’est jamais utilisé pour personnaliser les publicités que vous voyez. À partir de la version 0.4.9, il n’est jamais envoyé pour un enfant de moins de 13&nbsp;ans, et il n’est envoyé qu’après une réponse de 13&nbsp;ans ou plus&nbsp;; aux États-Unis, de 18&nbsp;ans ou plus&nbsp;; en Europe et au Canada, seulement après le oui d’un adulte.</li>
+    <li>Vous pouvez <strong>supprimer votre compte</strong> et tout ce que nos serveurs détiennent à son sujet&nbsp;: dans le jeu (PARAMÈTRES &rarr; SUPPRIMER LE COMPTE, le bouton rouge de la rangée du bas), ou sur <a href="delete.html">cette page</a> si vous n’avez plus le jeu. Dans le jeu, la suppression a lieu 7&nbsp;jours après votre demande&nbsp;; elle peut donc être annulée si vous changez d’avis.</li>
+  </ul>
+</div>
+
+<h2>Qui a écrit cette page</h2>
+<p>
+  Meowtropolis est fait par une seule personne, Ben Dabas. Le jeu entier, le classement et les petits
+  serveurs qui sont derrière sont à lui. Il n’y a ni entreprise, ni équipe marketing, et personne d’autre n’y a accès.
+  En termes de protection des données, Ben est le «&nbsp;responsable du traitement&nbsp;»&nbsp;: la personne qui décide de ce qui est recueilli
+  et qui en répond. Vous pouvez toujours lui écrire à
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>, en anglais ou en hébreu (depuis le Canada, en français aussi), depuis n’importe quel pays,
+  et il répond lui-même. C’est aussi à cette adresse que les joueurs d’Europe et du Royaume-Uni nous joignent&nbsp;;
+  il n’y a pas d’autre bureau.
+</p>
+<p class="note">
+  Cette page est la traduction française de la politique de confidentialité, écrite en anglais&nbsp;; elle existe aussi
+  <a href="../he/" lang="he" hreflang="he">en hébreu</a>. Le texte anglais est l’original et
+  la version de référence&nbsp;; si les deux diffèrent, c’est l’anglais qui s’applique, sauf si la loi du lieu où vous vivez en
+  dispose autrement. Au Québec, vous pouvez toujours vous appuyer sur la version française.
+</p>
+
+<div class="never">
+  <h2>Ce que Meowtropolis ne recueille jamais</h2>
+  <p>Ce n’est pas une promesse sur notre conduite. Ces choses ne sont tout simplement pas dans le jeu &mdash; nulle part il n’y a de code qui les demande.</p>
+  <ul>
+    <li><strong>Pas de vrai nom, d’adresse courriel ni de numéro de téléphone.</strong> Il n’y a ni formulaire d’inscription ni écran de connexion&nbsp;; le compte est créé par le jeu lui-même, et le seul nom est votre nom de chat.</li>
+    <li><strong>Pas d’identifiant matériel, et pas d’identifiant publicitaire pour les moins de 18&nbsp;ans.</strong> Le jeu lui-même ne lit jamais l’identifiant publicitaire. La bibliothèque publicitaire de Google qu’il contient ne peut l’utiliser que pour un joueur qui a dit avoir 18&nbsp;ans ou plus (voir <a href="#ads">Publicités</a>)&nbsp;; pour tous les plus jeunes, chaque demande de publicité est marquée pour qu’il ne soit pas utilisé. Rien dans le jeu ne permet à quiconque de suivre un enfant dans l’application d’une autre entreprise. Sur iPhone, le jeu ne demande jamais l’identifiant publicitaire et n’affiche jamais la question d’Apple sur le suivi&nbsp;; sur un iPhone, personne, quel que soit son âge, n’est donc suivi dans d’autres applications. (Les alertes d’ami ont besoin d’une adresse qui permet à une notification d’atteindre ce jeu sur votre téléphone, ce qui est expliqué <a href="#alerts">plus bas</a>&nbsp;; et la bibliothèque publicitaire de Google utilise un «&nbsp;app set ID&nbsp;», expliqué <a href="#ads">plus bas</a>.)</li>
+    <li><strong>Pas de position géographique.</strong> Le jeu n’a pas l’autorisation de savoir où vous êtes et ne la demande jamais. Il lit en revanche le <strong>pays</strong> sur lequel votre téléphone est réglé et son réglage de <strong>fuseau horaire</strong>&nbsp;; <a href="#timezone">voici pourquoi</a>.</li>
+    <li><strong>Pas de contacts, de photos, d’appareil photo, de micro ni de fichiers.</strong> Vos amis dans le jeu sont des personnes que vous avez ajoutées dans le jeu, pas les contacts de votre téléphone.</li>
+    <li><strong>Pas de publicités personnalisées pour les moins de 18&nbsp;ans, et pas d’entreprises de suivi.</strong> Les seules publicités sont les vidéos avec récompense de Google AdMob que vous choisissez de regarder. Chaque demande pour un joueur de moins de 13&nbsp;ans est marquée comme venant d’un enfant, et chaque demande pour un joueur de moins de 18&nbsp;ans est marquée comme venant d’une personne n’ayant pas l’âge du consentement, avec la personnalisation désactivée. Il n’y a dans le jeu aucune entreprise d’attribution distincte (qui suit d’où viennent les joueurs). Le seul service d’analyse externe est <a href="#first-open">Google Analytics for Firebase</a>, sur Android et iPhone, qui compte que le jeu a été ouvert, que le tutoriel a été terminé, que le premier match après celui-ci a commencé et quelques autres choses (la liste complète s’y trouve), et qui ne lit jamais l’identifiant publicitaire. Les statistiques matérielles et les diagnostics du moteur propres à Unity sont désactivés.</li>
+    <li><strong>Pas de messagerie où l’on tape du texte.</strong> Les joueurs ne peuvent pas s’écrire. Les amis peuvent envoyer l’une des douze phrases toutes faites, et rien d’autre.</li>
+    <li><strong>Pas de numéros de carte ni d’informations de paiement.</strong> Si vous achetez des poissons, c’est Google (sur Android) ou Apple (sur iPhone) qui s’occupe du paiement. Le jeu ne voit jamais la carte.</li>
+    <li><strong>Pas de date de naissance.</strong> Le jeu vous demande une fois quel âge vous avez, et utilise la réponse uniquement pour décider comment votre nom est montré aux autres joueurs et quel type de publicités peut vous être montré (voir <a href="#age">votre âge</a>).</li>
+  </ul>
+</div>
+
+<h2>Qui vous êtes, dans le jeu</h2>
+
+<h3>Votre numéro de joueur</h3>
+<p>
+  La première fois que vous ouvrez Meowtropolis, le jeu écrit un long numéro aléatoire dans son fichier de sauvegarde, sur
+  votre téléphone. Chaque résultat de match que le jeu envoie porte ce numéro, pour que le classement sache que
+  la partie d’aujourd’hui et celle de la semaine dernière appartiennent au même joueur.
+</p>
+<p>
+  C’est un numéro aléatoire tout neuf, qui n’est tiré de rien dans votre téléphone. Personne ne peut remonter de ce numéro
+  à une personne, à un appareil ou à un compte. Supprimer le jeu supprime le fichier de sauvegarde, donc une nouvelle installation reçoit un
+  nouveau numéro de joueur&nbsp;; si le jeu peut vous reconnecter (Google Play Jeux sur Android, Game Center sur iPhone), votre compte et
+  votre progression reviennent avec.
+</p>
+<p class="note">
+  Une exception, et c’est votre choix&nbsp;: si vous utilisez la fonction qui relie deux de vos propres téléphones,
+  vous tapez le même code court sur les deux, et ce code devient le numéro de joueur sur les deux.
+</p>
+
+<h3>Votre code ami</h3>
+<p>
+  Pour rendre les amis possibles, le jeu vous donne aussi un <strong>code ami</strong>&nbsp;: huit lettres
+  et chiffres aléatoires, comme K7M2QX9A. Comme votre numéro de joueur, il est inventé par le jeu et n’est
+  tiré ni de vous ni de votre téléphone. C’est ce que vous donnez à un ami pour qu’il puisse vous ajouter.
+</p>
+<p>
+  Les amis sont rattachés au compte qu’Unity donne à votre copie du jeu (voir
+  <a href="#live">jouer contre d’autres personnes</a>), et non à votre numéro de joueur. Ce numéro de compte n’est
+  jamais montré à personne.
+</p>
+
+<h3 id="age">Votre âge</h3>
+<p>
+  La première fois que vous ouvrez Meowtropolis, il vous demande quel âge vous avez, une seule fois. Le jeu utilise la réponse pour deux
+  choses&nbsp;: la façon dont votre nom est montré aux autres joueurs (voir plus bas), et le type de publicités qui peut vous être montré
+  &mdash; des publicités pour enfants avant 13&nbsp;ans, des publicités ordinaires sans personnalisation de 13 à 17&nbsp;ans, et éventuellement
+  des publicités personnalisées à partir de 18&nbsp;ans (voir <a href="#ads">Publicités</a>). Le jeu conserve seulement celui de ces groupes auquel vous
+  appartenez, pas l’âge lui-même.
+</p>
+<p>
+  Pour un joueur de moins de 13&nbsp;ans, notre serveur conserve aussi une mention qui dit seulement «&nbsp;moins de 13&nbsp;ans&nbsp;» (sans âge),
+  pour que le surnom inventé soit utilisé partout où d’autres joueurs peuvent vous voir, même si vous réinstallez le
+  jeu. Cette mention disparaît quand vous supprimez votre compte. Il n’est jamais indiqué à nos serveurs si vous avez de 13 à 17&nbsp;ans ou
+  18&nbsp;ans ou plus (la fiche de rappel, si vous en avez une, dit seulement «&nbsp;moins de 13&nbsp;ans&nbsp;» ou «&nbsp;13&nbsp;ans ou
+  plus&nbsp;»).
+</p>
+<p>
+  <strong>La tranche d’âge de la boutique d’applications.</strong> À partir de la version 0.4.9, là où la loi oblige Google Play ou Apple à indiquer aux
+  applications la tranche d’âge d’un joueur (dans certains États des États-Unis, par exemple), le jeu la demande aussi à la boutique. Elle ne sert
+  qu’à vous protéger davantage, jamais moins&nbsp;: si la tranche de la boutique est plus jeune que votre réponse, c’est la plus jeune qui compte. La tranche
+  reste sur votre téléphone et ne nous est pas envoyée. Tout ce qui change, c’est ce qui change déjà pour un joueur plus jeune, comme
+  les publicités pour enfants et la mention «&nbsp;moins de 13&nbsp;ans&nbsp;» ci-dessus.
+</p>
+
+<h3>Votre nom de chat</h3>
+<p>
+  Le jeu vous donne un nom de chat en deux mots, tiré d’une liste fixe de mots de chat &mdash; SleepyBiscuit,
+  GrumpyWaffle, et ainsi de suite. Vous pouvez en tirer un autre au hasard, ou taper le vôtre à la place.
+</p>
+<p>
+  <strong>Si vous avez 13&nbsp;ans ou plus, votre nom est public dans le jeu.</strong> Il est affiché à côté de
+  votre score dans les classements, il est montré aux autres joueurs quand ils rencontrent un enregistrement d’une de
+  vos parties, il est montré aux personnes avec qui vous jouez des matchs en direct, et vos amis le voient dans leur
+  liste d’amis. Considérez-le comme quelque chose que le monde entier peut lire, et n’y tapez pas votre vrai nom, celui de votre
+  école, ni quoi que ce soit que vous ne voudriez pas montrer à un inconnu.
+</p>
+<p>
+  <strong>Si vous avez moins de 13&nbsp;ans, ou si vous n’avez pas encore répondu à la question sur l’âge, vous jouez sous un nom tiré de la liste du jeu</strong> (à partir
+  de la version 0.4.9). Vous pouvez en tirer un nouveau, mais pas en taper un. Si vous aviez tapé un nom auparavant, vous seul le voyez encore, sur votre téléphone&nbsp;:
+  tous les autres, vos amis compris, voient un nom inventé, et la copie de votre sauvegarde dans le nuage contient elle aussi le nom inventé. Dans les versions antérieures, vous pouvez taper un nom&nbsp;: seuls les amis
+  que vous avez acceptés le voient, et tous les autres joueurs voient un nom inventé.
+</p>
+<p>
+  Un nom tapé doit compter de 3 à 14 lettres ou chiffres, sans espaces ni symboles, et il est comparé
+  à une liste de mots grossiers et haineux, à la fois sur le téléphone et sur le serveur. Cette vérification arrête les
+  plus évidents. Elle ne peut pas tout arrêter, alors si vous voyez un jour un nom qui ne devrait pas être là,
+  dites-le-nous et il sera retiré.
+</p>
+<p id="report">
+  <strong>Signaler un nom</strong> (à partir de la version 0.4.9, hors d’Europe). Si un nom est grossier, ou dit quelque chose de privé sur une
+  personne réelle, appuyez sur SIGNALER&nbsp;: sur la carte du joueur après un match, sur une demande d’ami, ou sur sa ligne dans RANGS. Le jeu envoie à notre
+  serveur vos numéros et ceux de l’autre joueur, le nom, et l’endroit où vous l’avez vu. Il n’y a rien à taper. Si votre téléphone ne parvient pas à nous joindre, il garde le signalement jusqu’à 7&nbsp;jours et l’envoie dès que possible. Le serveur note aussi
+  depuis combien de temps vous jouez et combien de matchs vous avez joués, pour que personne ne puisse ouvrir de nouveaux comptes juste pour signaler. Quand trois joueurs
+  différents signalent le même nom en une semaine, les joueurs qui ont la version 0.4.9 ou une version plus récente voient à la place un nom que le jeu invente&nbsp;: cette étape est automatique. Le jeu dit une fois au joueur que son nom est masqué et que plusieurs joueurs l’ont signalé.
+  Le nom reste masqué jusqu’à ce que Ben ait regardé, ou jusqu’à 180&nbsp;jours après le dernier signalement. Soit il
+  rétablit le nom, soit il le remplace définitivement, et dans ce cas le jeu prévient son propriétaire. Nous ne disons jamais à un joueur qui l’a signalé.
+</p>
+<p>
+  <strong>La réponse</strong> (à partir de la version 0.4.9). Ben examine lui-même les signalements et s’efforce de décider en 30&nbsp;jours. Quand une personne a pris une décision sur un nom que vous avez signalé, le jeu vous dit une fois, la prochaine fois que vous jouez en ligne dans les 30&nbsp;jours, si le nom a été changé ou s’il reste. Nous supprimons ensuite votre signalement, au plus tard 30&nbsp;jours après la décision.
+  Il se peut que vous ne receviez pas de réponse si votre signalement n’a pas pu nous parvenir en 7&nbsp;jours, si vous en aviez déjà envoyé dix ce jour-là, si le joueur n’utilisait plus ce nom ou si nous n’avons pas pu savoir à qui il était, ou si personne n’a décidé en 180&nbsp;jours. Si votre nom a été changé, vous pouvez contester dans les 30&nbsp;jours à
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>&nbsp;; il réexamine le nom et répond dans les 30&nbsp;jours. Si le nom que vous signalez est l’un des noms du jeu (chaque
+  joueur contrôlé par l’ordinateur en a un), votre téléphone le vérifie lui-même, le signalement ne nous est pas envoyé, et le jeu répond un jour ou plus après que le nom reste.
+</p>
+<p id="europe-names">
+  <strong>En Europe, chaque nom est l’un des noms du jeu</strong> (à partir de la version 0.4.9&nbsp;; Union européenne, Norvège, Islande,
+  Liechtenstein, Royaume-Uni et Suisse). Là, vous pouvez tirer un nouveau nom aussi souvent que vous voulez, mais pas en taper un,
+  quel que soit votre âge. Les noms des autres joueurs que vous voyez sont eux aussi inventés par le jeu, même s’ils ont tapé le leur
+  ailleurs. Si vous aviez tapé un nom auparavant, vous seul le voyez encore&nbsp;: tous les autres, vos amis compris, voient un nom
+  inventé. Le jeu sait que vous êtes en Europe d’après le pays de la carte SIM du téléphone ou de son réseau mobile, ou, s’il n’y a
+  ni l’un ni l’autre, d’après le pays sur lequel le téléphone est réglé. Un téléphone qui n’indique rien de tout cela est traité comme s’il était en Europe. Le jeu
+  dit seulement oui ou non à nos serveurs, et ils ne conservent pas la réponse. Un appareil sans carte SIM réglé sur un
+  pays hors d’Europe est traité comme étant hors d’Europe.
+</p>
+
+<h2>Ce que le jeu envoie quand vous jouez</h2>
+
+<h3>Après un match</h3>
+<p>
+  Quand un match se termine, le jeu envoie un petit relevé de ce match à notre propre serveur. Il
+  contient&nbsp;:
+</p>
+<ul>
+  <li>votre numéro de joueur et votre nom de chat&nbsp;;</li>
+  <li>la carte sur laquelle vous avez joué et le chat que vous aviez choisi&nbsp;;</li>
+  <li>vingt-cinq nombres décrivant la taille que votre chat a prise au cours du match&nbsp;;</li>
+  <li>les pouvoirs que vous aviez équipés et le nombre de fois où vous avez utilisé chacun&nbsp;;</li>
+  <li>quelques nombres décrivant votre façon de jouer &mdash; combien vous avez poursuivi, jusqu’où votre chat s’est promené, avec quel empressement vous avez utilisé vos pouvoirs&nbsp;;</li>
+  <li>votre insigne de rang, votre nombre total de victoires et votre cote sur cette carte.</li>
+</ul>
+<p>
+  Ces derniers nombres existent pour une seule raison&nbsp;: ils permettent au jeu de rejouer votre partie comme adversaire pour
+  quelqu’un d’autre. Quand vous jouez au mode en ligne, certains des chats autour de vous peuvent être des enregistrements de
+  matchs d’autres personnes, rejoués. Le vôtre peut en devenir un.
+</p>
+
+<h3>Les classements</h3>
+<p>
+  À partir du même match, le serveur garde votre meilleur résultat sur cette carte &mdash; votre nom, votre chat,
+  votre score, votre cote, vos victoires et votre insigne de rang &mdash; pour que le classement puisse être ordonné.
+  Après un duel 1&nbsp;v&nbsp;1, le jeu envoie aussi votre cote de duel, vos victoires, vos défaites et votre
+  meilleure série de victoires, pour le classement des duels&nbsp;; et le tableau de la chasse aux souris garde votre nom, le nombre de souris
+  que vous avez attrapées et en combien de parties.
+</p>
+<p>
+  Quand le jeu demande un classement au serveur, il envoie votre numéro de joueur pour que le serveur
+  puisse montrer votre propre ligne et vous dire votre position. <strong>Le serveur ne renvoie jamais le numéro
+  de joueur de quiconque à qui que ce soit.</strong> Tout ce que vous voyez d’un autre joueur, c’est le nom, le chat
+  et les nombres de sa ligne.
+</p>
+
+<h3 id="usage">Comment le jeu est utilisé</h3>
+<p>
+  Meowtropolis enregistre ce qui se passe dans le jeu lui-même, pour pouvoir l’améliorer&nbsp;: quelles cartes les gens
+  cessent de choisir, quels pouvoirs personne n’achète, à quel endroit du tutoriel les gens abandonnent. Ces données d’utilisation portent
+  votre numéro de joueur et, une fois que le jeu s’est connecté à Unity, votre numéro de compte Unity (voir
+  <a href="#live">plus bas</a>), pour qu’une réinstallation ou un nouveau téléphone compte comme le même joueur. Elles ne contiennent
+  aucun texte libre, d’aucune sorte.
+</p>
+<p>
+  Parfois, deux versions d’une même partie du jeu sont essayées côte à côte, pour savoir laquelle fonctionne le mieux
+  &mdash; par exemple, combien d’aide un nouveau joueur reçoit dans ses premiers matchs. La version que vous recevez est
+  choisie d’après votre numéro de joueur, et les données d’utilisation indiquent laquelle c’était, pour que les deux puissent être
+  comparées. Rien d’autre à votre sujet n’est utilisé pour choisir.
+</p>
+<p>
+  Chaque lot de données décrit aussi la copie du jeu qui l’a envoyé&nbsp;: la version du jeu, Android
+  ou iPhone, si elle a été installée depuis Google Play, le <strong>pays sur lequel le téléphone est réglé</strong>
+  (d’après la carte SIM, le réseau mobile ou le réglage de langue du téléphone &mdash; jamais une
+  position), la langue du téléphone, son nom de modèle, sa puce graphique et le système graphique qu’il utilise,
+  la quantité de mémoire dont il dispose, son nombre d’heures d’avance ou de retard sur l’heure UTC, et la date à laquelle le jeu y a été ouvert pour
+  la première fois. C’est pour que les chiffres des vrais joueurs puissent être distingués de ceux de nos propres téléphones d’essai, et lus par
+  pays et par type de téléphone.
+</p>
+<p>Les données elles-mêmes sont&nbsp;:</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Quand</th><th>Ce qui est enregistré</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Vous ouvrez le jeu</td><td>la version du jeu, le nombre de matchs que vous avez joués, le nombre de pièces que vous avez et, sur Android, si le jeu est autorisé à vous montrer des notifications</td></tr>
+    <tr><td>Un match commence</td><td>la carte, le chat, les pouvoirs que vous avez équipés, le skin, l’effet et les accessoires que porte votre chat, et s’il s’agit d’un match en ligne ou d’un match contre des bots&nbsp;; dans un parcours solo, de quel match du parcours il s’agit et si c’est une étape spéciale</td></tr>
+    <tr><td>Un match se termine</td><td>la carte, le chat, les pouvoirs, votre taille finale, votre palier, votre place, le nombre de rivaux, le nombre de chats que vous avez mangés, les pièces et les étoiles gagnées, sa durée en secondes et la façon dont il s’est terminé&nbsp;; dans un parcours solo, de quel match du parcours il s’agissait, si vous avez gagné son étape spéciale et ce qu’il restait du serpent géant</td></tr>
+    <tr><td>Vous quittez en plein match</td><td>la carte, le chat, votre taille et au bout de combien de secondes vous avez quitté</td></tr>
+    <tr><td>Un parcours solo se termine</td><td>combien de matchs du parcours vous avez joués, comment il s’est terminé (tous joués, plus de vies, vous avez quitté ou pris vos pièces avant la fin), si vous avez battu le boss, les pièces que le parcours a rapportées, les vies avec lesquelles vous avez commencé et terminé, votre taille et le nombre de chats que vous avez mangés dans le parcours, et combien de matchs vous avez joués</td></tr>
+    <tr><td>Vous dépensez des pièces</td><td>ce que vous avez acheté (un chat, un pouvoir, un niveau de pouvoir) et combien de pièces il vous restait ensuite</td></tr>
+    <tr><td>Vous récupérez une récompense</td><td>quel cadeau du jour, quelle mission ou quel succès, et les pièces rapportées</td></tr>
+    <tr><td>Tutoriel</td><td>quelle étape du tutoriel vous avez terminée&nbsp;; à partir de la version 0.4.9, aussi si le film d’ouverture a été montré, comment il s’est terminé et après combien de secondes, et quelle image de la boîte cadeau du lendemain vous avez vue et ouverte</td></tr>
+    <tr><td>Vous touchez un rappel</td><td>de quel rappel il s’agissait, et si c’est votre téléphone ou notre serveur qui l’a envoyé</td></tr>
+    <tr><td>L’heure d’un rappel est arrivée, ou un rappel de notre serveur a atteint votre téléphone</td><td>de quel rappel il s’agissait, s’il a été programmé par votre téléphone ou envoyé par notre serveur et, pour un rappel de notre serveur, s’il a été affiché. Pour un rappel que votre téléphone a programmé lui-même, nous enregistrons seulement que son heure est passée, pas si votre téléphone l’a affiché (enregistré la prochaine fois que vous ouvrez le jeu)</td></tr>
+    <tr><td>Le jeu demande s’il peut envoyer des rappels</td><td>si vous avez dit oui ou pas maintenant, et ce que vous avez répondu quand votre téléphone a posé la question</td></tr>
+    <tr><td>Vous utilisez un objet dans un match</td><td>quel objet, et à quel match d’un parcours solo vous l’avez utilisé</td></tr>
+    <tr><td>Vous changez ce que porte votre chat</td><td>quel skin, effet ou accessoire, sur quel chat, et si vous l’avez mis ou retiré</td></tr>
+    <tr><td>Vous vous déplacez dans le jeu</td><td>quel écran vous avez ouvert&nbsp;; et quand vous quittez le jeu, combien de secondes il a été ouvert, le dernier écran et combien de matchs vous avez joués</td></tr>
+    <tr><td>Vous passez au niveau supérieur</td><td>votre nouveau niveau</td></tr>
+    <tr><td>Vous achetez avec de l’argent réel</td><td>quel pack c’était et ce qu’il vous a donné &mdash; jamais un reçu ni une information de paiement</td></tr>
+    <tr><td>Vous faites quelque chose avec des amis</td><td>que vous avez envoyé ou accepté une demande, que le jeu vous a proposé un joueur, que vous avez partagé votre lien ou copié votre code, depuis quel écran, et combien d’amis vous avez&nbsp;; jamais qui ils sont</td></tr>
+    <tr><td>Notre serveur refuse un changement dans vos pièces ou vos objets</td><td>de quel type de changement il s’agissait et pourquoi il a été refusé</td></tr>
+    <tr><td>À partir de la version 0.4.9&nbsp;: le jeu a contacté nos serveurs trop souvent et s’est arrêté de lui-même</td><td>de quel type de demande il s’agissait</td></tr>
+    <tr><td>Le jeu demande un avis dans la boutique, ou propose une mise à jour</td><td>qu’il l’a demandé ou proposé, et ce qui s’est passé</td></tr>
+    <tr><td>Un match se termine, quel qu’il soit (en ligne ou non)</td><td>sur quel type de téléphone il a tourné (le nom du modèle, la version du système, y compris le numéro de build du fabricant du téléphone, la puce graphique, la quantité de mémoire et le nombre de cœurs du processeur), avec quelle fluidité le match a tourné et, pour un match en ligne, la stabilité de la connexion. Seulement pour les matchs qui ont duré au moins quelques secondes</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">
+  Les temps sont enregistrés seulement à la seconde près, et rien ici n’enregistre où vous êtes (au-delà
+  du pays sur lequel le téléphone est réglé), ce qu’il y a d’autre sur votre téléphone, ni quoi que ce soit que vous avez tapé. Les détails du téléphone décrivent le type de téléphone, pour que nous
+  sachions sur quels téléphones le jeu tourne mal. Ils ne contiennent ni numéro de série ni identifiant d’appareil. Le
+  numéro de build est la version du logiciel du téléphone, la même sur chaque téléphone de ce modèle qui a
+  la même mise à jour&nbsp;; il n’identifie pas votre téléphone.
+</p>
+
+<h3 id="europe">En Europe&nbsp;: seulement avec un oui, et comment nous comptons les joueurs</h3>
+<p>
+  À partir de la version 0.4.2, sur un téléphone dans l’Espace économique européen, au Royaume-Uni ou en Suisse (le
+  pays sur lequel le téléphone est réglé, lu comme ci-dessus), <strong>aucune des données d’utilisation ci-dessus, ni la note de chargement
+  ci-dessous, ni le <a href="#first-open">comptage partagé avec Google</a> ne quitte le téléphone sans un oui</strong>.
+  Un joueur qui dit avoir 18&nbsp;ans ou plus reçoit la question juste après la question sur l’âge&nbsp;:
+  <strong>PARTAGER LES STATS DU JEU&nbsp;?</strong>, avec OUI et NON MERCI (rien n’est coché d’avance). OUI les envoie&nbsp;;
+  NON MERCI supprime ce qui attendait et n’envoie rien. <strong>En Europe, on ne pose jamais la question à un joueur de moins de 18&nbsp;ans,
+  et il n’envoie rien de tout cela.</strong> Un adulte peut changer sa réponse à tout moment dans PARAMÈTRES &rarr; STATS
+  DU JEU. Cette réponse ne concerne que ces données. Elle n’arrête ni ce dont le jeu a besoin pour fonctionner, ni les numéros aléatoires de la <a href="#ads">bibliothèque publicitaire de Google</a> si vous avez dit oui au message de consentement de Google, ni
+  l’<a href="#address">adresse de notification</a> d’un joueur qui a demandé des notifications, ni les <a href="#shop-software">rapports du logiciel de boutique de Google Play</a>.
+</p>
+<p id="yes-here">
+  <strong>Un OUI ne compte que là où il a été donné.</strong> À partir de la version 0.4.9, un OUI à cette question ou au <a href="#ads">message de consentement de Google</a> ne vaut que pour la copie du jeu
+  dans laquelle vous l’avez donné. Après une réinstallation, sur un nouveau téléphone, et une fois après la mise à jour vers la version 0.4.9, nous posons de nouveau la question, et tant que vous n’avez pas répondu, c’est comme s’il n’y avait pas de réponse.
+  Là où ALERTES AMIS ou ME MONTRER EN LIGNE sont désactivés au départ, ils redeviennent désactivés de la même façon, jusqu’à ce que vous les réactiviez. Un NON qui revient d’une sauvegarde du téléphone reste un NON.
+</p>
+<p id="count">
+  <strong>Comment nous comptons les joueurs.</strong> À partir de la version 0.4.9, les téléphones de l’Union européenne, de la Norvège, de l’Islande, du Liechtenstein et de
+  la Suisse n’envoient <strong>aucun comptage</strong>. Dans tous les pays, quand le jeu enregistre vos pièces et vos chats sur notre serveur, c’est le serveur lui-même qui ajoute un au
+  total des joueurs du jour, et un au total des nouveaux joueurs quand votre compte est créé. Pour savoir que c’est votre première fois ce jour-là, il regarde
+  quand votre sauvegarde a changé pour la dernière fois, une date qu’il conserve de toute façon. Nous ne conservons que ces deux totaux&nbsp;: pas de nom, pas de numéro de joueur et pas de pays.
+</p>
+<p>
+  <strong>Au Royaume-Uni</strong>, et ailleurs en Europe sur les téléphones qui ont encore une version antérieure à la 0.4.9, chaque copie du jeu (quels que soient la
+  réponse et l’âge) envoie aussi un <strong>comptage anonyme</strong>&nbsp;: que le jeu a été ouvert,
+  si c’est la première fois ce jour-là et la première fois tout court, il y a combien de jours entiers il a été ouvert pour la première
+  fois et, pour un match terminé, le jeu, la carte, sa durée en secondes et la place. Avec cela
+  partent seulement la version du jeu, Android ou iPhone, si elle vient de la boutique, et le pays sur lequel le
+  téléphone est réglé. <strong>Il ne porte ni numéro de joueur, ni compte, ni modèle de téléphone, ni identifiant
+  d’appareil</strong>, et le comptage ne conserve ni adresse internet ni relevé par téléphone&nbsp;: notre serveur ne fait qu’ajouter les
+  nombres à un total par jour et par pays. (Comme toute demande adressée à nos serveurs, il passe par les
+  journaux de nos serveurs, qui contiennent l’adresse internet du téléphone pendant environ 30&nbsp;jours&nbsp;; voir <a href="#keep">Combien de temps c’est
+  conservé</a>.)
+</p>
+<p>
+  <strong>Pour arrêter le comptage au Royaume-Uni</strong>, à partir de la version 0.4.9&nbsp;: COMPTER MES PARTIES (ANONYME) dans les PARAMÈTRES, à tout âge. Ce bouton est activé jusqu’à
+  ce que vous le désactiviez. Le désactiver supprime aussi les éléments du comptage qui attendent encore sur le téléphone. Un adulte y a aussi STATS DU JEU&nbsp;: désactiver ce bouton
+  arrête à la fois les stats du jeu et le comptage, mais NON MERCI sur la carte des stats n’arrête que les stats du jeu. <strong>Ailleurs en Europe</strong>, mettre le jeu
+  à jour arrête le comptage.
+</p>
+
+<h3 id="us-teens">Aux États-Unis, avant 18&nbsp;ans</h3>
+<p>
+  À partir de la version 0.4.9, un joueur de moins de 18&nbsp;ans aux États-Unis n’envoie <strong>aucune des données d’utilisation, aucune note de chargement et
+  rien au <a href="#first-open">comptage partagé avec Google</a></strong>&nbsp;; ce qui attendait sur le téléphone est supprimé. Le jeu ne lui
+  demande pas d’activer les notifications et ne lui envoie aucun rappel. Les alertes d’ami sont désactivées jusqu’à ce qu’il les active lui-même dans les PARAMÈTRES.
+  De 13 à 17&nbsp;ans, ce dont le jeu a besoin pour fonctionner (résultats, progression, amis, matchs en direct) est toujours envoyé. Un enfant de moins de 13&nbsp;ans joue sans internet et <a href="#us-parents">n’envoie rien à son sujet</a>. Le jeu considère qu’un joueur a moins de
+  18&nbsp;ans sauf si lui-même, et la boutique d’applications quand elle nous l’indique, disent 18&nbsp;ans ou plus, et il considère qu’un téléphone qui n’indique aucun pays, ou qui se trouve dans un territoire comme Porto Rico, est aux
+  États-Unis. À partir de la même version, rien au sujet du joueur n’est envoyé avant la réponse à la question sur l’âge&nbsp;; ce qu’une version antérieure a envoyé avant cela est conservé comme les autres données.
+</p>
+
+<h3 id="launch">Quand le jeu commence à se charger</h3>
+<p>
+  Chaque fois que le jeu démarre, avant le premier écran et avant la question sur l’âge, il envoie à notre serveur
+  une courte note, pour que nous puissions voir si les téléphones arrivent au bout du premier chargement ou abandonnent en route. Cette note de chargement
+  porte un numéro aléatoire pour cette copie du jeu (le même qui devient plus tard votre numéro de joueur),
+  le pays et la langue sur lesquels le téléphone est réglé, son nom de modèle, sa puce graphique et sa mémoire, son décalage
+  horaire, si le jeu a été installé depuis Google Play, et le temps qu’a pris chaque partie du chargement. Elle
+  ne contient rien de ce que vous avez tapé ni aucun identifiant d’appareil. Sa durée de conservation est indiquée dans <a href="#keep">le tableau plus bas</a>. En Europe, elle
+  n’est envoyée qu’après un oui (<a href="#europe">voir plus haut</a>). Aux États-Unis, au Canada et en Corée du Sud, à partir de la version 0.4.9, elle n’est jamais envoyée avant la réponse à la question sur l’âge.
+</p>
+
+<h3 id="now">Qui joue en ce moment</h3>
+<p>
+  Pour que Ben puisse voir que le jeu fonctionne pour les personnes qui y jouent, le serveur garde une courte ligne «&nbsp;en train de
+  jouer&nbsp;» par joueur&nbsp;: votre numéro de joueur et votre numéro de compte Unity, le pays et la langue sur lesquels le
+  téléphone est réglé, son nom de modèle, la version du jeu, l’écran ou le type de match où vous êtes, votre
+  niveau, et le nom de chat que voient les autres joueurs (pour un joueur de moins de 13&nbsp;ans, le surnom inventé, avec la mention
+  que le joueur a moins de 13&nbsp;ans). Seul Ben voit cette liste. Chaque ligne <strong>se supprime d’elle-même 3&nbsp;jours</strong>
+  après le dernier envoi du jeu, quel qu’il soit.
+</p>
+
+<h3>Vos pièces et ce que vous possédez</h3>
+<p>
+  Pour que des pièces ne puissent pas être simplement inventées par une copie modifiée du jeu, <strong>c’est notre serveur qui tient le
+  compte</strong>. Après les matchs, les cadeaux, les vidéos et les achats, le jeu envoie ce que vous avez gagné, dépensé et
+  débloqué, et le serveur conserve vos pièces, vos poissons, vos niveaux et tout ce que vous possédez, sous votre numéro de compte
+  Unity (voir <a href="#live">plus bas</a>), avec votre numéro de joueur, un numéro aléatoire pour
+  chaque téléphone sur lequel vous jouez, et les heures de vos matchs récents, pour pouvoir vérifier que les nombres sont
+  possibles. Le compte affiché sur votre téléphone est une copie de celui du serveur.
+</p>
+<p>
+  <strong>Codes cadeau.</strong> Si vous tapez un code cadeau (PARAMÈTRES &rarr; CODE CADEAU), le code est envoyé à
+  notre serveur, qui le vérifie et verse le cadeau. Le serveur conserve les codes que vous avez utilisés et quand, pour que chaque
+  code ne soit payé qu’une fois, et compte vos essais pendant une heure, pour que les codes ne puissent pas être devinés. Les deux disparaissent quand vous
+  supprimez votre compte.
+</p>
+
+<h2 id="live">Jouer en direct contre d’autres personnes</h2>
+<p>
+  Les jeux auxquels vous jouez en direct avec d’autres personnes &mdash; 1&nbsp;v&nbsp;1, le match en ville en ligne et tout autre jeu avec de vrais joueurs &mdash;
+  relient les téléphones par l’intermédiaire d’<strong>Unity</strong>, l’entreprise dont le logiciel a servi à construire le jeu.
+  Unity fournit la salle où les joueurs se retrouvent et la connexion par laquelle leurs téléphones se parlent.
+</p>
+<p>
+  Unity donne aussi à chaque copie du jeu un compte à elle quand le jeu démarre, pour que ses
+  services répondent. Il ne porte ni nom, ni adresse courriel, ni numéro de téléphone. Il a un numéro, et il contient
+  votre code ami, votre liste d’amis (voir <a href="#friends">Amis</a>) et une copie de votre sauvegarde, pour que
+  votre progression puisse revenir si vous vous connectez sur un nouveau téléphone.
+</p>
+<p>
+  Ce que les téléphones d’un match se disent entre eux, c’est&nbsp;: votre nom de chat, le chat avec lequel vous jouez et ce qu’il porte, votre niveau, vos pouvoirs
+  et leurs niveaux, votre cote ou votre rang, quelques nombres qui règlent la force de l’ordinateur (combien de matchs vous avez terminés, combien vous en avez perdus d’affilée, si votre chat est nouveau pour vous et, dans le jeu de l’aspirateur, votre niveau), à partir de la version 0.4.9, aussi si l’on peut vous envoyer des demandes d’ami et si le jeu peut vous proposer comme ami (pas au Royaume-Uni), où se déplace votre chat et ce qu’il a mangé. Dans le match en ville
+  en ligne, la salle contient aussi un nombre indiquant à quel point votre téléphone peut bien faire tourner le match, pour que le
+  téléphone le plus puissant puisse prendre la relève si celui qui fait tourner le match le quitte. <strong>Votre numéro de joueur n’est pas envoyé.</strong> Les autres téléphones de la
+  salle peuvent voir votre numéro de compte Unity, parce que c’est ainsi que fonctionnent les salles d’Unity, et il n’est jamais montré
+  à personne.
+</p>
+<p id="timezone">
+  Pour trouver d’abord des joueurs proches de vous, une salle d’attente montre aux autres téléphones qui cherchent un match de combien
+  d’heures le téléphone qui l’a ouverte est en avance ou en retard sur l’heure UTC &mdash; par exemple, «&nbsp;trois heures
+  d’avance&nbsp;». C’est le réglage de fuseau horaire du téléphone, jamais votre position. Le pays sur lequel le
+  téléphone est réglé est utilisé dans les données d’utilisation, les notes de chargement, le comptage anonyme et la liste «&nbsp;en train de jouer&nbsp;»
+  décrites <a href="#usage">plus haut</a>, pour que les chiffres puissent être lus pays par pays, et sur le téléphone lui-même pour choisir les règles de votre pays&nbsp;; il n’est jamais montré
+  aux autres joueurs.
+</p>
+<p>
+  Après un match en direct, le jeu de chaque joueur garde une courte liste <strong>«&nbsp;ont joué avec toi&nbsp;»</strong>
+  sur son propre téléphone, les 25 derniers joueurs, avec leurs noms de chat et leurs chats, pour qu’il puisse envoyer une
+  demande d’ami. Les personnes avec qui vous avez joué gardent donc votre nom de chat dans cette liste, et vous gardez le leur.
+  Une demande d’ami ne fait rien tant qu’elle n’est pas acceptée.
+</p>
+
+<h2 id="friends">Amis</h2>
+<p>
+  La liste d’amis, les demandes d’ami, les blocages et les messages entre amis sont gérés par
+  <strong>Unity</strong>, sur le compte Unity décrit plus haut.
+</p>
+
+<h3>Ajouter un ami</h3>
+<ul>
+  <li>Vous pouvez ajouter quelqu’un avec son code ami, depuis la liste «&nbsp;ont joué avec toi&nbsp;», ou
+      depuis l’écran des résultats après un match.</li>
+  <li><strong>Personne ne devient votre ami sans que vous acceptiez.</strong> Une demande que vous ignorez reste
+      une simple demande. Une exception, pour les joueurs de 13&nbsp;ans ou plus&nbsp;: quand vous partagez votre lien ou votre code ami, vous
+      invitez des gens, donc un joueur qui arrive par ce moyen devient votre ami sans que vous appuyiez sur
+      ACCEPTER. (Pour cela, notre serveur garde pendant 7&nbsp;jours une note indiquant que ce joueur est venu par votre lien&nbsp;:
+      vos deux numéros de compte Unity et l’heure.) <strong>Si vous avez moins de 13&nbsp;ans, chaque demande attend que
+      vous l’acceptiez</strong>, même si elle vient de quelqu’un qui a utilisé votre lien.</li>
+  <li>Quand vous partagez votre code, le jeu ouvre le menu de partage de votre propre téléphone avec un court message.
+      Ce message contient votre code ami, ou un lien web qui contient votre code. <strong>Il ne contient
+      jamais votre nom de chat.</strong></li>
+  <li>Pour qu’un code seul (ou un lien) puisse vous trouver, notre serveur conserve une fiche qui associe votre
+      code ami à votre numéro de compte Unity. Il faut le jeu pour rechercher un code, et chaque copie du
+      jeu ne peut rechercher qu’un nombre limité de codes par heure, pour que les codes ne puissent pas être devinés en masse.</li>
+  <li><strong>Quand vous envoyez une demande d’ami à quelqu’un, cette personne y voit votre nom de chat, votre chat et votre
+      niveau</strong>, pour savoir qui fait la demande. Pour cela, notre serveur conserve une petite «&nbsp;fiche de
+      joueur&nbsp;» avec seulement ces trois éléments (pour un joueur de moins de 13&nbsp;ans, le nom de chat est toujours le nom inventé, et la fiche indique aussi que le joueur a moins de 13&nbsp;ans). Seuls vos amis et les joueurs à qui vous avez envoyé une demande
+      peuvent la lire &mdash; notre serveur demande chaque fois à Unity qui ils sont. Une personne dont le jeu nous envoie votre code ami (tapé, ou venu de votre lien) peut en obtenir seulement le nom de chat, pour que son jeu puisse lui demander
+      par votre nom si elle veut vous ajouter. Personne d’autre ne peut la consulter. Les téléphones de vos amis peuvent aussi l’utiliser pour montrer votre nom quand vous êtes hors ligne.
+      Certains joueurs ne peuvent pas recevoir de demandes. À partir de la version 0.4.9, une demande envoyée à l’un d’eux après un match reste sur votre téléphone, personne ne la voit, et elle prend fin au bout d’une semaine, comme toute demande restée sans réponse.</li>
+  <li><strong>Invité par un ami.</strong> Si vous êtes arrivé dans le jeu par le lien d’un ami ou si vous avez tapé le code d’un
+      ami, vous et cet ami recevez chacun un cadeau après votre premier match terminé. Quand le lien d’un ami
+      vous a envoyé sur Google Play pour installer le jeu, Google Play garde le code ami contenu dans le lien&nbsp;;
+      pendant vos premiers jours, le jeu demande cette note à Google Play, sur votre téléphone (l’«&nbsp;install
+      referrer&nbsp;», la provenance de l’installation), et n’en utilise que le code ami. Notre serveur enregistre ensuite que vous avez été invité
+      par cet ami &mdash; les deux numéros de compte Unity et l’heure, aucun nom &mdash; pour que le cadeau ne soit
+      versé qu’une fois.</li>
+</ul>
+
+<h3>Ce que voient vos amis</h3>
+<p>
+  Pendant que le jeu est ouvert, il indique à Unity ce que vous faites, et Unity le transmet
+  <strong>à vos amis seulement</strong>&nbsp;: si vous êtes en ligne, dans les menus ou dans un match (et quel
+  type de match), votre nom de chat, votre chat, votre niveau, et le moment de votre dernière présence. À partir de la version 0.4.9, si vous désactivez <strong>ME MONTRER EN LIGNE</strong> dans
+  les PARAMÈTRES (désactivé au départ avant 18&nbsp;ans), il ne leur est pas dit que vous êtes en ligne. Leur jeu
+  reçoit aussi votre décalage horaire par rapport à l’heure UTC, la version du jeu et les fonctions plus récentes que votre copie
+  comprend, et n’en affiche rien.
+</p>
+<p>
+  Vos amis peuvent aussi ouvrir votre <strong>album des chatons</strong>, en lecture seule&nbsp;: les chatons que vous avez, les morceaux
+  que vous collectionnez, le chaton que vous avez choisi, le cadre de nom et le titre que vous avez gagnés, et la date de sa dernière modification. Personne d’autre ne peut l’ouvrir.
+  Un joueur qui vous rencontre dans un match voit seulement le cadre de nom et le titre à côté de votre nom, comme tout le monde dans
+  ce match.
+</p>
+
+<h3>Messages entre amis</h3>
+<p>
+  <strong>Il n’y a pas de messagerie où l’on tape du texte.</strong> Les amis peuvent s’envoyer l’une des douze phrases toutes faites
+  &mdash; SALUT, ÇA VA&nbsp;?, ON JOUE&nbsp;!, BIEN JOUÉ&nbsp;!, ENCORE UNE&nbsp;?, ATTENDS&nbsp;!, SUPER&nbsp;!, DÉSOLÉ&nbsp;!, MERCI&nbsp;!, OK&nbsp;!,
+  PLUS TARD et 2 SEC &mdash;
+  et des invitations à jouer ensemble. Seul le numéro de la phrase circule, jamais des mots, donc rien
+  d’autre ne peut apparaître sur l’écran de quelqu’un. Seuls les amis peuvent les envoyer.
+</p>
+<p>
+  Vous pouvez retirer un ami ou <strong>bloquer</strong> n’importe qui. Le blocage met fin à l’amitié et arrête
+  toutes les demandes, invitations et phrases de ce joueur.
+</p>
+
+<h2 id="alerts">Alertes d’ami</h2>
+<p>
+  Sur Android et sur iPhone, le jeu peut afficher une notification quand un ami se connecte&nbsp;:
+  «&nbsp;Maya is online &middot; Tap to play together&nbsp;» («&nbsp;Maya est en ligne &middot; Touchez pour jouer ensemble&nbsp;»). Voici comment cela fonctionne.
+</p>
+<ul>
+  <li>Pour cela, le jeu obtient une <strong>adresse de notification</strong> pour cette copie du jeu sur
+      ce téléphone auprès de <strong>Firebase Cloud Messaging, de Google</strong>, le service qu’Android utilise pour
+      livrer les notifications, ou, sur iPhone, auprès du <strong>service Apple Push Notification</strong>, celui
+      qu’utilisent les iPhone. Il envoie cette adresse à notre serveur, avec votre numéro de compte Unity et le
+      réglage de fuseau horaire de votre téléphone (comme Europe/London) et, depuis un iPhone avec la version 0.4.9 ou une version plus récente, la langue du jeu, <strong>seulement tant que ALERTES AMIS est activé
+      et que vous avez au moins un ami</strong>. Un téléphone sans amis, ou avec ALERTES AMIS désactivé, n’envoie aucune
+      adresse et ne laisse aucune fiche d’alerte sur notre serveur. Désactiver ALERTES AMIS supprime la fiche
+      immédiatement.</li>
+  <li id="one-phone"><strong>Si vous jouez sur deux téléphones</strong> et désactivez les notifications sur l’un d’eux, à partir de la version 0.4.9 seule l’adresse de ce téléphone est supprimée, à la prochaine ouverture du jeu sur ce téléphone. Votre autre téléphone garde ses alertes.
+      Si c’était votre seul téléphone avec des alertes, votre fiche d’alerte reste sans adresse (votre numéro de compte, le fuseau horaire, le fait que les alertes sont activées, la dernière ouverture du jeu et, depuis un iPhone, la langue), et rien n’est envoyé. Elle est supprimée quand vous désactivez ALERTES AMIS.
+      Un téléphone qui nous a donné son adresse avec la version 0.4.8 ou une version antérieure ne peut pas se retirer seul&nbsp;: son adresse reste jusqu’à ce que vous désactiviez ALERTES AMIS. En Europe et au Royaume-Uni, toute la fiche est supprimée une fois à la place, et votre autre téléphone reçoit de nouveau les alertes à la prochaine ouverture du jeu sur celui-ci.</li>
+  <li id="address"><strong>Quand l’adresse est créée.</strong> À partir de la version 0.4.9, seulement quand il y a quelque chose à vous envoyer&nbsp;: votre téléphone autorise les notifications du jeu, et
+      soit ALERTES AMIS est activé et vous avez un ami, soit notre serveur vous envoie les <a href="#reminders">rappels</a> que vous avez autorisés. En Europe et au Royaume-Uni, sur Android&nbsp;12 et versions antérieures, où le téléphone autorise
+      les notifications sans poser la question, et sur un téléphone Android plus récent qui les autorise déjà alors que cette copie du jeu ne vous a jamais posé la question (après une mise à niveau du téléphone, par exemple), elle attend aussi que vous activiez vous-même ALERTES AMIS. Elle n’est jamais créée avant la réponse à la question sur l’âge, ni pour un joueur de moins de 13&nbsp;ans. Dans les versions
+      antérieures, chaque téléphone Android en recevait une après l’ouverture du jeu. Pour créer l’adresse, la bibliothèque de Google crée aussi un numéro pour cette installation du jeu. Google supprime ce numéro quand il n’a pas servi pendant environ neuf mois (270&nbsp;jours).</li>
+  <li><strong>Un joueur de moins de 13&nbsp;ans ne reçoit aucune alerte d’ami.</strong> Notre serveur refuse son adresse, et supprime celle qu’il
+      avait déjà.</li>
+  <li>Quand vous ouvrez le jeu, notre serveur demande à Unity qui sont vos amis. Il ne conserve pas cette liste.
+      Cela se produit que vos propres ALERTES AMIS soient activées ou non, pour que les amis qui veulent des alertes les reçoivent
+      quand même. Il envoie à chaque ami qui n’a pas le jeu ouvert un petit message, par Google ou, pour un ami sur
+      iPhone, par Apple, qui contient votre numéro de compte Unity et, pour un iPhone, les mots de l’alerte. <strong>Votre nom ne passe jamais
+      par notre serveur&nbsp;:</strong> un téléphone Android affiche le nom qu’il connaît déjà pour vous grâce à la liste d’amis, et un iPhone dit
+      seulement qu’un ami est en ligne.</li>
+  <li>Un ami est prévenu à votre sujet <strong>au plus une fois toutes les trois heures</strong>, et <strong>jamais
+      entre 22&nbsp;h et 8&nbsp;h</strong> dans son propre fuseau horaire. C’est à cela que sert le
+      réglage de fuseau horaire. La langue sert à écrire l’alerte sur un iPhone dans la langue où vous jouez.</li>
+  <li>Pour que cela fonctionne, le serveur conserve&nbsp;: pour un joueur qui a ALERTES AMIS activé et un ami, jusqu’à trois
+      adresses de notification, le fuseau horaire, sur iPhone la langue du jeu, et le moment de la dernière ouverture du jeu&nbsp;; pour chaque paire d’amis,
+      le moment où la dernière alerte a été envoyée&nbsp;; et, pour chaque joueur, le moment où il a ouvert le jeu pour la dernière fois (pour que cela
+      se produise au plus une fois toutes les dix minutes). La durée de conservation de chaque élément est indiquée <a href="#keep">plus bas</a>.</li>
+</ul>
+<p>
+  Pour arrêter les alertes, désactivez <strong>ALERTES AMIS</strong> dans les PARAMÈTRES du jeu, ou désactivez les
+  notifications de Meowtropolis dans les réglages de votre téléphone. Sur Android 13 et les versions suivantes, la question de votre
+  téléphone sur les notifications peut apparaître la première fois que vous jouez, juste après la question sur l’âge. Si elle n’est pas apparue, ou si vous avez dit non, le jeu peut poser la question plus tard
+  avec ses propres mots (après un match, après que vous avez récupéré un cadeau du jour, ou quand vous vous faites un ami), et votre
+  téléphone ne demande alors l’autorisation que si vous dites oui à ce moment-là&nbsp;; réactiver ALERTES AMIS pose aussi la question. Si vous dites non, aucune alerte n’est affichée. Sur iPhone, le téléphone demande l’autorisation la première
+  fois que vous vous faites un ami ou que vous activez ALERTES AMIS, jamais à la première ouverture du jeu. L’alerte est dans la
+  langue du jeu (sur iPhone à partir de la version 0.4.9&nbsp;; dans les versions antérieures, en anglais).
+</p>
+
+<h2 id="reminders">Rappels</h2>
+<p>
+  Si vous autorisez les notifications, le jeu vous rappelle ce qui vous attend&nbsp;: votre cadeau
+  du jour, les quêtes du jour, la coupe hebdo. Un rappel peut vous parvenir de deux façons.
+</p>
+<ul>
+  <li><strong>Programmé par votre téléphone lui-même.</strong> Quand vous quittez le jeu, votre téléphone programme le rappel
+      pour plus tard, comme un réveil. Rien ne nous est envoyé, ni à personne d’autre, pour cela. C’est ainsi que fonctionne chaque
+      rappel, sauf si nous activons la deuxième façon.</li>
+  <li><strong>Envoyé par notre serveur</strong> (Android, à partir de la version qui suit la 0.4.8, et seulement pour les
+      rappels que nous faisons passer par là). Certains téléphones annulent les réveils propres à un jeu une fois le jeu fermé, donc le
+      rappel n’apparaît jamais. Pour contourner cela, votre téléphone peut demander à notre serveur d’envoyer le rappel à
+      l’heure que votre téléphone a choisie. Il arrive par <strong>Firebase Cloud Messaging, de Google</strong>,
+      le même service de livraison que pour les alertes d’ami. À partir de la version 0.4.9, c’est seulement pour un joueur qui a dit
+      avoir 13&nbsp;ans ou plus (aux États-Unis, 18&nbsp;ans ou plus)&nbsp;: un enfant de moins de 13&nbsp;ans, ou un joueur qui n’a pas encore répondu à la question sur l’âge, reçoit
+      seulement les rappels que le téléphone programme lui-même, et notre serveur ne conserve aucune fiche de rappel pour lui.</li>
+</ul>
+<p>Pour un rappel de notre serveur, votre téléphone nous envoie, et notre serveur conserve&nbsp;:</p>
+<ul>
+  <li>l’<strong>adresse de notification</strong> de cette copie du jeu (jusqu’à trois sont conservées), avec votre
+      numéro de compte Unity, et s’il s’agit d’une adresse Android ou iPhone&nbsp;;</li>
+  <li><strong>le moment où le jeu a été ouvert pour la dernière fois</strong> sur votre téléphone. Nous l’utilisons pour compter les jours de votre absence (un message peut être destiné aux joueurs absents depuis trois jours, par exemple) et pour supprimer
+      la fiche après 60&nbsp;jours&nbsp;;</li>
+  <li>l’<strong>horloge</strong> de votre téléphone à ce moment-là, seulement pour la comparer à la nôtre&nbsp;: si les deux diffèrent
+      de plus de dix minutes, notre serveur n’accepte aucun nouveau rappel de ce téléphone, parce qu’il arriverait
+      à la mauvaise heure (un rappel que le téléphone avait déjà remis plus tôt est quand même envoyé). L’heure de l’horloge
+      elle-même n’est pas conservée&nbsp;;</li>
+  <li>si nous comparons deux façons d’envoyer des rappels, <strong>dans lequel des deux groupes</strong> votre
+      téléphone a été placé (une étiquette comme «&nbsp;groupe b&nbsp;», choisie au hasard)&nbsp;;</li>
+  <li>le <strong>réglage de fuseau horaire</strong> de votre téléphone (pour que le rappel arrive à la bonne heure), la
+      <strong>langue</strong> et la <strong>version</strong> du jeu&nbsp;;</li>
+  <li>si le joueur a <strong>moins de 13&nbsp;ans, ou 13&nbsp;ans et plus</strong> &mdash; seulement cela, jamais l’âge&nbsp;;</li>
+  <li><strong>quels rappels sont prévus et pour quand</strong> (par exemple «&nbsp;le rappel
+      du matin, demain à 10&nbsp;h&nbsp;»). Les mots du rappel restent sur votre téléphone&nbsp;;</li>
+  <li>votre numéro de joueur, votre réglage de pays, votre niveau, le nombre de matchs que vous avez joués et le
+      nom du chat avec lequel vous jouez (le nom propre du chat, comme Moustaches &mdash; pas votre nom de
+      chat). Ils nous permettent de choisir qui reçoit un message, et permettent à un message de dire «&nbsp;Moustaches
+      vous attend&nbsp;». <strong>En Europe, ces cinq éléments ne sont envoyés que si vous avez accepté de partager les stats du jeu</strong>&nbsp;;
+      avant 18&nbsp;ans, là-bas, ils ne sont jamais envoyés&nbsp;;</li>
+  <li>quels rappels il vous a envoyés récemment, pour que vous ne receviez pas deux fois de suite les mêmes mots, ni trop
+      de rappels.</li>
+</ul>
+<p>
+  Rien d’autre&nbsp;: pas de nom, pas de position, pas d’identifiant publicitaire, rien sur le modèle de votre téléphone. Le message
+  qui passe par Google contient seulement de quel rappel il s’agit, un numéro aléatoire et, parfois, les
+  mots du rappel (qui peuvent inclure le nom propre du chat avec lequel vous jouez). Quand il arrive, votre téléphone dit à notre serveur
+  «&nbsp;ce message est arrivé&nbsp;» en utilisant seulement le numéro aléatoire, qui ne dit pas qui vous êtes.
+</p>
+<ul>
+  <li>Notre serveur <strong>n’envoie jamais de rappel entre 21&nbsp;h et 8&nbsp;h</strong> à votre
+      propre horloge, et normalement <strong>pas plus d’un par jour</strong> (jamais plus de trois).</li>
+  <li>Si vous en ignorez plusieurs de suite, il s’arrête jusqu’à ce que vous rouvriez le jeu.</li>
+  <li>Les rappels concernent uniquement le jeu. Ce ne sont jamais des publicités, et rien ici n’est utilisé pour la publicité.</li>
+  <li>Si nous désactivons les rappels du serveur, un rappel que votre téléphone avait déjà remis au serveur
+      arrive quand même à son heure, pour qu’aucun ne soit perdu&nbsp;; après cela, votre téléphone programme de nouveau les siens.</li>
+  <li>Pour les arrêter, désactivez les notifications de Meowtropolis dans les réglages de votre téléphone. La prochaine fois que le
+      jeu s’ouvre, la fiche sur notre serveur est supprimée. Elle est aussi supprimée si le jeu n’a pas été ouvert
+      pendant 60&nbsp;jours, et quand vous supprimez votre compte.</li>
+</ul>
+<p>
+  Sur iPhone, le jeu n’a pas encore de rappels à lui&nbsp;; un iPhone reçoit seulement les alertes d’ami.
+</p>
+
+<h2 id="first-open">Compter qui ouvre le jeu</h2>
+<p>
+  Le jeu Android (depuis la version 0.3.47) et le jeu iPhone (depuis sa première version) contiennent <strong>Google Analytics for Firebase</strong>, dans un seul
+  but&nbsp;: compter que le jeu a été ouvert, pour que nous sachions combien de personnes qui l’ont installé à partir d’une
+  publicité ont vraiment joué, et pour que Google montre nos publicités à des personnes qui jouent plutôt qu’à des personnes qui
+  se contentent de télécharger. Voici ce qu’il reçoit&nbsp;:
+</p>
+<ul>
+  <li>que le jeu a été <strong>ouvert pour la première fois</strong>, et plus tard quand il est ouvert et
+      combien de temps il reste à l’écran (la bibliothèque de Google mesure cela d’elle-même)&nbsp;;</li>
+  <li>deux moments que le jeu lui signale, chacun <strong>une seule fois</strong>, sans rien d’autre d’attaché&nbsp;:
+      que le <strong>tutoriel a été terminé</strong>, et que le <strong>premier match après celui-ci a
+      commencé</strong>&nbsp;;</li>
+  <li>un <strong>numéro aléatoire pour cette copie du jeu</strong> (l’«&nbsp;app instance ID&nbsp;», identifiant d’instance de l’application),
+      qui est remplacé si vous supprimez le jeu ou effacez ses données, et un second que la bibliothèque de Google crée pour l’installation&nbsp;;</li>
+  <li>le modèle du téléphone, la version d’Android ou d’iOS, la langue et le fuseau horaire, la version du jeu et d’où il a été installé, combien de fois et depuis quand il est ouvert, et le pays ou la
+      région déduits de l’adresse internet (l’adresse elle-même n’est pas conservée par le jeu).</li>
+</ul>
+<p>
+  <strong>À partir de la version 0.4.9, ce comptage ne reçoit rien tant que la question sur l’âge n’a pas reçu de réponse.</strong> Il est
+  désactivé au départ chaque fois que le jeu s’ouvre, et ne s’active qu’après une réponse de 13&nbsp;ans ou plus (en Europe et au Canada, seulement après le oui d’un adulte, et en Europe uniquement pour mesurer&nbsp;: il est dit à Google de ne pas l’utiliser pour les publicités). <strong>Pour un
+  joueur de moins de 13&nbsp;ans</strong>, que ce soit la question sur l’âge ou la tranche d’âge de la boutique d’applications qui le dise, rien n’y est jamais envoyé&nbsp;: le comptage reste désactivé, son numéro aléatoire pour cette copie est effacé (la <a href="#ads">bibliothèque publicitaire</a> de Google crée les siens), et sur Android il est dit à la bibliothèque de Google qu’elle n’a le droit de rien stocker ni
+  utiliser (sur iPhone, elle ne démarre pas du tout). À partir de 13&nbsp;ans (aux États-Unis, à partir de 18&nbsp;ans), Google reçoit ce qui est énuméré ci-dessus, plus la campagne publicitaire qui a amené l’installation et
+  le fait qu’une vidéo avec récompense a été demandée (la bibliothèque publicitaire de Google le lui signale). Dans les versions antérieures, le comptage était le
+  même pour tous les joueurs, quel que soit l’âge indiqué, et il commençait au premier lancement, avant la question sur
+  l’âge.
+</p>
+<p id="iphone-number">
+  <strong>Sur iPhone, les versions jusqu’à la 0.4.8 demandaient aussi à Google le second numéro</strong> à la première ouverture du jeu, même là où le comptage était désactivé. À partir de la version 0.4.9, le jeu ne le demande pas avant que le
+  comptage soit permis. Si le comptage n’est pas permis pour vous, la mise à jour efface les deux numéros de l’iPhone. Quelques petites notes de la bibliothèque de Google peuvent y rester&nbsp;: combien de fois le jeu a été nouvellement installé sur cet iPhone, une note sur le fonctionnement de la bibliothèque elle-même, et une copie de vos réponses sur le comptage. Aucune ne contient l’un de ces deux numéros. La première reste <a href="#after-uninstall">même après la suppression du jeu</a>. Les trois mêmes peuvent rester quand vous revenez sur un oui.
+  Si vous revenez sur un oui, le comptage s’arrête aussitôt&nbsp;; jusqu’à ce que vous fermiez le jeu, la bibliothèque de Google peut encore aller chercher ses propres réglages chez Google, sans rien lui dire de ce que vous avez fait.
+  Dans les deux cas, le second numéro lui-même reste chez Google, inutilisé, jusqu’à ce que Google le supprime, après environ neuf mois (270&nbsp;jours) sans utilisation.
+</p>
+<p>
+  Pour tous les joueurs, <strong>il ne recueille jamais l’identifiant
+  publicitaire</strong> ni l’identifiant Android (sur iPhone, c’est la version de Google sans l’identifiant publicitaire qui est utilisée, et
+  l’identifiant fournisseur d’Apple («&nbsp;identifier for vendor&nbsp;») est désactivé), et il est réglé pour que rien de ce qu’il mesure ne serve à personnaliser les publicités que vous voyez. (Ce qu’il fait, c’est aider Google à savoir à quels types de personnes montrer nos propres publicités pour Meowtropolis.)
+  Google conserve les données détaillées et la fiche de chaque copie pendant deux mois, en tant que prestataire de services pour nous, selon la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>. Seul Ben
+  peut voir les comptages. En Europe, à partir de la version 0.4.2, il est désactivé sur le téléphone dès le premier
+  lancement et activé seulement après le oui d’un adulte (<a href="#europe">voir plus haut</a>).
+</p>
+
+<h2 id="ads">Publicités</h2>
+<p>
+  Sur Android et sur iPhone, Meowtropolis propose des <strong>vidéos avec récompense</strong>&nbsp;: une courte publicité que vous choisissez de regarder en échange
+  de quelque chose dans le jeu. Il n’y a pas d’autres publicités &mdash; pas de bannières, pas de publicités qui s’ouvrent toutes seules,
+  jamais de publicité pendant un match et jamais au démarrage du jeu. Une vidéo ne se lance que lorsque vous appuyez sur son
+  bouton, à l’un de ces trois endroits&nbsp;:
+</p>
+<ul>
+  <li>le <strong>cadeau gratuit</strong>, dans la boutique et derrière le bouton vidéo de l’écran d’accueil
+      (quelques-uns par jour)&nbsp;;</li>
+  <li><strong>doubler les pièces</strong> qu’un match a rapportées, sur l’écran des résultats&nbsp;;</li>
+  <li><strong>doubler le cadeau du jour</strong>.</li>
+</ul>
+<p>
+  Les vidéos viennent de <strong>Google AdMob</strong>, le service publicitaire de Google. <strong>Sur iPhone, aucune publicité n’est jamais
+  personnalisée</strong>, quel que soit l’âge que vous indiquez&nbsp;: le jeu n’affiche jamais la question d’Apple sur le suivi, donc un adulte sur
+  iPhone reçoit lui aussi des publicités non personnalisées (classées au plus T), et la bibliothèque publicitaire de Google n’a aucun
+  identifiant publicitaire à utiliser.
+</p>
+
+<h3>Quelles publicités, selon l’âge</h3>
+<p>
+  Ce que le jeu demande à Google dépend de l’âge indiqué à la première ouverture du jeu&nbsp;:
+</p>
+<ul>
+  <li><strong>Moins de 13&nbsp;ans</strong> (et toute personne qui n’a pas encore répondu)&nbsp;: chaque demande indique à Google de
+      traiter le joueur comme un enfant et comme une personne n’ayant pas l’âge du consentement, ne demande que des publicités classées
+      <strong>G</strong> (convenant à tous), et désactive les publicités personnalisées.</li>
+  <li><strong>De 13 à 17&nbsp;ans</strong> (et toute personne ayant dit 13&nbsp;ans ou plus avant le 28 octobre 2026)&nbsp;: des publicités
+      ordinaires classées au plus <strong>PG</strong>, toujours marquées comme destinées à une personne n’ayant pas l’âge du consentement, avec les
+      publicités personnalisées désactivées.</li>
+  <li><strong>18&nbsp;ans ou plus</strong>&nbsp;: des publicités classées au plus <strong>T</strong> (adolescents) que Google peut, sur Android seulement,
+      personnaliser. Dans l’Espace économique européen, au Royaume-Uni et en Suisse, Google affiche d’abord son propre
+      message de consentement, et ne personnalise que si vous acceptez. Ailleurs, vous pouvez désactiver les publicités personnalisées
+      dans les réglages de votre téléphone (Google &rarr; Annonces).</li>
+</ul>
+<p>
+  À partir de la version 0.4.9, dans l’Espace économique européen, au Royaume-Uni et en Suisse, il y a des vidéos <strong>seulement pour un joueur qui a dit avoir 18&nbsp;ans ou plus et qui a accepté</strong>, dans le message de consentement de Google,
+  que Google stocke et lise des informations sur le téléphone. Si vous dites non, si vous n’avez pas répondu ou si vous avez moins de 18&nbsp;ans, la bibliothèque publicitaire de Google n’est pas lancée et aucune publicité n’est demandée. Il n’y a simplement pas de vidéos, et le reste du jeu est le même.
+  Vous pouvez changer votre réponse à tout moment dans PARAMÈTRES &rarr; VIE PRIVÉE ET PUBS. Si vous passez à non, plus aucune vidéo n’est demandée et, à la prochaine ouverture du jeu, la bibliothèque publicitaire n’est pas lancée.
+</p>
+<p>
+  <strong>Le message de consentement de Google</strong> est un petit logiciel de Google, à part. Pour un joueur qui a dit avoir 18&nbsp;ans ou plus, dans tous les pays, il demande
+  à Google, à chaque démarrage du jeu, s’il faut poser la question à ce joueur, même après un non. C’est ainsi que votre réponse est respectée et que vous pouvez la changer. Ce n’est pas une
+  demande de publicité. Comme toute demande, elle arrive à Google depuis l’adresse internet de votre téléphone.
+</p>
+<p>
+  Quand les publicités ne sont pas personnalisées, Google ne les choisit pas d’après ce qu’il sait de vous et ne vous
+  suit pas avec des publicités venant d’autres applications ou sites web. Pour un joueur de moins de 18&nbsp;ans, la bibliothèque publicitaire de Google n’utilise
+  pas l’identifiant publicitaire du téléphone.
+</p>
+
+<h3>Ce que recueille la bibliothèque publicitaire de Google</h3>
+<p>
+  La bibliothèque publicitaire est le code de Google lui-même, qui tourne à l’intérieur du jeu. Pour récupérer, afficher et compter les vidéos, et pour
+  empêcher la fraude, elle envoie à Google&nbsp;: l’<strong>adresse internet (IP)</strong> de votre téléphone&nbsp;; <strong>ce qui
+  s’est passé avec chaque publicité</strong> (chargée, affichée, terminée, touchée)&nbsp;; des <strong>informations de diagnostic</strong>
+  sur le fonctionnement de la bibliothèque publicitaire, avec le modèle du téléphone et la version du système&nbsp;; et un <strong>«&nbsp;app set ID&nbsp;»</strong> &mdash; un numéro qu’Android donne
+  aux applications d’un même développeur sur un même téléphone, et qui ne peut pas être utilisé pour vous suivre dans les applications d’autres
+  entreprises (sur iPhone, elle peut utiliser son équivalent chez Apple, l’identifiant fournisseur, «&nbsp;identifier for vendor&nbsp;»). Elle peut aussi envoyer des <strong>numéros aléatoires que la bibliothèque crée elle-même</strong> pour cette copie du jeu. Ils sont conservés sur le téléphone et restent les mêmes
+  à chaque ouverture du jeu, l’un pendant environ six mois à la fois et un autre tant que le jeu est installé. Sur iPhone, une nouvelle installation en reçoit de nouveaux&nbsp;; sur Android, les services de Google présents sur le téléphone peuvent garder l’un d’eux plus longtemps. C’est le cas pour les joueurs de tout âge pour qui une vidéo est demandée. Google indique que les publicités non personnalisées <a href="https://support.google.com/admob/answer/7676680">utilisent encore de tels numéros</a> pour limiter le nombre de fois où une publicité est montrée et pour compter les publicités au total. Sur Android, pour un joueur qui a dit avoir 18&nbsp;ans ou plus, elle peut aussi envoyer l’<strong>identifiant
+  publicitaire</strong> du téléphone, qui est ce qui permet à Google de personnaliser les publicités&nbsp;; vous pouvez le réinitialiser ou le supprimer dans les réglages de votre
+  téléphone. Sur la plupart des téléphones, le jeu charge une vidéo en arrière-plan une fois l’écran d’accueil affiché, pour qu’elle
+  soit prête quand vous appuyez&nbsp;; ce chargement envoie déjà ces éléments à Google, même si vous ne regardez jamais.
+  Google traite cela selon
+  <a href="https://policies.google.com/technologies/partner-sites">ses règles pour les applications qui utilisent ses
+  services</a> et la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.
+</p>
+<p id="ad-details">
+  <strong>Les détails qui accompagnent chaque demande de vidéo</strong>, tels que nous avons pu les lire sur un iPhone (sur Android, nous n’avons pas pu les lire&nbsp;; attendez-vous au même genre de détails)&nbsp;: le modèle du téléphone, la version du système et la taille de l’écran&nbsp;; sa langue, son fuseau horaire et le volume du son&nbsp;; s’il est connecté en Wi-Fi&nbsp;; le nom et la version du jeu, et l’endroit du jeu auquel la vidéo est destinée&nbsp;;
+  et les marques que le jeu règle selon votre âge. Aucun de ces détails n’est un numéro qui vous est propre, mais ensemble ils peuvent aider à distinguer un téléphone d’un autre. Pour un adulte en Europe, votre réponse au message de consentement de Google, et le moment où vous l’avez donnée, sont aussi envoyés.
+  Une partie de ce que la bibliothèque envoie est scellée de sorte que seul Google peut la lire, et nous ne pouvons pas vous dire ce qu’elle contient.
+  À partir de la version 0.4.9, nous désactivons un autre numéro que Google propose pour rendre les publicités plus personnelles, son «&nbsp;publisher first-party ID&nbsp;», pour tous ceux dont les publicités ne sont pas personnalisées.
+</p>
+<p>
+  <strong>Dans les versions jusqu’à la 0.4.8, sur Android, cette bibliothèque envoie aussi à Google des rapports d’erreur. À partir de la version 0.4.9, c’est désactivé.</strong> Dans ces anciennes versions, un rapport part environ deux minutes après le démarrage de la bibliothèque, même quand rien n’est en panne dans le jeu, car la bibliothèque
+  signale à chaque fois une petite erreur qui lui est propre. Si quelque chose tombe en panne dans le jeu lui-même pendant qu’elle fonctionne, c’est signalé aussi. Un rapport indique&nbsp;: ce qui est tombé en panne et à quel endroit du code, avec l’heure&nbsp;; le modèle du téléphone, la version du système, la mémoire et le nombre de processeurs&nbsp;; la version du jeu&nbsp;; le pays sur lequel le téléphone est réglé&nbsp;; le type
+  de connexion et le sens dans lequel le téléphone est tenu&nbsp;; et un nombre aléatoire qui change à chaque démarrage du jeu. Dans ces versions, c’est la même chose pour les joueurs de tout âge dont le jeu lance la bibliothèque publicitaire. Mettre le jeu à jour y met fin.
+</p>
+
+<h3>Vérifier qu’une vidéo a été regardée</h3>
+<p>
+  Pour qu’une copie modifiée du jeu ne puisse pas récupérer de récompenses pour des vidéos qu’elle n’a jamais passées, quand une vidéo
+  démarre, le jeu donne à Google deux choses à transmettre à notre serveur&nbsp;: votre <strong>numéro de compte
+  Unity</strong> et un <strong>code aléatoire utilisé pour cette seule vidéo</strong>. Quand vous gagnez la
+  récompense, Google envoie les deux à notre serveur dans un message que seul Google peut signer, et le serveur ne verse la
+  récompense que pour une vidéo que Google a confirmée. Chaque confirmation est conservée 30&nbsp;jours, puis supprimée.
+</p>
+<p class="note">
+  Toucher une publicité peut ouvrir une page web ou une page de boutique hors du jeu. Les publicités sont faites par d’autres
+  entreprises et choisies par Google&nbsp;; si vous en voyez une qui n’a pas sa place dans un jeu auquel jouent des enfants,
+  dites-le-nous, s’il vous plaît.
+</p>
+
+<h2 id="play-games">Se connecter avec Google Play Jeux, ou avec Game Center sur iPhone</h2>
+<p>
+  Sur Android, le jeu demande discrètement à Google Play Jeux qui vous êtes quand il démarre. Cela existe pour que
+  les choses que vous possédez &mdash; en particulier les poissons que vous avez payés &mdash; puissent survivre à un changement de téléphone au lieu de
+  n’exister que sur celui-ci. À partir de la version 0.4.9, il ne le demande qu’après la réponse à la question sur l’âge. Avant cela, le logiciel de Play Jeux
+  qui se trouve dans le jeu ne démarre pas.
+</p>
+<p>
+  Google donne au jeu un court code à usage unique, que le jeu transmet directement à Unity pour qu’Unity puisse
+  relier son compte à votre compte Play Jeux. <strong>Le jeu lui-même ne reçoit ni ne conserve jamais votre
+  nom Google, votre adresse courriel ou votre identifiant Google.</strong>
+</p>
+<p>
+  Sur iPhone, la même chose se fait avec <strong>Game Center, d’Apple</strong>&nbsp;: Apple donne au jeu une preuve signée, valable peu de temps,
+  de votre joueur Game Center pour ce jeu, que le jeu transmet directement à Unity. <strong>Le jeu ne
+  reçoit jamais votre identifiant Apple, votre nom ni votre adresse courriel.</strong>
+</p>
+<p>
+  <strong>Les succès.</strong> Si vous y êtes connecté, le jeu indique aussi à Play Jeux ou à Game Center où vous en êtes pour
+  chaque succès&nbsp;: les matchs joués et gagnés, les CAT DUELS gagnés, les nouveaux chats et les montées de niveau. Google ou Apple le conserve
+  avec votre joueur chez eux et vous le montre. C’est la même chose à tout âge.
+</p>
+<p>
+  <strong>Ce que Google recueille pour lui-même.</strong> Sur Android, Play Jeux passe par un logiciel de Google qui se trouve dans
+  le jeu. Google dit que ce logiciel <a href="https://developer.android.com/games/pgs/data-collection">recueille aussi des données d’analyse et de
+  diagnostic</a>, pour qu’il reste stable et pour améliorer ses produits. C’est Google qui en décide, pas nous, et nous ne les recevons pas.
+</p>
+<p>
+  Si vous n’avez pas de compte Play Jeux ou Game Center, si vous dites non, ou si vous êtes hors ligne, rien de grave ne se passe&nbsp;: le jeu
+  continue exactement comme avant. La seule chose que vous n’avez pas, c’est la possibilité de retrouver votre progression
+  sur un nouveau téléphone.
+</p>
+
+<h2>Acheter des poissons</h2>
+<p>
+  Les pièces se gagnent en jouant. Les poissons (et certains packs qui comprennent un chat) peuvent être achetés avec de
+  l’argent réel. L’achat est entièrement géré
+  par <strong>Google Play</strong> sur Android et par <strong>l’App Store d’Apple</strong> sur iPhone. Le jeu ne voit jamais votre carte, votre adresse de facturation ni aucune
+  information de paiement &mdash; Google ou Apple lui dit seulement si l’achat a réussi.
+</p>
+<p id="shop-software">
+  Sur Android, la boutique passe par un logiciel de Google Play lui-même, qui se trouve dans le jeu. À chaque démarrage du jeu, il va chercher les prix et termine un
+  achat interrompu. À partir de la version 0.4.9, il ne démarre qu’après la réponse à la question sur l’âge. Il envoie aussi à Google des <strong>rapports techniques sur son fonctionnement</strong>, même si vous n’achetez jamais rien,
+  et quelle que soit votre réponse sur les stats du jeu ou les vidéos. C’est Google qui
+  décide de ce qu’ils contiennent, pas nous, et nous ne les recevons pas.
+</p>
+<p>
+  Le reçu que Google renvoie (le numéro de commande et le jeton d’achat), ou, sur iPhone, le numéro de transaction d’Apple, est conservé sur votre téléphone jusqu’à ce que l’achat soit finalisé, et il est envoyé à <strong>notre serveur, qui demande à Google (ou à Apple) si l’achat est
+  réel</strong> avant de vous donner ce que vous avez acheté. Le serveur conserve une fiche de chaque achat &mdash;
+  une forme brouillée du jeton d’achat, de quel pack il s’agissait, le numéro de commande et l’heure &mdash; pour
+  qu’un achat ne puisse jamais être versé deux fois. Elle ne contient jamais de carte, de nom ni d’information de paiement.
+</p>
+<p>
+  La fiche dit aussi à qui était l’achat (votre numéro de compte Unity et votre numéro de joueur), pour que le
+  bon compte soit crédité&nbsp;; ces deux numéros, et le numéro de commande, disparaissent quand vous supprimez votre compte.
+</p>
+<p>
+  Pour qu’un achat puisse être reconnu comme le vôtre si vous changez de téléphone, le jeu donne à Google (ou à Apple) une
+  version brouillée, à sens unique, de votre numéro de joueur. Il est impossible de la retransformer en quoi que ce soit.
+</p>
+<p>
+  <strong>Remboursements.</strong> Une fois par jour, notre serveur demande à Google Play et à Apple quels achats ont été remboursés. Si l’un
+  des vôtres l’a été, le serveur reprend ce que cet achat a donné (les poissons, même si cela vous laisse en dessous de
+  zéro, et un chat qui venait avec), marque la fiche de l’achat comme remboursée, et garde une courte note à ce sujet
+  avec vos pièces (quel pack, le numéro de commande, quand, et ce qui a été repris) jusqu’à ce que vous supprimiez votre
+  compte.
+</p>
+<p>
+  En dehors de cette vérification et des <a href="#shop-software">rapports</a> de Google lui-même, ce qui quitte votre téléphone au sujet d’un achat est la ligne des données d’utilisation
+  ci-dessus&nbsp;: quel pack, ce qu’il vous a donné, et votre nouveau solde. Aucun prix et aucune information de paiement.
+</p>
+
+<h2>Ce qui est conservé seulement sur votre téléphone</h2>
+<ul>
+  <li>Vos reçus d’achat (chacun est aussi envoyé une fois à notre serveur pour être vérifié, comme décrit
+      ci-dessus).</li>
+  <li>Votre liste «&nbsp;ont joué avec toi&nbsp;», les demandes d’ami que vous avez envoyées, et les noms de vos
+      amis que votre téléphone retient pour qu’une alerte d’ami puisse dire qui est en ligne. Votre téléphone garde aussi une
+      copie des fiches de joueur (nom de chat, chat, niveau) de vos amis et des joueurs qui vous ont envoyé une
+      demande.</li>
+  <li>Les rappels. Si vous autorisez les notifications, les rappels quotidiens sont programmés par votre téléphone lui-même
+      &mdash; rien ne nous est envoyé, ni à personne d’autre, pour les envoyer &mdash; sauf si un rappel fait partie de
+      ceux que nous avons fait passer par notre serveur, ce qui est expliqué dans <a href="#reminders">Rappels</a>.
+      Dans les deux cas, les mots de vos rappels sont conservés sur votre téléphone. (Les alertes d’ami sont expliquées
+      <a href="#alerts">plus haut</a>.)</li>
+</ul>
+<p id="after-uninstall">Tout cela est supprimé du téléphone quand vous désinstallez le jeu. <strong>Une chose peut rester sur un iPhone&nbsp;:</strong> si <a href="#first-open">le comptage de Google</a> y a déjà fonctionné, la bibliothèque de Google garde dans le trousseau (Keychain) de l’iPhone une petite note du nombre de fois où le jeu a été nouvellement installé sur cet iPhone. Le trousseau est
+  un espace qu’Apple ne vide pas quand un jeu est supprimé. La note ne contient aucun des numéros aléatoires du comptage, et elle disparaît quand l’iPhone est effacé.</p>
+<p id="phone-backup">
+  <strong>La sauvegarde automatique de votre téléphone.</strong> Si elle est activée dans les réglages du téléphone, Android copie la partie sauvegardée et les réglages du jeu (avec votre nom de
+  chat, même tapé, et votre tranche d’âge) dans le compte Google de ce téléphone, et la sauvegarde d’un iPhone fait de même chez Apple. C’est un service entre vous
+  et Google ou Apple&nbsp;: nous ne recevons pas cette copie et nous ne pouvons ni la voir ni la supprimer. Vous pouvez désactiver la sauvegarde, ou supprimer
+  la copie, dans les réglages du téléphone. Un <a href="#yes-here">OUI</a> qui revient d’une sauvegarde ne compte pas, à partir de la version 0.4.9.
+</p>
+
+<h2 id="where">Où les données sont stockées, et qui peut les lire</h2>
+<p>
+  Les résultats de match, les lignes de classement, les noms et les données d’utilisation sont stockés dans une petite base de données Google Firebase, elle aussi en Europe, à laquelle on accède par un programme écrit pour ce jeu seul. Les fiches d’alerte d’ami, les
+  fiches de rappel, les fiches de code ami et les fiches de joueur, vos pièces et ce que vous possédez, les vérifications
+  d’achat, les cadeaux d’invitation, les confirmations de vidéo et les demandes de suppression sont conservés à part, dans une
+  deuxième base de données qui leur est propre, en <strong>Europe</strong>, à laquelle on accède par un deuxième programme écrit pour
+  ce jeu. Les deux programmes tournent dans le centre de données de Google en <strong>Belgique</strong>.
+</p>
+<ul>
+  <li><strong>Seul Ben peut les lire</strong>, au moyen de son propre compte Google. Aucune autre application et aucune autre
+      personne n’a accès aux bases de données, et le jeu lui-même n’en a pas la clé.</li>
+  <li>Les données d’utilisation, les notes de chargement et la liste «&nbsp;en train de jouer&nbsp;» ne sont lues que par Ben,
+      sur une page de statistiques privée qui ne s’ouvre que pour son propre compte Google. Ni le jeu ni
+      aucune autre personne ne peut les lire.</li>
+  <li>Les lignes de classement sont faites pour être vues&nbsp;: les noms, les chats et les scores sont montrés aux autres joueurs dans
+      le jeu. Les numéros de joueur ne sont jamais montrés à personne.</li>
+  <li>Rien n’est vendu. Nos serveurs ne donnent rien aux annonceurs ni aux courtiers en données, et rien à personne d’autre que les entreprises nommées ci-dessous. (Ce que
+      la bibliothèque publicitaire de Google recueille d’elle-même, sur votre téléphone, est décrit sous <a href="#ads">Publicités</a>.)</li>
+</ul>
+<p>
+  D’autres entreprises interviennent inévitablement, chacune selon sa propre politique de confidentialité. Certaines travaillent
+  <strong>pour nous</strong>, uniquement selon nos instructions&nbsp;: <strong>Google Cloud et Firebase</strong> (qui hébergent
+  les bases de données et nos serveurs, livrent les alertes d’ami et les rappels sur Android, et comptent qui ouvre le
+  jeu) et <strong>Unity</strong> (qui fournit le compte du jeu, la copie de votre sauvegarde, les salles et
+  la connexion pour les matchs en direct, ainsi que la liste d’amis, l’état des amis et les messages entre amis).
+  D’autres décident elles-mêmes de la façon dont elles utilisent ce qu’elles reçoivent, selon leurs propres politiques&nbsp;:
+  <strong>Google AdMob</strong> (les vidéos avec récompense et ce que recueille sa bibliothèque publicitaire), <strong>Google
+  Play</strong> (les paiements sur Android et les rapports de son logiciel de boutique, la connexion et les succès dans Play Jeux, ce que recueille le logiciel de Play Jeux, et le lien d’ami à partir duquel le jeu a été
+  installé) et, sur iPhone, <strong>Apple</strong> (les paiements, la livraison des alertes d’ami, la connexion et les succès dans Game Center,
+  et la réponse à la question du jeu sur la version la plus récente du jeu, pour qu’il puisse proposer
+  une mise à jour&nbsp;; rien à votre sujet ne figure dans cette question). À chaque démarrage, le jeu lit aussi un petit fichier sur notre site, hébergé par Google, qui indique
+  la version la plus récente&nbsp;; rien à votre sujet ne figure dans cette demande. Vous pouvez lire la
+  <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>,
+  la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité d’Unity pour les joueurs</a> et
+  la <a href="https://www.apple.com/legal/privacy/">politique de confidentialité d’Apple</a>.
+  Comme pour toute connexion internet, leurs systèmes voient l’adresse internet de votre appareil quand votre téléphone
+  leur parle. Le jeu lui-même ne la conserve pas, sauf que les journaux de nos serveurs enregistrent l’adresse de
+  chaque demande pendant environ 30&nbsp;jours (voir <a href="#keep">Combien de temps c’est conservé</a>). Les statistiques matérielles
+  et les diagnostics du moteur propres à Unity sont désactivés, donc le moteur ne transmet pas de lui-même à Unity d’informations sur votre
+  téléphone.
+</p>
+<p>
+  Si vous nous écrivez, <strong>Cloudflare</strong> achemine votre message et il est conservé dans notre boîte de courriel <strong>Google</strong>. Ces
+  pages sont hébergées par <strong>GitHub</strong>, qui voit l’adresse internet de toute personne qui les ouvre. Aucune des trois
+  ne reçoit quoi que ce soit du jeu par ce moyen.
+</p>
+
+<h3 id="transfers">Dans quels pays vont les données</h3>
+<p>
+  Nos propres bases de données sont en <strong>Europe</strong>. Ben les lit depuis l’endroit où il vit, qui est hors
+  d’Europe, dans un pays dont la Commission européenne et le Royaume-Uni ont tous deux décidé qu’il protège
+  les données personnelles de façon adéquate&nbsp;; aucune formalité supplémentaire n’est donc nécessaire pour cela. Google et Unity peuvent traiter les
+  parties qu’ils gèrent dans d’autres pays, y compris aux <strong>États-Unis</strong>. Google participe au
+  cadre de protection des données UE&ndash;États-Unis (Data Privacy Framework) et à son extension pour le Royaume-Uni. Pour Unity, et pour Google si ce cadre cessait un jour
+  d’être valide, les clauses contractuelles types de la Commission européenne et l’addendum du Royaume-Uni à ces clauses s’appliquent&nbsp;; ils
+  font partie des conditions de traitement des données de chacun. Vous pouvez nous écrire pour obtenir une copie de ces garanties.
+</p>
+
+<h2 id="keep">Combien de temps c’est conservé, et pourquoi</h2>
+<p>
+  Tout ce qui suit n’est conservé que pour la raison indiquée à côté. Certaines choses se suppriment d’elles-mêmes après un délai
+  fixé&nbsp;; le reste demeure tant que votre compte existe et disparaît quand vous le supprimez.
+</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Quoi</th><th>Pourquoi nous le conservons</th><th>Combien de temps</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Votre numéro de joueur, votre numéro de compte Unity, votre nom de chat et votre nom réservé&nbsp;; vos pièces, vos poissons, vos niveaux et tout ce que vous possédez&nbsp;; les notes de remboursement</td><td>C’est votre jeu&nbsp;: votre progression et ce que vous avez acheté</td><td>Tant que votre compte existe</td></tr>
+    <tr><td>Les enregistrements de vos matchs</td><td>Pour donner des adversaires aux autres joueurs</td><td>Seulement les cinq plus récents&nbsp;; un nouveau match remplace le plus ancien</td></tr>
+    <tr><td>Vos lignes au classement, au classement des duels et au tableau des souris</td><td>Pour afficher les classements</td><td>Une ligne dans chacun, réécrite quand vous jouez, tant que votre compte existe</td></tr>
+    <tr><td>Les données d’utilisation</td><td>Pour apprendre ce qui marche dans le jeu et ce qui ne va pas, et pour comparer une saison à une autre</td><td>13&nbsp;mois après l’écriture de chacune, ou jusqu’à ce que vous supprimiez votre compte si c’est plus tôt</td></tr>
+    <tr><td>Le résumé des données d’utilisation par joueur</td><td>La même raison</td><td>Tant que votre compte existe. À l’intérieur, le détail de chaque jour est effacé après 400&nbsp;jours</td></tr>
+    <tr><td>Les notes de chargement</td><td>Pour trouver les téléphones sur lesquels le jeu ne démarre pas</td><td>13&nbsp;mois après la dernière ouverture de cette copie du jeu&nbsp;; 90&nbsp;jours pour une copie qui n’a jamais dépassé son premier chargement</td></tr>
+    <tr><td>Les totaux de la page de statistiques, qui comprennent une ligne pour chaque joueur ayant joué dix matchs ou plus&nbsp;: un court numéro brouillé tiré du numéro de joueur (pas le numéro lui-même, et aucun nom), le pays, le modèle de téléphone, le mode, la carte et le chat préférés, les matchs, le temps de jeu, le niveau et la date de dernière activité</td><td>Pour voir si les joueurs continuent à jouer, et quelles parties du jeu ils choisissent</td><td>Jusqu’à 180&nbsp;jours après la première partie du joueur, ou jusqu’à ce que vous supprimiez votre compte si c’est plus tôt</td></tr>
+    <tr><td>La ligne «&nbsp;en train de jouer&nbsp;»</td><td>Pour voir que le jeu fonctionne en ce moment</td><td>Se supprime d’elle-même 3&nbsp;jours après le dernier envoi du jeu, quel qu’il soit</td></tr>
+    <tr><td>La mention «&nbsp;moins de 13&nbsp;ans&nbsp;»</td><td>Pour que le surnom inventé soit utilisé partout, même après une réinstallation</td><td>Tant que votre compte existe</td></tr>
+    <tr><td>Le signalement d’un nom (qui a signalé, le nom de qui, le nom, où et quand il a été vu, et depuis combien de temps joue la personne qui signale)</td><td>Pour vérifier le nom, pour vous dire ce qui a été décidé, et pour empêcher que des gens se servent des signalements pour en importuner d’autres</td><td>Jusqu’à ce que le jeu vous ait donné le résultat, au plus tard 30&nbsp;jours après la décision. Un signalement sur lequel personne n’a décidé&nbsp;: 180&nbsp;jours</td></tr>
+    <tr><td>Ce qui a été décidé au sujet d’un nom signalé</td><td>Pour qu’un nom vérifié ne soit pas masqué de nouveau, et qu’un nom remplacé ne revienne pas</td><td>180&nbsp;jours après le dernier signalement&nbsp;; aussi longtemps que le compte existe si le nom a été remplacé, ou s’il a été approuvé et que le joueur l’utilise encore</td></tr>
+    <tr><td>Votre fiche de code ami</td><td>Pour que votre code et vos liens puissent vous trouver</td><td>Tant que votre compte existe</td></tr>
+    <tr><td>Votre fiche de joueur (nom de chat, chat, niveau)</td><td>Pour montrer qui a envoyé une demande d’ami</td><td>Supprimée quand le jeu n’a pas été ouvert pendant 30&nbsp;jours</td></tr>
+    <tr><td>La note indiquant qu’un joueur est arrivé par votre lien</td><td>Pour l’accepter comme votre ami</td><td>7&nbsp;jours</td></tr>
+    <tr><td>La fiche de la personne qui vous a invité, les cadeaux d’invitation en attente et les codes cadeau que vous avez utilisés</td><td>Pour que chaque cadeau ne soit versé qu’une fois</td><td>Tant que votre compte existe</td></tr>
+    <tr><td>Le nombre de codes ami et de codes cadeau que vous avez essayés</td><td>Pour que les codes ne puissent pas être devinés</td><td>1&nbsp;jour</td></tr>
+    <tr><td>La fiche d’alerte d’ami (adresses de notification, fuseau horaire, sur iPhone la langue du jeu, dernière ouverture)</td><td>Pour envoyer les alertes que vous avez activées</td><td>Supprimée immédiatement quand vous désactivez ALERTES AMIS, et après 60&nbsp;jours sans ouvrir le jeu. Une adresse dont Google dit qu’elle ne fonctionne plus est retirée</td></tr>
+    <tr><td>Le moment de la dernière alerte pour chaque paire d’amis, et le moment où vous avez annoncé pour la dernière fois que vous étiez en ligne</td><td>Pour que les alertes ne soient pas envoyées trop souvent</td><td>1&nbsp;jour</td></tr>
+    <tr><td>La fiche de rappel (voir <a href="#reminders">Rappels</a>)</td><td>Pour envoyer les rappels que vous avez autorisés, à la bonne heure</td><td>Supprimée à la prochaine ouverture du jeu après que vous avez désactivé les notifications ou que nous avons cessé d’envoyer des rappels depuis le serveur, et après 60&nbsp;jours sans ouvrir le jeu. Elle garde au plus les 30 derniers rappels envoyés, aucun de plus de 14&nbsp;jours</td></tr>
+    <tr><td>La note indiquant qu’un rappel est arrivé (elle n’indique pas quel joueur)</td><td>Pour compter combien arrivent</td><td>7&nbsp;jours</td></tr>
+    <tr><td>La confirmation qu’une vidéo avec récompense a été regardée</td><td>Pour ne verser la récompense qu’une fois et seulement pour une vraie vidéo</td><td>30&nbsp;jours</td></tr>
+    <tr><td>La fiche de chaque achat en argent réel (un jeton d’achat brouillé, le pack, le numéro de commande et l’heure&nbsp;; aussi votre numéro de compte Unity et votre numéro de joueur)</td><td>Pour qu’un achat ne soit jamais versé deux fois, et pour que chaque remboursement puisse être relié à son achat</td><td>Définitivement. Quand vous supprimez votre compte, votre numéro de compte Unity, votre numéro de joueur et le numéro de commande en sont retirés (pour les comptes supprimés avant le 23 décembre 2026, le numéro de commande est resté)</td></tr>
+    <tr><td>Une demande de suppression de votre compte</td><td>Pour l’exécuter après les 7&nbsp;jours pendant lesquels vous pouvez changer d’avis</td><td>7&nbsp;jours, puis elle est exécutée. Une demande faite sur notre page web, avec le code ami, le nom de chat et l’adresse courriel que vous avez saisis&nbsp;: jusqu’à ce que nous y ayons répondu et l’ayons close, 60&nbsp;jours au plus</td></tr>
+    <tr><td>Une courte note avec le numéro de compte Unity d’un compte supprimé, quand Ben doit finir de le supprimer à la main chez Unity</td><td>Pour que la partie Unity ne soit pas oubliée</td><td>90&nbsp;jours</td></tr>
+    <tr><td>Une courte note avec le numéro d’une sauvegarde que deux comptes ont utilisée, quand l’un d’eux est supprimé</td><td>Pour que Ben vérifie à qui elle est</td><td>Jusqu’à la réponse de Ben, au plus tard 30&nbsp;jours après la demande de suppression. Ensuite, seules la date et la réponse restent, sans rien qui dise à qui elle était</td></tr>
+    <tr><td>Les journaux de nos serveurs (chaque demande, avec l’adresse internet de votre téléphone et ce qui a été demandé, ce qui peut contenir votre numéro de joueur ou votre numéro de compte Unity&nbsp;; et de courtes notes que nos programmes écrivent)</td><td>Pour trouver les pannes et les attaques</td><td>Supprimés automatiquement après environ 30&nbsp;jours</td></tr>
+    <tr><td>Les deux totaux du jour, et le <a href="#count">comptage anonyme</a> au Royaume-Uni</td><td>Pour savoir combien de personnes jouent</td><td>Conservé&nbsp;; il ne contient rien qui identifie une personne</td></tr>
+    <tr><td>Votre liste d’amis et la copie de votre sauvegarde, chez Unity</td><td>Les amis, et pour retrouver votre progression</td><td>Jusqu’à ce que vous retiriez un ami ou supprimiez votre compte&nbsp;; la durée pendant laquelle Unity conserve ses propres données au-delà est fixée par Unity</td></tr>
+    <tr><td>Ce que reçoivent la bibliothèque publicitaire de Google et le comptage de Google</td><td>Les publicités et le comptage de qui ouvre le jeu</td><td>Conservé par Google selon ses propres politiques&nbsp;; pour le comptage, deux mois&nbsp;; pour le numéro de l’installation, jusqu’à ce qu’il n’ait pas servi pendant environ neuf mois (270&nbsp;jours)</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  <strong id="idle">Si vous arrêtez de jouer.</strong> À partir du 1<sup>er</sup>&nbsp;mars 2027, un compte qui n’a pas été utilisé pendant <strong>24&nbsp;mois</strong> est supprimé de lui-même, avec tout ce que SUPPRIMER LE COMPTE supprime. Pour un joueur marqué comme ayant moins de 13&nbsp;ans, c’est
+  <strong>12&nbsp;mois</strong>. Ouvrir le jeu une fois, avec une connexion internet, fait repartir le délai de zéro.
+</p>
+<p>
+  <strong>Si vous avez acheté quelque chose avec de l’argent réel</strong> et que cela n’a pas été remboursé, nous conservons votre compte, votre partie sauvegardée et vos
+  fiches d’achat pendant <strong>7&nbsp;ans</strong> après la dernière fois que vous avez joué, pour que ce que vous avez payé soit encore là si vous
+  revenez. Vos données d’utilisation et leur résumé sont quand même supprimés après 24&nbsp;mois sans jouer (12 si vous êtes marqué comme ayant moins de
+  13&nbsp;ans). Après les 7&nbsp;ans, le compte est supprimé lui aussi, et ce qui reste de la fiche d’achat n’indique plus à qui elle était. Vous pouvez le supprimer plus tôt, à tout moment, avec SUPPRIMER LE COMPTE.
+</p>
+<p>
+  <strong>Une copie antérieure du jeu.</strong> SUPPRIMER LE COMPTE supprime aussi ce que des copies antérieures du
+  jeu ont envoyé (un autre téléphone, ou une réinstallation), quand elles étaient utilisées avec le même compte. Si une copie antérieure a été utilisée avec
+  un autre compte, cela reste rattaché à cet autre compte&nbsp;: supprimez aussi ce compte-là, ou écrivez-nous avec votre code ami et nous la chercherons.
+</p>
+<p id="backups">
+  <strong>Copies de sauvegarde.</strong> Une fois par jour, une copie de nos bases de données est faite, pour qu’une panne ne vous coûte pas votre partie. Chaque copie s’efface d’elle-même au bout de 7&nbsp;jours.
+  Ce qui est supprimé de nos serveurs peut donc rester dans ces copies jusqu’à 7&nbsp;jours de plus. Nous ne les utilisons que pour réparer les bases de données et pour vérifier qu’une réparation fonctionne,
+  et si nous réparons un jour à partir d’une copie, nous supprimons de nouveau ce qui avait été supprimé depuis.
+</p>
+
+<h2 id="security">Comment les données sont protégées</h2>
+<p>
+  Ben tient un plan écrit pour garder vos données en sécurité, le vérifie au moins une fois par an, et en est la seule
+  personne responsable. En bref&nbsp;:
+</p>
+<ul>
+  <li><strong>Peu de choses à protéger.</strong> Le jeu ne recueille ni vrai nom, ni adresse courriel, ni numéro de téléphone, ni position,
+      ni contacts, ni photos. La seule chose qu’un joueur peut taper et que d’autres voient est un nom de chat de 3 à 14 lettres
+      ou chiffres.</li>
+  <li><strong>Des bases de données verrouillées.</strong> Aucune application, aucun site web et personne d’autre que Ben ne peut les ouvrir. Le jeu
+      n’en a pas la clé et ne parle qu’à nos deux programmes, qui vérifient chaque champ qu’ils reçoivent et jettent
+      ce qu’ils n’attendent pas.</li>
+  <li><strong>Une connexion au compte vérifiée.</strong> Les demandes que le jeu envoie au sujet de votre compte, de vos amis, de vos achats, de vos alertes et de
+      l’inscription aux rappels ne sont acceptées qu’avec la connexion signée que le jeu reçoit d’Unity, et votre identité vient uniquement
+      de cette signature.</li>
+  <li><strong>Des connexions chiffrées.</strong> Tout ce qui circule entre le jeu et nos serveurs est
+      chiffré, tout comme les échanges du jeu avec Unity et Google pour la connexion au compte et les amis.</li>
+  <li><strong>Des clés gardées à part.</strong> Les quelques clés secrètes dont nos serveurs ont besoin sont conservées dans le coffre à clés
+      verrouillé de Google, jamais dans le jeu et jamais sur ce site web.</li>
+  <li><strong>Des limites.</strong> Le nombre de fois où un téléphone peut envoyer des données, rechercher des codes ou essayer des codes cadeau est limité, pour que
+      personne ne puisse entrer en devinant.</li>
+  <li><strong>Si quelque chose tourne mal.</strong> S’il y a un jour une violation de données qui pourrait nuire aux joueurs, Ben
+      y mettra fin, notera ce qui s’est passé, et préviendra les joueurs touchés et les autorités que la loi
+      oblige à prévenir.</li>
+</ul>
+
+<h2 id="why">Pourquoi chaque chose est utilisée</h2>
+<p>
+  Les lois sur la vie privée, comme le RGPD en Europe et au Royaume-Uni, la loi israélienne sur la protection de la vie privée et la
+  loi philippine sur la confidentialité des données (Data Privacy Act), demandent à chaque jeu de dire pourquoi il utilise chaque donnée et sur quelle base
+  légale. Voici les nôtres&nbsp;:
+</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>À quoi cela sert</th><th>Ce que cela utilise</th><th>La base légale</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Vous donner le jeu que vous avez demandé&nbsp;: votre compte et votre sauvegarde, les pièces et ce que vous possédez, les classements et les enregistrements, les matchs en direct, les amis, la connexion avec Play Jeux ou Game Center et vos succès là-bas, les codes cadeau, les achats et les remboursements, la vérification des vidéos, et la suppression de votre compte quand vous la demandez</td><td>Numéro de joueur, numéro de compte Unity, nom de chat, résultats de match, le portefeuille du jeu, code ami et fiche de joueur, fiches d’achat</td><td>Notre contrat avec vous (les <a href="terms.html">conditions d’utilisation</a>). Pour un joueur qui ne peut pas encore conclure de contrat selon la loi du lieu où il vit, notre intérêt légitime à lui donner le jeu qu’il a choisi</td></tr>
+    <tr><td>Alertes d’ami et rappels</td><td>Adresse de notification, fuseau horaire, langue du jeu, numéro de compte Unity, le programme des rappels</td><td>Notre contrat avec vous, pour envoyer ce que vous avez activé (pour un joueur qui ne peut pas encore conclure de contrat selon la loi du lieu où il vit, notre intérêt légitime à l’envoyer). Rien n’est envoyé si l’autorisation de notification de votre téléphone ne le permet pas, et ALERTES AMIS dans les PARAMÈTRES ou les réglages de notification de votre téléphone les arrêtent à tout moment</td></tr>
+    <tr><td>Garder le jeu équitable et en état de marche&nbsp;: la lutte contre la triche et les abus, les signalements de noms, les limites, les journaux, les notes de chargement, la liste «&nbsp;en train de jouer&nbsp;»</td><td>Numéro de joueur, numéro de compte Unity, le type de téléphone, les heures</td><td>Notre intérêt légitime à avoir un jeu équitable et qui fonctionne. Jamais utilisé pour la publicité</td></tr>
+    <tr><td>Apprendre ce qui marche&nbsp;: les données d’utilisation et leurs résumés, et l’essai de deux versions d’une fonction</td><td>Les données décrites <a href="#usage">plus haut</a></td><td>Hors d’Europe, notre intérêt légitime à améliorer un jeu auquel les gens ont choisi de jouer, à partir de données qui ne contiennent ni nom ni identifiant publicitaire. En Europe, uniquement le consentement d’un adulte (PARTAGER LES STATS DU JEU&nbsp;?&nbsp;; à changer dans PARAMÈTRES &rarr; STATS DU JEU)&nbsp;; rien d’un joueur de moins de 18&nbsp;ans là-bas</td></tr>
+    <tr><td><a href="#count">Compter les joueurs</a></td><td>La date du dernier changement de votre sauvegarde&nbsp;; au Royaume-Uni, des comptages sans rien qui identifie qui que ce soit</td><td>Notre intérêt légitime à savoir combien de personnes jouent. Au Royaume-Uni, vous pouvez arrêter le comptage du téléphone avec COMPTER MES PARTIES (ANONYME) dans les PARAMÈTRES, à partir de la version 0.4.9</td></tr>
+    <tr><td>Le comptage de Google de qui ouvre le jeu</td><td>L’identifiant d’instance de l’application, les moments comptés, la campagne publicitaire qui a amené l’installation, le type de téléphone</td><td>Hors d’Europe, notre intérêt légitime à savoir si nos publicités pour le jeu amènent des joueurs. En Europe, uniquement le consentement d’un adulte. À partir de la version 0.4.9, rien avant la réponse à la question sur l’âge, et jamais pour un joueur de moins de 13&nbsp;ans</td></tr>
+    <tr><td>Les vidéos avec récompense qui ne sont pas personnalisées</td><td>Ce que recueille la bibliothèque publicitaire de Google (<a href="#ads">Publicités</a>)</td><td>Dans l’Espace économique européen, au Royaume-Uni et en Suisse, à partir de la version 0.4.9&nbsp;: seulement le consentement d’un adulte, donné dans le message de consentement de Google&nbsp;; à changer dans VIE PRIVÉE ET PUBS dans les PARAMÈTRES. Partout ailleurs, notre intérêt légitime à garder le jeu gratuit. Google décide lui-même de ce que recueille sa bibliothèque</td></tr>
+    <tr><td>Publicités personnalisées (18&nbsp;ans et plus, Android seulement)</td><td>L’identifiant publicitaire, par l’intermédiaire de Google</td><td>Dans l’Espace économique européen, au Royaume-Uni et en Suisse&nbsp;: votre consentement, donné à Google au moyen de son message de consentement&nbsp;; à changer dans VIE PRIVÉE ET PUBS dans les PARAMÈTRES. Partout ailleurs, Google personnalise les publicités d’un adulte sur Android, sauf si vous désactivez cela dans les réglages de votre téléphone (Google &rarr; Annonces)&nbsp;: c’est Google qui le décide, en tant qu’entreprise publicitaire, et nous nous appuyons sur notre intérêt légitime à garder le jeu gratuit, ce réglage étant votre moyen de dire non</td></tr>
+    <tr><td>Vous répondre, conserver les documents que la loi exige, et nous défendre en cas de réclamation en justice</td><td>Ce que vous nous écrivez, et les données ci-dessus</td><td>Les exigences de la loi, et notre intérêt légitime</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  <strong>Êtes-vous obligé de fournir tout cela&nbsp;?</strong> Aucune loi ne vous y oblige. Mais le jeu ne peut pas fonctionner en ligne
+  sans son numéro de joueur, son compte Unity et vos résultats de match, et il ne peut pas conserver votre progression
+  sans eux. Voici ce que vous pouvez refuser, sans que cela vous coûte rien&nbsp;: vous pouvez garder le nom de chat que le jeu a inventé, dire non aux notifications et aux publicités personnalisées et, en Europe et au Canada, dire non aux stats du jeu. Ailleurs, il n’y a pas de réglage pour les données d’utilisation&nbsp;; si vous vous y opposez, <a href="#rights">écrivez-nous</a>.
+</p>
+<p>
+  <strong>Décisions prises par un ordinateur.</strong> Rien à votre sujet n’est décidé par un ordinateur seul d’une façon
+  qui aurait pour vous un effet juridique ou d’une importance semblable. Il y a deux étapes automatiques, toutes deux au sujet des noms&nbsp;: le
+  filtre de mots grossiers, et le masquage d’un nom que trois joueurs ont signalé, jusqu’à ce qu’une personne ait regardé. Si vous pensez que l’une ou l’autre s’est trompée
+  sur votre nom, écrivez-nous et une personne regardera.
+</p>
+
+<h2 id="rights">Vos droits, et où porter plainte</h2>
+<p>Vous pouvez nous demander&nbsp;:</p>
+<ul>
+  <li>de <strong>voir</strong> ce que nos serveurs détiennent à votre sujet, et d’en recevoir une <strong>copie</strong>&nbsp;;</li>
+  <li>de le <strong>corriger</strong> (vous pouvez changer votre nom de chat vous-même)&nbsp;;</li>
+  <li>de le <strong>supprimer</strong> (SUPPRIMER LE COMPTE fait tout&nbsp;; voir <a href="#delete">plus bas</a>)&nbsp;;</li>
+  <li>de <strong>limiter</strong> la façon dont il est utilisé&nbsp;;</li>
+  <li>de ne plus recevoir de rappels (désactivez les notifications du jeu sur votre téléphone).</li>
+</ul>
+<p>
+  <strong>Vous pouvez vous opposer.</strong> Partout où nous nous appuyons sur notre intérêt légitime (le tableau ci-dessus), vous pouvez
+  nous dire que vous vous y opposez, et nous arrêterons, sauf si nous avons une raison solide qui l’emporte sur les vôtres. Le moyen le plus rapide
+  de tout arrêter est SUPPRIMER LE COMPTE. Là où vous avez donné votre consentement, vous pouvez le retirer à tout moment, aussi
+  facilement que vous l’avez donné&nbsp;; cela n’annule pas ce qui a été fait auparavant.
+</p>
+<p>
+  <strong>Comment faire.</strong> Écrivez à <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a> avec votre nom de
+  chat et votre code ami (le code est sur l’écran des amis), ou utilisez SUPPRIMER LE COMPTE. Nous répondons dans un délai d’un
+  mois (en Israël, dans les 30&nbsp;jours), ou plus tôt si la loi de l’endroit où vous vivez l’exige, et nous vous disons s’il nous faut plus de temps et pourquoi. Un parent peut faire tout cela pour
+  son enfant.
+</p>
+<p><strong>Si notre réponse ne vous satisfait pas</strong>, ou si vous pensez que vos données ont été mal traitées, vous pouvez porter plainte auprès de&nbsp;:</p>
+<ul>
+  <li><strong>Dans l’Union européenne, en Norvège, en Islande ou au Liechtenstein&nbsp;:</strong> toute autorité de protection des
+      données, en particulier celle du lieu où vous vivez ou travaillez&nbsp;;
+      <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en">la liste des autorités</a>.</li>
+  <li><strong>Au Royaume-Uni&nbsp;:</strong> vous pouvez nous adresser une plainte par courriel&nbsp;; nous confirmons l’avoir reçue
+      dans les 30&nbsp;jours et nous vous disons le résultat. Vous pouvez aussi porter plainte auprès de l’<a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a> (l’autorité britannique de protection des données), qui demande
+      en général que vous vous soyez d’abord plaint auprès de nous.</li>
+  <li><strong>En Suisse&nbsp;:</strong> le <a href="https://www.edoeb.admin.ch/">Préposé fédéral à la protection des données et à la
+      transparence</a>.</li>
+  <li><strong>En Israël&nbsp;:</strong> l’<a href="https://www.gov.il/he/departments/the_privacy_protection_authority">Autorité de protection de la vie privée</a>.</li>
+  <li><strong>Aux Philippines&nbsp;:</strong> la <a href="https://privacy.gov.ph/">National Privacy Commission</a> (commission nationale de la protection de la vie privée).</li>
+  <li><strong>En Australie&nbsp;:</strong> l’<a href="https://www.oaic.gov.au/privacy/privacy-complaints">Office of the Australian Information Commissioner</a> (bureau du commissaire australien à l’information).</li>
+  <li><strong>Au Canada&nbsp;:</strong> le <a href="https://www.priv.gc.ca/fr/signaler-un-probleme/">Commissaire à la protection de la vie privée du Canada</a>&nbsp;;
+      au Québec, la <a href="https://www.cai.gouv.qc.ca/">Commission d’accès à l’information</a>.</li>
+  <li><strong>Aux États-Unis&nbsp;:</strong> la <a href="https://reportfraud.ftc.gov/">Federal Trade Commission</a>
+      (pour la vie privée des enfants), ou le procureur général de votre État.</li>
+  <li><strong>Partout ailleurs&nbsp;:</strong> l’autorité de protection des données du lieu où vous vivez.</li>
+</ul>
+
+<h2 id="children">Les enfants, et un mot pour les parents</h2>
+<p>
+  Meowtropolis est un jeu de chats pour tout le monde, et des enfants y jouent. Il a été construit avec cela à l’esprit, et
+  cette section est écrite pour les parents.
+</p>
+
+<h3>Ce que le jeu recueille auprès d’un enfant</h3>
+<p>
+  La même chose qu’auprès de tout autre joueur, comme décrit sur cette page, et rien de plus&nbsp;: le numéro de joueur
+  aléatoire et le numéro de compte Unity&nbsp;; la réponse sur l’âge&nbsp;; un nom de chat&nbsp;; les résultats des matchs&nbsp;; les pièces
+  de votre enfant et ce qu’il possède&nbsp;; les données d’utilisation, les notes de chargement et la ligne «&nbsp;en train de jouer&nbsp;»
+  (qui comprennent le pays sur lequel le téléphone est réglé et le type de téléphone)&nbsp;; et, seulement s’ils sont utilisés,
+  les amis, les invitations, les codes cadeau et les achats.
+  Le jeu ne demande jamais à un enfant son vrai nom, une adresse courriel, un numéro de téléphone, une photo, sa voix
+  ni sa position, et il n’y a aucun moyen de taper un message à un autre joueur.
+</p>
+<p>
+  En Europe (à partir de la version 0.4.2), un enfant envoie encore moins&nbsp;: pas de données d’utilisation, pas de note de chargement et pas de comptage
+  pour Google. Au Royaume-Uni, seul le <a href="#count">comptage anonyme</a> est envoyé, et il ne porte rien qui l’identifie. Aux États-Unis, à partir de la version 0.4.9, aucun joueur de moins de 18&nbsp;ans n’envoie de données d’utilisation, de note de chargement ni de comptage pour Google (<a href="#us-teens">voir plus haut</a>), et un enfant de moins de 13&nbsp;ans n’y envoie rien à son sujet (<a href="#us-parents">voir plus bas</a>). Au Canada, à partir de la même version, un enfant de moins de 14&nbsp;ans n’envoie rien à son sujet (<a href="#canada">voir plus bas</a>), et de même en <a href="#korea-brazil">Corée du Sud</a>.
+</p>
+<p>
+  Tout cela sert uniquement à faire fonctionner le jeu&nbsp;: conserver la progression, faire tourner les classements et les matchs en direct, tenir les
+  listes d’amis, empêcher la triche, et apprendre quelles parties du jeu fonctionnent. Rien n’en est vendu, et rien
+  n’en est utilisé pour choisir les publicités que voit un enfant. (Le seul comptage partagé avec Google, sur Android et iPhone, qui porte sur des moments comme l’ouverture du jeu et la fin du tutoriel, aide nos propres publicités pour Meowtropolis à toucher des joueurs et ne porte aucun identifiant publicitaire. Jusqu’à la version 0.4.8, il
+  était le même pour tous les âges&nbsp;; à partir de la version 0.4.9, un enfant de moins de 13&nbsp;ans n’y figure pas.)
+</p>
+
+<h3>Publicités</h3>
+<ul>
+  <li>Seulement des vidéos avec récompense, et seulement quand l’enfant appuie sur le bouton pour en voir une. Jamais pendant un
+      match et jamais toutes seules.</li>
+  <li>Un enfant qui dit avoir moins de 13&nbsp;ans reçoit seulement des publicités pour enfants&nbsp;: chaque demande est marquée comme destinée
+      à des enfants et à une personne n’ayant pas l’âge du consentement, et ne demande que des publicités classées G. Google ne
+      personnalise pas ces publicités et ne s’en sert pas pour suivre qui que ce soit dans d’autres applications.</li>
+  <li>De 13 à 17&nbsp;ans, les publicités sont des publicités ordinaires classées au plus PG, et là encore jamais personnalisées. Seul un
+      joueur qui dit avoir 18&nbsp;ans ou plus peut recevoir des publicités personnalisées.</li>
+  <li>La bibliothèque publicitaire de Google reçoit quand même l’adresse internet du téléphone, ce qui s’est passé avec la publicité,
+      des diagnostics, un «&nbsp;app set ID&nbsp;» et des numéros aléatoires qui lui sont propres pour cette copie du jeu, pour afficher et compter les publicités (voir <a href="#ads">Publicités</a>).</li>
+</ul>
+
+<h3>Comment le jeu protège les enfants</h3>
+<ul>
+  <li><strong>Avant 13&nbsp;ans, personne d’autre ne voit un nom que l’enfant a tapé.</strong> Un joueur qui dit avoir moins de 13&nbsp;ans choisit parmi les noms du jeu et ne peut pas
+      en taper un (à partir de la version 0.4.9). Les amis voient eux aussi le nom inventé. Dans les versions antérieures, les amis que l’enfant a acceptés voient le nom qu’il a tapé.</li>
+  <li><strong>Il n’y a pas de messagerie où l’on tape du texte.</strong> Les joueurs ne peuvent jamais s’envoyer un texte qu’ils ont écrit.
+      Les amis peuvent envoyer seulement douze phrases toutes faites, comme SALUT et BIEN JOUÉ&nbsp;!.</li>
+  <li><strong>Seuls les amis peuvent vous joindre, et pour un enfant de moins de 13&nbsp;ans, seulement s’il les a acceptés.</strong> Une personne avec qui vous avez joué
+      peut envoyer une demande d’ami&nbsp;; elle ne fait rien tant qu’elle n’est pas acceptée. (À partir de 13&nbsp;ans, un joueur qui arrive
+      par le lien ou le code que vous avez vous-même partagé devient votre ami automatiquement, parce qu’en le partageant vous l’avez invité&nbsp;;
+      avant 13&nbsp;ans, jamais.) Les amis peuvent voir quand vous
+      êtes en ligne et vous inviter à jouer. Vous pouvez bloquer n’importe qui.</li>
+  <li><strong>Rien de personnel n’est demandé.</strong> Ni nom, ni adresse courriel, ni position &mdash; seulement
+      l’âge du joueur, pour décider comment son nom est montré et quelles publicités peuvent être montrées.</li>
+  <li>Les noms sont filtrés pour écarter les mots grossiers et haineux avant de pouvoir apparaître sur l’écran de quelqu’un d’autre.</li>
+  <li>Les liens d’ami et les codes ami partagés ne contiennent jamais le nom de chat de l’enfant.</li>
+  <li>Les joueurs de moins de 13&nbsp;ans ne reçoivent aucune alerte d’ami. Pour tous les autres, elles ne sont jamais envoyées entre 22&nbsp;h et 8&nbsp;h,
+      et elles peuvent être désactivées dans le jeu.</li>
+  <li>Les rappels ne s’affichent que si les notifications ont été autorisées sur le téléphone. Ceux qu’envoie notre serveur n’arrivent
+      jamais entre 21&nbsp;h et 8&nbsp;h, concernent uniquement le jeu, ne sont jamais des publicités, et peuvent être
+      arrêtés dans les réglages de notification du téléphone. À partir de la version 0.4.9, notre serveur n’en envoie aucun à un enfant
+      de moins de 13&nbsp;ans&nbsp;: un enfant reçoit seulement les rappels que le téléphone programme lui-même.</li>
+</ul>
+<p>
+  Les parents doivent aussi savoir que le jeu <strong>vend des packs contre de l’argent réel</strong>,
+  entre environ un et vingt dollars américains. Si un enfant joue sur votre appareil, utilisez, s’il vous plaît, le contrôle parental et la protection par mot de passe de votre téléphone, de Google Play ou de l’App Store.
+</p>
+
+<h3 id="us-parents">Pour les parents aux États-Unis</h3>
+<p>
+  La loi des États-Unis sur la vie privée des enfants (COPPA) demande à un jeu auquel jouent des enfants de moins de 13&nbsp;ans de dire aux
+  parents ce qui suit. L’exploitant est Ben Dabas, que l’on peut joindre à
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>.
+  À partir de la version 0.4.9, voici ce qui s’applique à un enfant de moins de 13&nbsp;ans aux États-Unis, même là où le reste de cette page dit autre chose&nbsp;:
+</p>
+<ul>
+  <li><strong>Avant 13&nbsp;ans, on joue sans internet.</strong> Aucun compte n’est créé, et rien au sujet de l’enfant n’est envoyé à nos serveurs, à Unity ni à Google.
+      L’enfant joue contre l’ordinateur, et sa progression reste sur le téléphone (et dans <a href="#phone-backup">la sauvegarde automatique du téléphone</a>, si la famille l’utilise). Il n’y a pas d’amis, pas de classements partagés, pas de vidéos et rien à acheter avec de l’argent réel.</li>
+  <li><strong>Rien au sujet du joueur n’est envoyé avant la réponse à la question sur l’âge,</strong> à tout âge. Si la boutique d’applications indique que le joueur a moins de 13&nbsp;ans, le jeu le traite comme tel, quel que soit l’âge saisi.</li>
+  <li><strong>Pourquoi nous ne vous demandons pas votre consentement.</strong> La loi demande le consentement d’un parent avant qu’un jeu recueille des renseignements sur un enfant. À la place, nous n’en recueillons aucun.</li>
+  <li><strong>Ce que le jeu demande encore</strong>, c’est s’il existe une version plus récente&nbsp;: il lit un petit fichier sur notre site, hébergé par Google, et sur iPhone il interroge l’App Store d’Apple.
+      Rien au sujet du joueur ne figure dans la question. Comme tout sur Internet, elle arrive d’une adresse Internet&nbsp;; nous n’utilisons pas cette adresse.</li>
+  <li><strong>Comment le jeu sait qu’il est aux États-Unis&nbsp;:</strong> par la carte SIM ou le réseau mobile. Un téléphone ou une tablette sans l’une ni l’autre est considéré comme étant aux États-Unis quand son fuseau horaire y est, quel que soit le réglage de la région. Il l’est aussi quand le réglage de la région indique les États-Unis ou n’indique aucun pays, sauf si son fuseau horaire est clairement ailleurs. Leurs territoires, comme Porto Rico et Guam, comptent aussi. Le jeu fait ce calcul sur le téléphone.</li>
+  <li><strong>Le 13<sup>e</sup> anniversaire n’y change rien à lui seul.</strong> Si un jour nous ouvrons ici le jeu en ligne aux enfants, cette page le dira d’abord.</li>
+  <li><strong>Un enfant qui avait déjà un compte</strong>, par exemple créé dans un autre pays&nbsp;: le jeu cesse de l’utiliser sur ce téléphone, et il arrive à ce compte la même chose qu’<a href="#canada">au Canada</a>.</li>
+  <li><strong>Si votre enfant a saisi un âge plus élevé,</strong> le jeu le traite selon cet âge. Écrivez-nous, et nous <a href="#delete">supprimons le compte</a>.</li>
+  <li><strong>En tant que parent, vous pouvez</strong> demander ce que nous détenons au sujet de votre enfant, le faire supprimer, et empêcher que davantage soit recueilli (voir la section suivante).</li>
+</ul>
+<p>
+  <strong>Autres lois des États-Unis.</strong> Nous ne vendons pas de renseignements personnels, et aucune personne de moins de 18&nbsp;ans ne voit jamais de publicités personnalisées. Sur Android, la bibliothèque publicitaire de Google peut utiliser l’identifiant publicitaire d’un adulte pour personnaliser les publicités d’une application à l’autre&nbsp;; pour l’empêcher, désactivez-le dans les réglages de votre téléphone (Google &rarr; Annonces). Nous n’utilisons
+  les données de personne pour entraîner une intelligence artificielle. Le jeu ne répond pas aux signaux «&nbsp;Do Not
+  Track&nbsp;» (ne pas me suivre) des navigateurs (c’est une application, pas un site web). Si vous avez moins de 18&nbsp;ans et vivez en
+  Californie, vous pouvez retirer le nom que vous avez tapé&nbsp;: tirez un nouveau nom de chat dans le jeu, ou écrivez-nous et nous
+  le remplacerons. Cette loi couvre ce que vous avez publié vous-même&nbsp;; elle ne s’étend pas aux copies qui se trouvent sur les téléphones d’autres personnes,
+  comme la liste «&nbsp;ont joué avec toi&nbsp;» des personnes avec qui vous avez joué, que nous ne pouvons pas atteindre.
+</p>
+
+<h3 id="canada">Au Canada</h3>
+<p>
+  À partir de la version 0.4.9, voici ce qui s’applique sur un téléphone réglé sur le Canada, même là où le reste de cette page dit autre chose&nbsp;:
+</p>
+<ul>
+  <li><strong>Rien au sujet du joueur n’est envoyé avant la réponse à la question sur l’âge.</strong></li>
+  <li><strong>Avant 14&nbsp;ans, on joue sans internet.</strong> La loi du Québec demande le consentement d’un parent avant qu’un jeu recueille des
+      renseignements auprès d’un enfant de moins de 14&nbsp;ans. Nous ne demandons pas ce consentement&nbsp;: à la place, nous ne recueillons rien, dans tout le Canada. Aucun compte
+      n’est créé, et rien au sujet de l’enfant n’est envoyé à nos serveurs, à Unity ni à Google. L’enfant joue contre l’ordinateur, et sa progression reste sur le téléphone (et dans <a href="#phone-backup">la sauvegarde automatique du téléphone</a>, si la famille l’utilise). Il n’y a pas d’amis, pas de classements partagés, pas de vidéos et rien à acheter avec de l’argent réel.</li>
+  <li>Si la boutique d’applications indique que le joueur a moins de 13&nbsp;ans, le jeu le traite comme un joueur de moins de 14&nbsp;ans, quel que soit l’âge saisi.</li>
+  <li><strong>À 14&nbsp;ans.</strong> D’après l’âge saisi, le jeu calcule le jour où le joueur a certainement 14&nbsp;ans, et garde cette date sur le téléphone seulement. À partir de ce jour, le jeu
+      se connecte de lui-même&nbsp;: un compte est créé, ou l’ancien est réutilisé s’il existe encore, et la progression gardée sur le téléphone est enregistrée sur notre serveur, comme pour tout autre joueur. Les parties jouées avant ce jour ne sont pas gardées pour être envoyées.</li>
+  <li><strong>Ce que le jeu demande encore à tout âge</strong>, c’est s’il existe une version plus récente&nbsp;: il lit un petit fichier sur notre site, hébergé par Google, et sur iPhone il interroge l’App Store d’Apple.
+      Rien au sujet du joueur ne figure dans la question. Comme tout sur Internet, elle arrive d’une adresse Internet&nbsp;; nous n’utilisons pas cette adresse.</li>
+  <li><strong>Un enfant qui avait déjà un compte</strong>, par exemple créé dans un autre pays&nbsp;: le jeu cesse de l’utiliser sur ce téléphone. Un parent peut le faire
+      <a href="#delete">supprimer</a>. Sinon, il est supprimé de lui-même, comme tout <a href="#idle">compte que personne n’utilise</a>, car le téléphone ne nous dit pas que l’enfant joue encore. Si une version antérieure a donné à notre serveur une <a href="#address">adresse de notification</a> pour ce téléphone, elle est supprimée au plus tard environ 60&nbsp;jours après la dernière utilisation du compte. La progression gardée sur le téléphone y reste.</li>
+  <li><strong>Pas de publicités personnalisées,</strong> pour qui que ce soit.</li>
+  <li><strong>Les données d’utilisation, la note de chargement et le comptage de Google seulement après un oui</strong> d’un adulte, comme en Europe. Des joueurs de moins de 18&nbsp;ans, rien.</li>
+  <li><strong>ME MONTRER EN LIGNE est désactivé</strong> jusqu’à ce que le joueur l’active, à tout âge.</li>
+  <li><strong>Les <a href="#count">totaux quotidiens de joueurs</a> de notre serveur</strong> comprennent les joueurs au Canada qui jouent en ligne. Ce sont deux nombres pour le monde entier, sans rien au sujet de qui que ce soit. Un enfant de moins de 14&nbsp;ans n’y figure pas.</li>
+</ul>
+<p>
+  <strong>La personne responsable de la protection des renseignements personnels</strong> est Ben Dabas,
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>. Vous pouvez écrire en français ou en anglais. Les données sont
+  stockées hors du Québec et hors du Canada, comme l’indique <a href="#where">Où les données sont stockées</a>, et les entreprises qui s’y trouvent
+  peuvent avoir à répondre aux tribunaux et aux autorités de ces pays. Vous pouvez demander ce que nous détenons, le faire corriger ou supprimer, et retirer un
+  consentement. Où porter plainte est indiqué <a href="#rights">ici</a>.
+</p>
+
+<h3 id="korea-brazil">En Corée du Sud et au Brésil</h3>
+<p>À partir de la version 0.4.9, même là où le reste de cette page dit autre chose&nbsp;:</p>
+<ul>
+  <li><strong>En Corée du Sud, avant 14&nbsp;ans, on joue sans internet,</strong> pour la même raison et de la même façon qu’au <a href="#canada">Canada</a>&nbsp;: rien au sujet du joueur n’est envoyé avant la réponse à la question
+      sur l’âge, ni par un enfant de moins de 14&nbsp;ans. Il n’y a pas de compte, pas d’amis, pas de classements partagés, pas de vidéos et rien à acheter avec de l’argent réel, et le jeu se connecte de lui-même le jour où le joueur a certainement 14&nbsp;ans.</li>
+  <li><strong>Au Brésil, un joueur de moins de 14&nbsp;ans est traité comme un enfant,</strong> comme cette page le dit ailleurs des moins de 13&nbsp;ans, parce que le classement officiel du jeu y est de 14&nbsp;ans. <strong>Les amis et les achats avec de l’argent réel sont fermés.</strong> Les amis ajoutés auparavant ne sont pas affichés et ne peuvent ni écrire à l’enfant ni l’inviter. Si un autre joueur envoie quand même une demande d’ami, par exemple depuis une ancienne version du jeu, l’enfant ne la voit pas et personne ne devient son ami. D’après l’âge saisi, le jeu calcule le jour où le joueur a certainement 14&nbsp;ans, et garde cette date sur le téléphone seulement. À partir de ce jour, les amis et les achats s’ouvrent d’eux-mêmes&nbsp;; dans les classements partagés, le nom reste un nom inventé par le jeu. Avant 18&nbsp;ans, le jeu n’envoie pas de rappels pour revenir.
+      Il existe <a href="../pt/" lang="pt" hreflang="pt">une page en portugais</a>.</li>
+</ul>
+
+<h3>Ce que les parents peuvent faire</h3>
+<ul>
+  <li><strong>Voir ce que nous détenons.</strong> Écrivez à
+      <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a> avec le nom de chat et le code
+      ami de votre enfant (le code est sur l’écran des amis), et Ben vous dira ce que nos serveurs détiennent au sujet de ce
+      compte.</li>
+  <li><strong>Le faire supprimer.</strong> Utilisez SUPPRIMER LE COMPTE dans les PARAMÈTRES du jeu,
+      <a href="delete.html">la page de suppression</a>, ou écrivez à la même adresse. Voir
+      <a href="#delete">plus bas</a> ce qui disparaît exactement.</li>
+  <li><strong>Empêcher que davantage soit recueilli.</strong> Supprimez le compte et désinstallez le jeu&nbsp;; rien
+      de plus n’est envoyé après cela. Les alertes d’ami peuvent être désactivées à part avec ALERTES AMIS dans les
+      Paramètres.</li>
+  <li><strong>Poser n’importe quelle question.</strong> Le jeu est fait par une seule personne, et il répond lui-même à ces questions.</li>
+</ul>
+
+<h2 id="delete">Comment supprimer votre compte et vos données</h2>
+<p>
+  <strong>Dans le jeu&nbsp;:</strong> PARAMÈTRES &rarr; <strong>SUPPRIMER LE COMPTE</strong> (le bouton rouge de la
+  rangée du bas), puis maintenez le bouton rouge appuyé. Votre compte est supprimé
+  <strong>7&nbsp;jours plus tard</strong>. D’ici là, le jeu affiche un avis chaque fois qu’il s’ouvre, avec un bouton
+  pour garder votre compte, au cas où vous changeriez d’avis ou si quelqu’un d’autre a appuyé&nbsp;; le même avis propose
+  MAINTIENS&nbsp;: SUPPRIMER si vous ne voulez pas attendre.
+</p>
+<p>
+  <strong>Sans le jeu&nbsp;:</strong> utilisez <a href="delete.html">la page de suppression du compte</a>. Elle demande
+  votre code ami et votre nom de chat, parce que c’est ensemble qu’ils nous permettent de trouver votre compte. Ben
+  lit lui-même chaque demande, répond par courriel au plus tard 30&nbsp;jours après votre demande (plus tôt si la loi de l’endroit où vous vivez l’exige), et peut vous demander quelque chose que vous seul savez, parce que vos amis connaissent aussi votre code ami. Quand il est clair que le compte est
+  le vôtre, il est supprimé au plus tard 30&nbsp;jours après votre demande. Ou écrivez à
+  <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a> avec votre nom de chat et, si vous avez utilisé
+  la fonction Amis, votre code ami.
+</p>
+<p>
+  Supprimer votre compte retire&nbsp;: votre progression, vos pièces et vos poissons (y compris les poissons achetés) sur le téléphone et dans
+  la copie de votre sauvegarde dans le nuage (cloud)&nbsp;; vos lignes de classement, votre ligne de duel, votre ligne au tableau des souris, les enregistrements de vos matchs et
+  votre nom réservé&nbsp;; vos données d’utilisation&nbsp;; votre fiche d’alerte d’ami, votre fiche de rappel, votre code ami et votre fiche de
+  joueur&nbsp;; le compte que tient le serveur de vos pièces et de ce que vous possédez, avec ses notes de remboursement&nbsp;; vos fiches d’invitation&nbsp;;
+  les codes cadeau que vous avez utilisés&nbsp;; la mention «&nbsp;moins de 13&nbsp;ans&nbsp;»&nbsp;; les signalements de noms que vous avez envoyés et ceux qui vous concernent&nbsp;; vos confirmations de vidéo avec récompense&nbsp;; le résumé de votre utilisation,
+  vos notes de chargement et votre ligne «&nbsp;en train de jouer&nbsp;»&nbsp;; votre liste d’amis, vos demandes d’ami et vos
+  blocages&nbsp;; et votre compte de jeu chez Unity. Les pièces et les poissons ne sont pas remboursés.
+</p>
+<p>
+  Si vous supprimez votre compte dans le jeu et rouvrez le jeu après les 7&nbsp;jours (ou maintenez le bouton MAINTIENS&nbsp;: SUPPRIMER),
+  tout cela disparaît immédiatement. Si vous retirez le jeu avant la fin des 7&nbsp;jours, tout ce qui se trouve sur nos propres serveurs disparaît à la fin des 7&nbsp;jours&nbsp;; votre compte
+  chez Unity (la connexion, la liste d’amis et la copie de votre sauvegarde dans le nuage) disparaît en même temps ou, au
+  plus tard, 30&nbsp;jours après votre demande (Ben le supprime à la main chez Unity).
+</p>
+<p>
+  Vous pouvez retirer des amis et bloquer des joueurs vous-même à tout moment, dans le jeu.
+</p>
+<p class="note">
+  Ce que la suppression de votre compte ne retire pas&nbsp;: la trace que Google Play ou Apple garde de ce que vous avez acheté&nbsp;; le
+  lien avec Google Play Jeux et vos succès là-bas, si vous vous êtes connecté avec (vous pouvez les supprimer sur
+  <a href="https://play.google.com/games/profile">play.google.com/games/profile</a>)&nbsp;; vos succès dans Game Center, d’Apple&nbsp;; les journaux de nos serveurs,
+  qui sont supprimés automatiquement après environ 30&nbsp;jours&nbsp;; nos <a href="#backups">copies de sauvegarde</a>, jusqu’à 7&nbsp;jours de plus&nbsp;; la fiche de chaque achat en argent réel, qui garde le pack, l’heure et un jeton d’achat
+  brouillé, mais plus votre numéro de compte, votre numéro de joueur ni le numéro de commande&nbsp;; les données d’une copie antérieure du jeu qui a été
+  utilisée avec un autre compte (voir <a href="#keep">Combien de temps c’est conservé</a>)&nbsp;; la courte note
+  avec votre numéro de compte Unity qui dit à Ben de finir la suppression à la main chez Unity, quand il doit le faire (supprimée après 90&nbsp;jours)&nbsp;; la note de chargement d’une copie du jeu qui n’a jamais dépassé son premier chargement, et qui n’a pas de compte permettant de la retrouver
+  (supprimée après 90&nbsp;jours)&nbsp;; ce que la bibliothèque publicitaire de
+  Google a envoyé à Google, que Google conserve selon ses propres politiques&nbsp;; le comptage de Google de qui ouvre le jeu, qui porte un numéro aléatoire et non
+  votre compte (Google supprime les données détaillées après deux mois)&nbsp;; les scores, le nom de chat et les autres données d’une sauvegarde qu’un second compte a aussi utilisée, jusqu’à ce que Ben ait vérifié à qui elle est, au plus tard 30&nbsp;jours après votre demande (si nous ne pouvons pas le savoir, ils restent, car ils sont peut-être à un autre joueur)&nbsp;; et votre nom de chat dans la liste «&nbsp;ont joué
+  avec toi&nbsp;» sur les téléphones des personnes avec qui vous avez joué en direct, que nous ne pouvons pas atteindre.
+</p>
+
+<h2>Modifications de cette politique</h2>
+<p>
+  Si le jeu commence à recueillir quelque chose de nouveau, ou utilise pour un nouveau but quelque chose qu’il a déjà, cette
+  page sera mise à jour avant la sortie de cette version, et la date en haut changera. Cette page est
+  à tout moment la version en vigueur&nbsp;; elle suit le texte anglais, comme la version en hébreu.
+</p>
+<p>
+  Cela comprend la publicité. Si les publicités changent un jour &mdash; un nouveau type de publicité, une nouvelle
+  entreprise publicitaire, ou des publicités personnalisées pour qui que ce soit &mdash; cela ne changera pas en silence&nbsp;: cette page le
+  dira avant la sortie de cette version, la date en haut changera, et ce que Google Play et l’App Store vous montrent
+  au sujet des données de ce jeu changera avec.
+</p>
+
+<div class="contact">
+  <h2 style="margin-top:0">Contact</h2>
+  <p>
+    Questions, demandes de suppression, ou tout ce qui vous semble faux sur cette page&nbsp;:<br>
+    <a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>
+  </p>
+</div>
+
+<footer>
+  Meowtropolis &mdash; politique de confidentialité. Écrite pour décrire ce que le jeu fait vraiment, et non ce qu’il est
+  d’usage de dire. &middot; <a href="terms.html">Conditions d’utilisation</a> &middot; <a href="../" lang="en" hreflang="en">English</a> &middot; <a href="../he/" lang="he" dir="rtl" hreflang="he">בעברית</a>
+</footer>
+
+</div>
+</body>
+</html>
