@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meowtropolis：日本のプレイヤーのためのプライバシーとお知らせ</title>
+<meta name="description" content="Meowtropolisがスマホから送る情報、その相手と理由、特定商取引法に基づく表記、保護者の方へのお知らせ。">
+<link rel="alternate" hreflang="en" href="https://bendabas.github.io/meowtropolis-legal/">
+<link rel="alternate" hreflang="ja" href="https://bendabas.github.io/meowtropolis-legal/ja/">
+<link rel="alternate" hreflang="x-default" href="https://bendabas.github.io/meowtropolis-legal/">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f5f2;
+    --panel: #ffffff;
+    --ink: #1c1b19;
+    --ink-soft: #55524d;
+    --line: #e2ded6;
+    --accent: #b4531c;
+    --accent-soft: #fdf1e7;
+    --good-bg: #eef6ee;
+    --good-line: #cfe3cf;
+    --good-ink: #24541f;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14130f;
+      --panel: #1c1b17;
+      --ink: #efece4;
+      --ink-soft: #b3ada1;
+      --line: #302d27;
+      --accent: #f0954f;
+      --accent-soft: #2a1f15;
+      --good-bg: #17231a;
+      --good-line: #2c4630;
+      --good-ink: #a8d5a5;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    padding: 0 20px 96px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  }
+
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 36px;
+  }
+
+  .kicker {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 6vw, 42px);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+
+  .dateline {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .placeholder {
+    display: inline-block;
+    background: var(--accent-soft);
+    border: 1px dashed var(--accent);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 1px 8px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 23px;
+    letter-spacing: -0.01em;
+    margin: 44px 0 12px;
+    padding-top: 6px;
+  }
+
+  h3 {
+    font-size: 18px;
+    margin: 26px 0 8px;
+  }
+
+  p { margin: 0 0 14px; }
+
+  ul { margin: 0 0 16px; padding-left: 22px; }
+
+  li { margin-bottom: 7px; }
+
+  strong { font-weight: 700; }
+
+  a { color: var(--accent); }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 22px 24px 8px;
+    margin: 0 0 8px;
+  }
+
+  .summary h2 { margin-top: 0; font-size: 20px; }
+
+  .never {
+    background: var(--good-bg);
+    border: 1px solid var(--good-line);
+    border-radius: 10px;
+    padding: 20px 24px 6px;
+  }
+
+  .never h2 { margin-top: 0; color: var(--good-ink); }
+
+  .never ul { list-style: none; padding-left: 0; }
+
+  .never li { padding-left: 26px; position: relative; }
+
+  .never li::before {
+    content: "\2715";
+    position: absolute;
+    left: 4px;
+    top: 0;
+    color: var(--good-ink);
+    font-weight: 700;
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px 6px;
+    margin: 0 0 18px;
+  }
+
+  .card h3 { margin-top: 0; }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 18px; }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 460px;
+    font-size: 15.5px;
+  }
+
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  th {
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .note {
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .contact {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 20px 24px 8px;
+    margin-top: 8px;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+
+  th[scope="row"] { width: 32%; font-size: 15px; letter-spacing: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Meowtropolis &middot; <a href="../" lang="en" hreflang="en">English</a> &middot; <a href="terms.html">利用規約</a> &middot; <a href="delete.html">アカウントの削除</a></p>
+  <h1>日本のプレイヤーのためのプライバシーとお知らせ</h1>
+  <p class="dateline">最終更新日：2026年12月30日。これは日本語の短いページです。全文は英語です：<a href="../" hreflang="en">プライバシーポリシー</a>と<a href="../terms.html" hreflang="en">利用規約</a>。このページは、ゲームのバージョン0.4.9以降について説明しています。</p>
+</header>
+
+<div class="summary">
+  <h2>かんたんなまとめ</h2>
+<ul>
+  <li>Meowtropolisは基本プレイ無料です。ゲームの中には、実際のお金で買えるものがあります。</li>
+  <li>会員登録はありません。本名、メールアドレス、電話番号、位置情報をゲームがたずねることは、決してありません。</li>
+  <li>ゲームを動かすため、動画を見せるため、プレイヤーの数を数えるために、ゲームはスマホからほかの会社へ情報を送ります。何を、だれに、なぜ送るのかは、下の表に書いてあります。</li>
+  <li>アカウントは、いつでも削除できます。</li>
+</ul>
+</div>
+
+<h2 id="sent">スマホから送られる情報、送る相手、その理由</h2>
+
+<div class="table-scroll">
+<table>
+  <thead><tr><th>受け取る相手</th><th>送られる情報</th><th>理由</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Google LLC</strong>（Firebase：プレイヤーの数を数える）</td><td>ゲームを開いたことと、開いていた時間。チュートリアルを終えたこと。そのあとの最初の試合を始めたこと。ゲームがGoogleに広告動画をリクエストしたこと（ゲームが自動で行うので、動画を一度も見なくても送ります）。動画が表示されたこと、タップされたこと、ごほうびがわたされたこと。このスマホに入れたゲームごとに付けられるランダムな番号。スマホの機種、システムのバージョン、言語、タイムゾーン、ゲームのバージョン、どこからゲームをインストールしたか、どの広告を見て来たか。IPアドレス（インターネットで使われる番号）。IPアドレスからは、国や地域を割り出します</td><td>何人がプレイしているかを知るため。また、Meowtropolisの広告を、気に入ってくれそうな人にとどけるため。数えるのは、わたしたちの代わりにGoogleが行います。<strong>13歳未満のプレイヤーの情報は、決して送りません。年齢の質問に答える前にも、決して送りません</strong></td></tr>
+    <tr><td><strong>Google LLC</strong>（AdMob：見るとごほうびがもらえる動画）</td><td>IPアドレス、スマホの機種、システムのバージョン、画面の大きさ、言語、タイムゾーン、音量、接続の種類。それぞれの動画がどうなったか。Googleの広告ソフトの動作についての報告。年齢の区分を示す印（子ども、18歳未満）。AndroidやiPhoneがわたしたちのアプリに付ける番号と、広告ソフトが作るランダムな番号。Androidで、18歳以上と答えたプレイヤーの場合は、広告IDも送ります。ゲームのアカウント番号と、動画ごとに1回だけ使うコード</td><td>動画を見せて、ごほうびをわたすため。動画を選び、見せ、数えるのはGoogleです。同じ動画を見る回数をおさえ、不正も防ぎます。Androidでは、プレイヤーが18歳以上の場合、Googleがその人の興味に合わせた広告を選ぶこともあります。18歳未満の場合と、iPhoneの場合（年齢に関係なく）は、決して行いません。<strong>ほとんどのスマホでは、ホーム画面が出たときに動画を読みこみます。そのため、動画を一度も見なくても、この情報は送られます</strong></td></tr>
+    <tr><td><strong>Google LLC</strong>（Google PlayとPlay Games、Androidの場合）</td><td>買ったもの。このとき、プレイヤー番号を読めない形に変えたものもいっしょに送ります。1回だけ使うサインイン用のコード。実績。フレンドのリンクから来た場合は、そのリンクに入っているフレンドコード。Googleのストアとサインインのソフトの動作についての報告</td><td>Googleは、お支払いを受け取り、実績を表示します。また、報告を使って、ソフトが正しく動くようにし、改善します。わたしたちは、買ったものをわたし、新しいスマホでも続きから遊べるようにします</td></tr>
+    <tr><td><strong>Google LLC</strong>（通知）</td><td>通知のあて先と、このスマホに入れたゲームごとに付けられる番号。リマインダーの文章。オンラインになったことをフレンドに知らせるときは、ゲームのアカウント番号</td><td>お知らせとリマインダーをスマホにとどけるため。通知を許可した人だけです。13歳未満のプレイヤーのあて先は、決して送りません</td></tr>
+    <tr><td><strong>Unity Technologies</strong></td><td>ゲームのアカウント番号、フレンドコード、フレンドリスト、ブロックした相手。ネコの名前が入った、セーブデータのコピー。オンラインかどうかと、何をプレイしているか。リアルタイムの対戦中は、ネコの名前、ネコ、レベル、スキル、動き、世界の標準時（UTC）との時差、進みぐあいについてのいくつかの数字。おさそいと、フレンドの間で使う、あらかじめ用意された言葉（ゲームにある場合）</td><td>Unityは、ゲームのアカウント、セーブデータ、フレンドリスト、リアルタイムの対戦の部屋を動かしています</td></tr>
+    <tr><td><strong>Apple Inc.</strong>（iPhoneの場合）</td><td>買ったもの。このとき、プレイヤー番号を読めない形に変えたものもいっしょに送ります。Game Centerへのサインインと実績。通知を許可した場合は、通知のあて先。オンラインになったことをiPhoneのフレンドに知らせるときは、ゲームのアカウント番号。ゲームの最新バージョンについての問い合わせ（この問い合わせに、あなたの情報は入っていません）</td><td>Appleは、お支払いを受け取り、実績を表示し、お知らせをとどけます</td></tr>
+    <tr><td><strong>Ben Dabas</strong>（ゲームを作っている人。Googleから借りたサーバーを使用）</td><td>試合の結果、ネコの名前、コインと持っているもの、購入、フレンドコード、名前についての報告。お知らせやリマインダーがオンの場合は、通知のあて先とタイムゾーン。<strong>ゲームの使われ方：</strong> 使った画面、マップ、ネコ、アイテム。試合がどう終わったか。何を買ったか。ゲームがどう動いているか。<strong>ゲームの読みこみが始まるたびに送る記録。</strong> これは、年齢の質問に答える前にも送ります。これらといっしょに、プレイヤー番号、スマホの機種、国と言語の設定、世界の標準時（UTC）との時差も送ります</td><td>ゲームを動かし、ランキングを表示し、不正を防ぎ、不具合を見つけ、ゲームをよくするため。広告のためには、決して使いません</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>スマホが通信する会社には、どの会社にも、スマホのIPアドレスがわかります。</p>
+
+<p>Googleがアプリからの情報をどう使うかは、日本語で読めます：<a href="https://business.safety.google/intl/ja/tba-jp/">Googleのページ</a>と<a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a>。短く言うと、Googleは、サービスを提供し、守り、改善するために情報を使います。また、上の表に書いたとおりに広告のためにも使います。</p>
+
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unityのプレイヤー向けポリシー</a>（英語）と<a href="https://www.apple.com/jp/legal/privacy/">Appleのプライバシーポリシー</a>。</p>
+
+<h2 id="off">オフにできるもの</h2>
+
+<ul>
+  <li><strong>あなたに合わせた広告（Android、18歳以上）：</strong> スマホの設定で、「Google」→「広告」。</li>
+  <li><strong>お知らせとリマインダー：</strong> スマホの設定、またはゲームのSettings（設定）にあるFRIEND ALERTS（フレンドのお知らせ）。</li>
+  <li><strong>オンラインであることをフレンドに見せる：</strong> ゲームのSettings（設定）にあるSHOW ME ONLINE（オンライン状態を見せる）。</li>
+  <li><strong>ゲームの使われ方の記録：</strong> オフにするスイッチはありません。やめてほしいときは、メールで知らせるか、アカウントを削除してください。</li>
+</ul>
+
+<h2 id="rights">あなたの情報と、あなたの権利</h2>
+
+<ul>
+  <li><strong>責任者：</strong> Meowtropolisを作っているBen Dabasです。住所は、<a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>に問い合わせがあれば、遅滞なくお知らせします。</li>
+  <li><strong>使う目的：</strong> 上の表に書いたとおりです。</li>
+  <li><strong>保管する場所：</strong> わたしたちのサーバーはベルギーにあります。Benは、日本でもヨーロッパでもない国から情報を見ています。Google、Unity、Appleは、アメリカなど、ほかの国も使っています。問い合わせがあれば、どの国か、そこで情報がどう守られているかをお知らせします。</li>
+  <li><strong>保管する期間：</strong> ほとんどの情報は、アカウントがある間です。ゲームの使われ方の記録は、長くて13か月です。購入の記録はずっと残りますが、アカウントを削除したあとは、だれの購入かわからなくなります。くわしい一覧は<a href="../#keep" hreflang="en">こちら（英語）</a>。</li>
+  <li><strong>お願いできること：</strong> 保管している情報を見る、コピーをもらう、直す、削除する、使うのをやめてもらう。ネコの名前とフレンドコードを書いて、<a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>にメールしてください。お金はかかりません。1か月以内に返事をします。保護者がお子さんの代わりにお願いすることもできます。</li>
+  <li><strong>返事で解決しないとき：</strong> <a href="https://www.ppc.go.jp/personalinfo/pipldial/">個人情報保護委員会</a>が質問や苦情を受け付けています。</li>
+</ul>
+
+<h2 id="parents">18歳未満のプレイヤーと、保護者の方へ</h2>
+
+<ul>
+  <li><strong>18歳未満の方は、何かを買う前に、保護者の同意をもらってください。</strong></li>
+  <li>18歳未満の人が保護者の同意なしに買った場合、日本の法律により、プレイヤーまたは保護者がその購入を取り消せることがあります。まず、ストアに問い合わせてください（リンクは下にあります）。ストアで解決しないときは、注文番号を書いて、<a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>にメールしてください。</li>
+  <li>保護者は、制限をかけたり、購入を1回ずつ承認したりできます。Androidでは<a href="https://families.google.com/intl/ja/familylink/">Google ファミリー リンク</a>、iPhoneでは<a href="https://support.apple.com/ja-jp/105055">承認と購入のリクエスト</a>を使います。</li>
+  <li>13歳未満の場合、ほかのプレイヤーに見えるのは、ゲームが作った名前だけです。動画は子ども向けの広告だけです。フレンドのお知らせはありません。</li>
+  <li>このゲームには、文字を入力するチャットはありません。これは、すべてのプレイヤーに共通です。</li>
+</ul>
+
+<h2 id="tokushoho">特定商取引法に基づく表記</h2>
+
+<div class="table-scroll">
+<table>
+  <tbody>
+    <tr><th scope="row">販売業者</th><td>Ben Dabas</td></tr>
+    <tr><th scope="row">住所と電話番号</th><td><a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>にご請求があれば、遅滞なく開示いたします</td></tr>
+    <tr><th scope="row">メールアドレス</th><td><a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a></td></tr>
+    <tr><th scope="row">価格</th><td>購入する前に、ストアが商品ごとに表示する価格</td></tr>
+    <tr><th scope="row">そのほかにかかるお金</th><td>インターネット接続の料金は、お客様の負担です</td></tr>
+    <tr><th scope="row">お支払いの時期と方法</th><td>購入するときに、Google PlayまたはApp Storeで使える方法でお支払いいただきます</td></tr>
+    <tr><th scope="row">商品をお渡しする時期</th><td>ストアがお支払いを確認したら、すぐにゲームの中でお渡しします</td></tr>
+    <tr><th scope="row">返品・キャンセルと返金</th><td>ゲームの中にパックがとどいたあとは、通常、返品できません。とどかなかったとき、正しく動かないとき、または法律で権利が認められているときは、返金を求めることができます。ストアに問い合わせてください：<a href="https://support.google.com/googleplay/answer/2479637?hl=ja">Google Play</a>、<a href="https://support.apple.com/ja-jp/118223">App Store</a>。解決しないときは、わたしたちにメールしてください。返金されたものは、ゲームの中からなくなります</td></tr>
+    <tr><th scope="row">販売の制限</th><td>1回しか買えないパックや、決まった日までしか買えないパックがあります。ショップに書いてあります</td></tr>
+    <tr><th scope="row">必要なもの</th><td>Android 8.0以降のAndroidスマホまたはタブレット、またはiOS 15.0以降のiPhoneまたはiPad。インターネット接続も必要です</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="contact" id="contact">
+  <h2 style="margin-top:0">お問い合わせ</h2>
+  <p><a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>。Ben Dabas本人が読みます。日本語でお送りいただけます。お返事は英語になります。</p>
+  <p>このページと英語の文章の内容がちがうときは、あなたにとって有利なほうが適用されます。</p>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meowtropolisのアカウントを削除する</title>
+<meta name="description" content="Meowtropolisのアカウントを削除する方法と、削除されるもの、残るもの。">
+<link rel="alternate" hreflang="en" href="https://bendabas.github.io/meowtropolis-legal/delete.html">
+<link rel="alternate" hreflang="ja" href="https://bendabas.github.io/meowtropolis-legal/ja/delete.html">
+<link rel="alternate" hreflang="x-default" href="https://bendabas.github.io/meowtropolis-legal/delete.html">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f5f2;
+    --panel: #ffffff;
+    --ink: #1c1b19;
+    --ink-soft: #55524d;
+    --line: #e2ded6;
+    --accent: #b4531c;
+    --accent-soft: #fdf1e7;
+    --good-bg: #eef6ee;
+    --good-line: #cfe3cf;
+    --good-ink: #24541f;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14130f;
+      --panel: #1c1b17;
+      --ink: #efece4;
+      --ink-soft: #b3ada1;
+      --line: #302d27;
+      --accent: #f0954f;
+      --accent-soft: #2a1f15;
+      --good-bg: #17231a;
+      --good-line: #2c4630;
+      --good-ink: #a8d5a5;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    padding: 0 20px 96px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  }
+
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header {
+    padding: 56px 0 28px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 36px;
+  }
+
+  .kicker {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 6vw, 42px);
+    line-height: 1.15;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+
+  .dateline {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .placeholder {
+    display: inline-block;
+    background: var(--accent-soft);
+    border: 1px dashed var(--accent);
+    color: var(--accent);
+    border-radius: 6px;
+    padding: 1px 8px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 23px;
+    letter-spacing: -0.01em;
+    margin: 44px 0 12px;
+    padding-top: 6px;
+  }
+
+  h3 {
+    font-size: 18px;
+    margin: 26px 0 8px;
+  }
+
+  p { margin: 0 0 14px; }
+
+  ul { margin: 0 0 16px; padding-left: 22px; }
+
+  li { margin-bottom: 7px; }
+
+  strong { font-weight: 700; }
+
+  a { color: var(--accent); }
+
+  .summary {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 22px 24px 8px;
+    margin: 0 0 8px;
+  }
+
+  .summary h2 { margin-top: 0; font-size: 20px; }
+
+  .never {
+    background: var(--good-bg);
+    border: 1px solid var(--good-line);
+    border-radius: 10px;
+    padding: 20px 24px 6px;
+  }
+
+  .never h2 { margin-top: 0; color: var(--good-ink); }
+
+  .never ul { list-style: none; padding-left: 0; }
+
+  .never li { padding-left: 26px; position: relative; }
+
+  .never li::before {
+    content: "\2715";
+    position: absolute;
+    left: 4px;
+    top: 0;
+    color: var(--good-ink);
+    font-weight: 700;
+  }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px 6px;
+    margin: 0 0 18px;
+  }
+
+  .card h3 { margin-top: 0; }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 18px; }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 460px;
+    font-size: 15.5px;
+  }
+
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  th {
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .note {
+    color: var(--ink-soft);
+    font-size: 15px;
+  }
+
+  .contact {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 20px 24px 8px;
+    margin-top: 8px;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Meowtropolis &middot; <a href="../delete.html" lang="en" hreflang="en">English</a> &middot; <a href="./">プライバシー</a> &middot; <a href="terms.html">利用規約</a></p>
+  <h1>アカウントの削除</h1>
+  <p class="dateline">最終更新日：2026年12月30日。</p>
+</header>
+
+<h2>ゲームがまだスマホにある場合</h2>
+
+<ol>
+  <li>ホーム画面の歯車（Settings／設定）を開きます。</li>
+  <li>いちばん下の列にある赤いボタン、DELETE ACCOUNT（アカウントを削除）をタップします。</li>
+  <li>何が削除されるかを読んでから、赤いボタンがいっぱいになるまで長押しします。</li>
+</ol>
+
+<p>アカウントは、7日後に削除されます。それまでは、ゲームを開くたびにお知らせが出ます。お知らせには、アカウントを残すためのボタンがあります。すぐに削除したいときは、同じお知らせのHOLD: DELETE NOW（長押し：今すぐ削除）を使ってください。この7日の間にゲームをスマホから消しても、アカウントは削除されます。Unityにある分は、遅くても、お願いした日から30日以内に削除されます。</p>
+
+<h2>ゲームがもうスマホにない場合</h2>
+
+<p><a href="../delete.html" hreflang="en">英語のページ</a>のフォームを使ってください。フォームには、フレンドコード（8文字の英数字）とネコの名前を書きます。メールアドレスは、わたしたちが返事をするためのものです。または、<a href="mailto:support@meowtropolis.com">support@meowtropolis.com</a>にメールしてください。日本語でもかまいません。Benが、遅くてもお願いした日から30日以内に、英語のメールで返事をします。あなただけが知っていることをたずねる場合があります。パスワード、カード番号、身分証明書をたずねることは、決してありません。</p>
+
+<h2>削除されるもの</h2>
+
+<p>進みぐあい、コイン、サカナ（買ったサカナも）。ネコとスキル。ランキングの順位と、記録された試合。ネコの名前。フレンドリストとフレンドコード。ゲームの使われ方の記録。Unityにあるゲームのアカウント。<strong>法律で返金が必要な場合をのぞき、サカナとコインは返金されません。削除したアカウントは、元にもどせません。</strong></p>
+
+<h2>残るもの</h2>
+
+<ul>
+  <li>買ったものについてGoogle PlayまたはAppleが持っている記録と、そこにある実績。</li>
+  <li>購入ごとの、わたしたちの記録。アカウント番号、プレイヤー番号、注文番号は入っていません。</li>
+  <li>Googleの広告ソフトがGoogleに送ったものと、Googleが数えたプレイヤーの数。この数の記録に入っているのはランダムな番号で、あなたのアカウントは入っていません。</li>
+  <li>わたしたちのサーバーのログ（約30日間）と、バックアップのコピー（さらに最長7日間）。</li>
+  <li>いっしょにプレイした人のスマホの「played with you」（いっしょにプレイした人）のリストに残る、あなたのネコの名前。</li>
+</ul>
+
+<p>くわしい一覧は<a href="../delete.html" hreflang="en">英語のページ</a>にあります。</p>
+</div>
+</body>
+</html>
